@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_motion" id="favor_motion" type="video" unique="1">
+    <name>Smooth Motion</name>
+    <description>Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network.</description>
+    <author>FavorOS</author>
+</effect>

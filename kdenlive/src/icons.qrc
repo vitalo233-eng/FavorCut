@@ -1,0 +1,10 @@
+<!-- SPDX-FileCopyrightText: none -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+
+<RCC>
+    <qresource prefix="pics">
+        <file alias="favor-cut.svg">favor/favor-cut.svg</file>
+        <file alias="kdenlive-logo.png">../data/pics/kdenlive-logo.png</file>
+        <file alias="splash.svg">favor/splash.svg</file>
+    </qresource>
+</RCC>

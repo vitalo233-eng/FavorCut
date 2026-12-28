@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_upscale" id="favor_upscale" type="video" unique="1">
+    <name>Super Scale</name>
+    <description>Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network.</description>
+    <author>FavorOS</author>
+    <parameter type="animated" name="strength" default="100" min="0" max="100" decimals="0" suffix="%">
+        <name>Detail</name>
+    </parameter>
+    <parameter type="animated" name="denoise" default="30" min="0" max="100" decimals="0" suffix="%">
+        <name>Clean Up</name>
+    </parameter>
+    <parameter type="list" name="quality" default="0" paramlist="0;3;1;2">
+        <paramlistdisplay>Automatic,Light,Fast,Fine</paramlistdisplay>
+        <name>Quality</name>
+    </parameter>
+</effect>
