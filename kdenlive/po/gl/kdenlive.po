@@ -45078,6 +45078,10 @@ msgctxt "quality"
 msgid "High"
 msgstr "Alta"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Personalizado"
+
 msgctxt "inspector"
 msgid "Transform"
 msgstr "Transformar"
@@ -45106,6 +45110,10 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "Inverter"
 
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Limpar"
+
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
@@ -45129,11 +45137,3 @@ msgstr "Ganancia"
 msgctxt "page"
 msgid "Edit"
 msgstr "Editar"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Personalizado"
-
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Limpar"

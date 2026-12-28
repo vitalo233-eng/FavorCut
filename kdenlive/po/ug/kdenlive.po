@@ -41562,6 +41562,10 @@ msgctxt "quality"
 msgid "High"
 msgstr "يۇقىرى"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "ئىختىيارى"
+
 msgctxt "inspector"
 msgid "Transform"
 msgstr "ئالماشتۇر"
@@ -41609,7 +41613,3 @@ msgstr "تەھرىر"
 msgctxt "Timeline Tool"
 msgid "Roll"
 msgstr "ئات"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "ئىختىيارى"

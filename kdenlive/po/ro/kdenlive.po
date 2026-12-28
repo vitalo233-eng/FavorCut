@@ -2947,13 +2947,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Direcție"
 
@@ -3420,16 +3413,6 @@ msgstr ""
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Culoare"
 
@@ -4128,11 +4111,8 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
-#| msgid "Qualities"
 msgid "Quality"
-msgstr "Calități"
+msgstr "Calitate"
 
 #: data/effects/avfilter/avfilter_fspp.xml:9
 #, kde-format
@@ -7491,15 +7471,8 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Durată"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, fuzzy, kde-format
-#| msgid "untitled"
 msgid "Subtitles"
-msgstr "fără titlu"
+msgstr "Subtitrări"
 
 #: data/effects/avfilter/subtitles.xml:5
 #, kde-format
@@ -26481,22 +26454,14 @@ msgstr ""
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "Favor Cut s-a închis neașteptat la ultima pornire."
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgid "Reset Configuration"
-msgstr "Configurare dispozitiv"
+msgstr "Resetează configurația"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "Color"
 msgid "Start Normally"
-msgstr "Culoare"
+msgstr "Pornește normal"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -26505,14 +26470,9 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "Noutăți"
 
-#: src/dialogs/Simplesplash.qml:321
-#, fuzzy, kde-format
-#| msgid "Continue"
 msgid "Continue"
 msgstr "Continuă"
 
@@ -27281,95 +27241,53 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project"
 msgid "Open Project…"
-msgstr "Arhivează proiectul"
+msgstr "Deschide proiect…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Deschide documentul"
+msgstr "Deschide recente"
 
-#: src/dialogs/Splash.qml:342
-#, fuzzy, kde-format
-#| msgid "Render Project"
 msgid "Clear History of Recent Projects"
-msgstr "Randează proiectul"
+msgstr "Șterge istoricul proiectelor recente"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove file"
 msgid "Remove file from list"
-msgstr "Șterge fișierul"
+msgstr "Elimină fișierul din listă"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project"
 msgid "New Project…"
-msgstr "Arhivează proiectul"
+msgstr "Proiect nou…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Video Profile"
 msgid "New From Profile"
-msgstr "Profil video"
+msgstr "Nou din profil"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "Șterge istoricul profilurilor recente"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Delete transition from clip"
 msgid "Remove profile from list"
-msgstr "Șterge tranziția din clip"
+msgstr "Elimină profilul din listă"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Set zone start"
 msgid "Show on Startup"
-msgstr "Stabilește începutul zonei"
+msgstr "Arată la pornire"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
+msgstr "Favor Cut s-a închis neașteptat la ultima pornire. Resetezi configurația și repornești?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "Ajută-ne să facem Favor Cut și mai bun"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "Contribuie…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr ""
+msgstr "Donează…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "Required for Kdenlive"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "Necesar pentru Favor Cut"
+msgstr "<h3>Bun venit la configurarea rapidă Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "Folosește mereu tema de culori întunecată"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Default Profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "Profil implicit"
+msgstr "<b>Profilul implicit al proiectului</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27377,51 +27295,26 @@ msgstr "Profil implicit"
 msgid "Resolution"
 msgstr "Rezoluție"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame rate"
 msgid "Frame Rate"
-msgstr "Rata de cadre"
+msgstr "Frecvență cadre"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
 msgstr "Întrețesut"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks"
 msgid "Video Tracks"
 msgstr "Piste video"
 
-#: src/dialogs/Splash.qml:1037
-#, fuzzy, kde-format
-#| msgid "Audio tracks"
 msgid "Audio Tracks"
 msgstr "Piste audio"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "Acest lucru poate fi schimbat oricând mai târziu în Setări."
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgid "Document to open"
 msgid "Check Online Documentation"
-msgstr "Document de deschis"
+msgstr "Consultă documentația online"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
-#| msgid "Select Transition"
 msgid "Start Editing"
-msgstr "Selectare tranziție"
+msgstr "Începe editarea"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, fuzzy, kde-format
@@ -29378,11 +29271,8 @@ msgstr "Vertical"
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, fuzzy, kde-format
-#| msgid "3dflippo"
 msgid "Flip"
-msgstr "3dflippo"
+msgstr "Oglindire"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29807,11 +29697,8 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Viteză"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, fuzzy, kde-format
-#| msgid "Change"
 msgid "Speed Change"
-msgstr "Schimbă"
+msgstr "Viteză"
 
 #: src/jobs/speedtask.cpp:56
 #, fuzzy, kde-format
@@ -30890,9 +30777,6 @@ msgstr "Adaugă efect"
 msgid "Add Transition"
 msgstr "Adaugă tranziție"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Tranziții"
 
@@ -31068,12 +30952,9 @@ msgid ""
 "Do you want to proceed?"
 msgstr ""
 
-#: src/mainwindow.cpp:1652
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgctxt "@title:window"
 msgid "Reset Configuration"
-msgstr "Configurare dispozitiv"
+msgstr "Resetează configurația"
 
 #: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
@@ -31245,10 +31126,8 @@ msgstr ""
 msgid "Insert"
 msgstr "Inserare"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
-#, kde-format
 msgid "Scopes"
-msgstr ""
+msgstr "Osciloscoape"
 
 #: src/mainwindow.cpp:2658
 #, fuzzy, kde-format
@@ -43956,12 +43835,8 @@ msgstr "50%"
 msgid "High"
 msgstr ""
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, fuzzy, kde-format
-#| msgid "Encoder threads"
 msgid "Encoder"
-msgstr "Fire de codare"
+msgstr "Codificator"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -44070,11 +43945,8 @@ msgstr "Coadă de lucrări"
 msgid "Start Job"
 msgstr "Pornește lucrarea"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Curăță"
+msgstr "Curățare"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -45076,12 +44948,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr ""
 
+msgid "Made from Kdenlive"
+msgstr "Creat pe baza Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Hardware"
+
+msgid "Show in Folder"
+msgstr "Arată în dosar"
+
+msgid "What went wrong"
+msgstr "Ce nu a mers bine"
+
+msgid "Remove from the list"
+msgstr "Elimină din listă"
+
+msgid "Render Queue"
+msgstr "Coadă de randare"
+
+msgid "Finished films will be here"
+msgstr "Filmele finalizate vor apărea aici"
+
+msgid "Start Export"
+msgstr "Începe exportul"
+
+msgid "Plays everywhere"
+msgstr "Se redă oriunde"
+
+msgid "Smaller file"
+msgstr "Fișier mai mic"
+
+msgid "For the web"
+msgstr "Pentru web"
+
+msgid "For further work"
+msgstr "Pentru editare"
+
+msgid "Short loop"
+msgstr "Buclă scurtă"
+
+msgid "Sound only"
+msgstr "Doar sunet"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automat"
 
+msgid "Graphics Card"
+msgstr "Placă grafică"
+
 msgid "Processor"
 msgstr "Procesor"
+
+msgid "Whole Film"
+msgstr "Filmul întreg"
+
+msgid "Marked Part"
+msgstr "Partea marcată"
+
+msgid "File Name"
+msgstr "Nume fișier"
+
+msgid "What to Export"
+msgstr "Ce se exportă"
+
+msgid "All Settings…"
+msgstr "Toate setările…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Acest tip de fișier nu poate fi creat aici: lipsește codificatorul"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "Constantă"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Optimă"
 
 msgctxt "quality"
 msgid "High"
@@ -45091,9 +45035,113 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "Mediu"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "Fișier mic"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Procesor"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Toate nucleele"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Rapide"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Economice"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Jumătate"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Personalizat"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Nuclee rapide"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Nuclee economice"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Plăci grafice"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Măsoară viteza"
+
+msgid "Looking for graphics cards…"
+msgstr "Se caută plăci grafice…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Modul neuronal"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Nu a fost găsit în acest dispozitiv: efectele neuronale rulează pe plăcile grafice."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Se măsoară…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Placă dedicată · %1 GB de memorie proprie"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Integrată în procesor"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · preia efectele neuronale, plăcile grafice rămân libere"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Superrezoluție de la 360p la 1440p: %1 cadre pe secundă · preia %2% din lucru"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 din %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Nu s-a găsit nicio placă grafică potrivită pentru calcule: efectele neuronale vor fi generate doar la exportul filmului."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Toate plăcile sunt dezactivate: efectele neuronale vor fi generate doar la exportul filmului."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Lucrul se împarte singur: fiecare placă primește atâtea cadre câte poate termina la timp."
+
+msgid "Neural effects run on this card."
+msgstr "Efectele neuronale rulează pe această placă."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "Transformare"
+
 msgctxt "inspector"
 msgid "Position"
 msgstr "Poziție"
+
+msgctxt "inspector"
+msgid "Rotation"
+msgstr "Rotire"
 
 msgctxt "inspector"
 msgid "Horizontal"
@@ -45103,6 +45151,31 @@ msgctxt "inspector"
 msgid "Vertical"
 msgstr "Vertical"
 
+msgid "Cropping"
+msgstr "Decupare"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Stânga"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Dreapta"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Sus"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Jos"
+
+msgid "Corner Radius"
+msgstr "Colțuri rotunjite"
+
+msgid "Composite"
+msgstr "Compoziție"
+
 msgctxt "inspector"
 msgid "Opacity"
 msgstr "Opacitate"
@@ -45111,13 +45184,67 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "Invers"
 
+msgid "Keep Pitch"
+msgstr "Păstrează tonul"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Mișcare fluidă"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Interpolare cadre"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Superrezoluție"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Detaliu"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Curățare"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Panoramare"
+
+msgid "Left / Right"
+msgstr "Stânga / dreapta"
+
+msgid "Select a clip to change it"
+msgstr "Selectează un clip pentru a-l modifica"
+
 msgctxt "page"
 msgid "Media"
 msgstr "Media"
 
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Osciloscoape"
+
+msgid "Mixer"
+msgstr "Mixer"
+
+msgid "Inspector"
+msgstr "Inspector"
+
+msgid "Export"
+msgstr "Export"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "Lift"
+
 msgctxt "color wheel"
 msgid "Gamma"
-msgstr "Gama"
+msgstr "Gamma"
 
 msgctxt "color wheel"
 msgid "Gain"
@@ -45127,14 +45254,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Editează"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Procesor"
+msgctxt "page"
+msgid "Export"
+msgstr "Export"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Personalizat"
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Editorul video al FavorOS, creat pe baza Kdenlive."
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Curăță"
+msgid "Color Wheels"
+msgstr "Roți de culoare"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Glisare"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Editare rulantă"
+
+msgid "Roll Tool"
+msgstr "Instrument de editare rulantă"
+
+msgid "Slide Tool"
+msgstr "Instrument de glisare"
+
+msgid "Save zone"
+msgstr "Salvează zona"
+
+msgid "Neural"
+msgstr "Neuronale"
+
+msgid "Smooth Motion"
+msgstr "Mișcare fluidă"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "O rețea neuronală desenează cadrele lipsă ale unui clip încetinit sau cu puține cadre pe secundă."
+
+msgid "Super Scale"
+msgstr "Superrezoluție"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "O rețea neuronală redesenează un clip mic sau neclar la rezoluție înaltă și adaugă detaliile lipsă."
+
+msgid "Detail"
+msgstr "Detaliu"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Automată,Ușoară,Rapidă,Optimă"

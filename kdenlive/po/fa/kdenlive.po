@@ -1,0 +1,564 @@
+msgid ""
+msgstr ""
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Made from Kdenlive"
+msgstr "ساخته‌شده بر پایهٔ Kdenlive"
+
+msgid "Favor Cut"
+msgstr "Favor Cut"
+
+msgid "Favor Cut crashed on last start."
+msgstr "Favor Cut در آخرین اجرا از کار افتاد."
+
+msgid "Reset Configuration"
+msgstr "بازنشانی پیکربندی"
+
+msgid "Starting…"
+msgstr "در حال شروع…"
+
+msgid "Start Normally"
+msgstr "اجرای عادی"
+
+msgid "What's New"
+msgstr "تازه‌ها"
+
+msgid "Continue"
+msgstr "ادامه"
+
+msgid "Open Project…"
+msgstr "باز کردن پروژه…"
+
+msgid "Open Recent"
+msgstr "باز کردن موارد اخیر"
+
+msgid "Clear History of Recent Projects"
+msgstr "پاک کردن تاریخچهٔ پروژه‌های اخیر"
+
+msgid "Remove file from list"
+msgstr "حذف فایل از فهرست"
+
+msgid "New Project…"
+msgstr "پروژهٔ جدید…"
+
+msgid "New From Profile"
+msgstr "جدید از روی پروفایل"
+
+msgid "Clear History of Recent Profiles"
+msgstr "پاک کردن تاریخچهٔ پروفایل‌های اخیر"
+
+msgid "Remove profile from list"
+msgstr "حذف پروفایل از فهرست"
+
+msgid "Show on Startup"
+msgstr "نمایش هنگام شروع"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut در آخرین اجرا از کار افتاد. پیکربندی بازنشانی و برنامه دوباره اجرا شود؟"
+
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgid "Help us make Favor Cut even better"
+msgstr "کمک کنید Favor Cut را باز هم بهتر کنیم"
+
+msgid "Contribute…"
+msgstr "مشارکت…"
+
+msgid "Donate…"
+msgstr "کمک مالی…"
+
+msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
+msgstr "<h3>به راه‌اندازی سریع Favor Cut خوش آمدید</h3>"
+
+msgid "Always Use Dark Color Theme"
+msgstr "همیشه از پوستهٔ رنگی تیره استفاده شود"
+
+msgid "<b>Default Project Profile</b>"
+msgstr "<b>پروفایل پیش‌فرض پروژه</b>"
+
+msgid "Horizontal"
+msgstr "افقی"
+
+msgid "Vertical"
+msgstr "عمودی"
+
+msgid "Resolution"
+msgstr "وضوح تصویر"
+
+msgid "Frame Rate"
+msgstr "نرخ فریم"
+
+msgid "Interlaced"
+msgstr "درهم‌تنیده"
+
+msgid "Video Tracks"
+msgstr "ترک‌های ویدیو"
+
+msgid "Audio Tracks"
+msgstr "ترک‌های صدا"
+
+msgid "This can always be changed later in the Settings."
+msgstr "این را بعداً همیشه می‌توان در تنظیمات تغییر داد."
+
+msgid "Check Online Documentation"
+msgstr "مشاهدهٔ مستندات برخط"
+
+msgid "Start Editing"
+msgstr "شروع تدوین"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "سخت‌افزار"
+
+msgid "Capture"
+msgstr "ضبط"
+
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Default"
+msgstr "پیش‌فرض"
+
+msgid "Play"
+msgstr "بازی"
+
+msgid "Show in Folder"
+msgstr "نمایش در پوشه"
+
+msgid "What went wrong"
+msgstr "چه مشکلی پیش آمد"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Remove from the list"
+msgstr "حذف از فهرست"
+
+msgid "Render Queue"
+msgstr "صف برون‌بری"
+
+msgid "Finished films will be here"
+msgstr "فیلم‌های آماده اینجا نمایش داده می‌شوند"
+
+msgid "Start Export"
+msgstr "شروع برون‌بری"
+
+msgid "Plays everywhere"
+msgstr "همه‌جا پخش می‌شود"
+
+msgid "Smaller file"
+msgstr "فایل کوچک‌تر"
+
+msgid "For the web"
+msgstr "برای وب"
+
+msgid "For further work"
+msgstr "برای ویرایش بعدی"
+
+msgid "Short loop"
+msgstr "حلقهٔ کوتاه"
+
+msgid "Sound only"
+msgstr "فقط صدا"
+
+msgctxt "encoder"
+msgid "Automatic"
+msgstr "خودکار"
+
+msgid "Graphics Card"
+msgstr "کارت گرافیک"
+
+msgid "Processor"
+msgstr "پردازنده"
+
+msgid "Whole Film"
+msgstr "کل فیلم"
+
+msgid "Marked Part"
+msgstr "بخش علامت‌گذاری‌شده"
+
+msgid "Format"
+msgstr "قالب‌بندی"
+
+msgid "File Name"
+msgstr "نام فایل"
+
+msgid "Folder"
+msgstr "پوشه"
+
+msgid "Quality"
+msgstr "کیفیت"
+
+msgid "Encoder"
+msgstr "رمزگذار"
+
+msgid "What to Export"
+msgstr "چه چیزی برون‌بری شود"
+
+msgid "All Settings…"
+msgstr "همهٔ تنظیمات…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "این نوع فایل را نمی‌توان اینجا ساخت: رمزگذار لازم موجود نیست"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "ثابت"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "بهترین"
+
+msgctxt "quality"
+msgid "High"
+msgstr "بالا"
+
+msgctxt "quality"
+msgid "Medium"
+msgstr "متوسط"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "فایل کوچک"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "پردازنده"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "همهٔ هسته‌ها"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "سریع"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "کم‌مصرف"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "نیمی"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "سفارشی"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "هسته‌های سریع"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "هسته‌های کم‌مصرف"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "کارت‌های گرافیک"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "اندازه‌گیری سرعت"
+
+msgid "Looking for graphics cards…"
+msgstr "در حال جستجوی کارت‌های گرافیک…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "واحد پردازش عصبی"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "در این دستگاه پیدا نشد: جلوه‌های عصبی روی کارت‌های گرافیک اجرا می‌شوند."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "در حال اندازه‌گیری…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "کارت مجزا · %1 گیگابایت حافظهٔ اختصاصی"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "یکپارچه با پردازنده"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · جلوه‌های عصبی را بر عهده می‌گیرد و کارت‌های گرافیک آزاد می‌مانند"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "بزرگ‌نمایی هوشمند از 360p به 1440p: %1 فریم در ثانیه · %2٪ از کار را بر عهده می‌گیرد"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 از %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "کارت گرافیکی با توان محاسباتی پیدا نشد: جلوه‌های عصبی فقط هنگام برون‌بری فیلم ترسیم می‌شوند."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "همهٔ کارت‌ها خاموش‌اند: جلوه‌های عصبی فقط هنگام برون‌بری فیلم ترسیم می‌شوند."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "کار خودبه‌خود تقسیم می‌شود: هر کارت به اندازه‌ای فریم می‌گیرد که بتواند به‌موقع تمام کند."
+
+msgid "Neural effects run on this card."
+msgstr "جلوه‌های عصبی روی این کارت اجرا می‌شوند."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "پیکسل"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "تبدیل"
+
+msgid "Zoom"
+msgstr "بزرگ‌نمایی"
+
+msgctxt "inspector"
+msgid "Position"
+msgstr "موقعیت"
+
+msgctxt "inspector"
+msgid "Rotation"
+msgstr "چرخش"
+
+msgid "Flip"
+msgstr "قرینه‌سازی"
+
+msgctxt "inspector"
+msgid "Horizontal"
+msgstr "افقی"
+
+msgctxt "inspector"
+msgid "Vertical"
+msgstr "عمودی"
+
+msgid "Cropping"
+msgstr "برش کادر"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "چپ"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "راست"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "بالا"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "پایین"
+
+msgid "Corner Radius"
+msgstr "گردی گوشه‌ها"
+
+msgid "Composite"
+msgstr "ترکیب"
+
+msgctxt "inspector"
+msgid "Opacity"
+msgstr "ماتی"
+
+msgid "Speed Change"
+msgstr "تغییر سرعت"
+
+msgid "Speed"
+msgstr "سرعت"
+
+msgid "Direction"
+msgstr "جهت"
+
+msgctxt "inspector"
+msgid "Reverse"
+msgstr "پخش وارونه"
+
+msgid "Keep Pitch"
+msgstr "حفظ زیروبمی صدا"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "حرکت روان"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "ساخت فریم میانی"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "بزرگ‌نمایی هوشمند"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "جزئیات"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "پاک‌سازی"
+
+msgid "Volume"
+msgstr "بلندی صدا"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "توازن صدا"
+
+msgid "Left / Right"
+msgstr "چپ / راست"
+
+msgid "Select a clip to change it"
+msgstr "برای تغییر، یک کلیپ انتخاب کنید"
+
+msgid "Video"
+msgstr "ویدیو"
+
+msgid "Audio"
+msgstr "صدا"
+
+msgid "Effects"
+msgstr "جلوه‌ها"
+
+msgctxt "page"
+msgid "Media"
+msgstr "رسانه"
+
+msgid "Transitions"
+msgstr "گذارها"
+
+msgid "Subtitles"
+msgstr "زیرنویس‌ها"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "اسکوپ‌ها"
+
+msgid "Mixer"
+msgstr "میکسر"
+
+msgid "Inspector"
+msgstr "بازرس"
+
+msgid "Export"
+msgstr "برون‌بری"
+
+msgid "Untitled"
+msgstr "بدون عنوان"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "سایه‌ها"
+
+msgctxt "color wheel"
+msgid "Gamma"
+msgstr "گاما"
+
+msgctxt "color wheel"
+msgid "Gain"
+msgstr "بهره"
+
+msgctxt "page"
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Color"
+msgstr "رنگ"
+
+msgctxt "page"
+msgid "Export"
+msgstr "برون‌بری"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "ویرایشگر ویدیوی FavorOS، ساخته‌شده بر پایهٔ Kdenlive."
+
+msgid "Library"
+msgstr "کتابخانه"
+
+msgid "Clean"
+msgstr "تمیز"
+
+msgid "Color Wheels"
+msgstr "چرخ‌های رنگ"
+
+msgctxt "general keyboard shortcuts"
+msgid "General"
+msgstr "عمومی"
+
+msgctxt "@title:window"
+msgid "Reset Configuration"
+msgstr "بازنشانی پیکربندی"
+
+msgid "Select"
+msgstr "انتخاب"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "لغزاندن"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "غلتاندن"
+
+msgid "Scopes"
+msgstr "اسکوپ‌ها"
+
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "پیش‌فرض"
+
+msgid "Record"
+msgstr "ضبط"
+
+msgid "Roll Tool"
+msgstr "ابزار غلتاندن"
+
+msgid "Slide Tool"
+msgstr "ابزار لغزاندن"
+
+msgid "Auto"
+msgstr "خودکار"
+
+msgid "Source"
+msgstr "مبدأ"
+
+msgid "Save zone"
+msgstr "ذخیرهٔ ناحیه"
+
+msgid "Neural"
+msgstr "شبکهٔ عصبی"
+
+msgid "Smooth Motion"
+msgstr "حرکت روان"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "فریم‌های جاافتادهٔ کلیپ کندشده یا کلیپی با نرخ فریم پایین را با شبکهٔ عصبی ترسیم می‌کند."
+
+msgid "Super Scale"
+msgstr "بزرگ‌نمایی هوشمند"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "کلیپ کوچک یا ناواضح را با وضوح بالا بازترسیم می‌کند و جزئیات جاافتاده را با شبکهٔ عصبی می‌افزاید."
+
+msgid "Detail"
+msgstr "جزئیات"
+
+msgid "Clean Up"
+msgstr "پاک‌سازی"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "خودکار,سبک,سریع,بهترین"

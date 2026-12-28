@@ -2952,13 +2952,6 @@ msgstr ""
 "зададената стойност. При отрицателна стойност се използва точната абсолютна "
 "стойност. Обхватът определя квадрат от четири пиксела около текущия пиксел."
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Посока"
 
@@ -3430,16 +3423,6 @@ msgstr "Рисуване на квадрат"
 msgid "Draw a colored box on the input video"
 msgstr "Рисуване на цветен правоъгълник върху входното видео"
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Цвят"
 
@@ -4155,8 +4138,6 @@ msgstr "fspp"
 msgid "Fast and simple postprocessing"
 msgstr "Бърза и лесна последваща обработка"
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, kde-format
 msgid "Quality"
 msgstr "Качество"
 
@@ -7554,12 +7535,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Продължителност"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "Субтитри"
 
@@ -26440,18 +26415,12 @@ msgstr "Създадено от KDE"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut се срина при последното стартиране."
 
-#: src/dialogs/Simplesplash.qml:210
-#, kde-format
 msgid "Reset Configuration"
 msgstr "Нулиране на конфигурацията"
 
-#: src/dialogs/Simplesplash.qml:238
-#, kde-format
 msgid "Start Normally"
 msgstr "Нормално стартиране"
 
@@ -26464,13 +26433,9 @@ msgstr ""
 "Kdenlive беше обновен. Ако ви харесва, обмислете <a href=\"%1\">участие</a> "
 "или помогнете с <a href=\"%2\">финансиране</a>."
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
 msgstr "Какво ново"
 
-#: src/dialogs/Simplesplash.qml:321
-#, kde-format
 msgid "Continue"
 msgstr "Продължаване"
 
@@ -27213,85 +27178,51 @@ msgstr "59.94 fps"
 msgid "60 fps"
 msgstr "60 fps"
 
-#: src/dialogs/Splash.qml:307
-#, kde-format
 msgid "Open Project…"
 msgstr "Отваряне на проект…"
 
-#: src/dialogs/Splash.qml:334
-#, kde-format
 msgid "Open Recent"
 msgstr "Отваряне на скорошни"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr "Изчистване на историята на скорошни проекти"
+msgstr "Изчистване на историята на скорошните проекти"
 
-#: src/dialogs/Splash.qml:451
-#, kde-format
 msgid "Remove file from list"
-msgstr "Премахване на файл от списъка"
+msgstr "Премахване на файла от списъка"
 
-#: src/dialogs/Splash.qml:477
-#, kde-format
 msgid "New Project…"
 msgstr "Нов проект…"
 
-#: src/dialogs/Splash.qml:505
-#, kde-format
 msgid "New From Profile"
-msgstr "Ново от профил"
+msgstr "Нов от профил"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Изчистване на историята на скорошни профили"
+msgstr "Изчистване на историята на скорошните профили"
 
-#: src/dialogs/Splash.qml:607
-#, kde-format
 msgid "Remove profile from list"
-msgstr "Премахване на профил от списъка"
+msgstr "Премахване на профила от списъка"
 
-#: src/dialogs/Splash.qml:646
-#, kde-format
 msgid "Show on Startup"
 msgstr "Показване при стартиране"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut се срина при последното стартиране. Нулиране на конфигурацията и "
-"рестартиране?"
+msgstr "Favor Cut се срина при последното стартиране. Нулиране на конфигурацията и рестартиране?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Помогнете ни да направим Favor Cut още по-добър"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
 msgstr "Принос…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
 msgstr "Дарение…"
 
-#: src/dialogs/Splash.qml:824
-#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Добре дошли в Бързи настройки на Favor Cut</h3>"
+msgstr "<h3>Добре дошли в бързата настройка на Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Винаги да се използва тъмна цветова тема"
 
-#: src/dialogs/Splash.qml:842
-#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Профил на проекта по подразбиране</b>"
 
@@ -27301,44 +27232,24 @@ msgstr "<b>Профил на проекта по подразбиране</b>"
 msgid "Resolution"
 msgstr "Резолюция"
 
-#: src/dialogs/Splash.qml:986
-#, kde-format
 msgid "Frame Rate"
 msgstr "Честота на кадрите"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
-msgstr "Презредова"
+msgstr "Презредово"
 
-#: src/dialogs/Splash.qml:1028
-#, kde-format
 msgid "Video Tracks"
-msgstr "Видео пътеки"
+msgstr "Видеопътеки"
 
-#: src/dialogs/Splash.qml:1037
-#, kde-format
 msgid "Audio Tracks"
 msgstr "Звукови пътеки"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "Това винаги може да бъде променено по-късно в Настройки."
+msgstr "Това винаги може да бъде променено по-късно в настройките."
 
-#: src/dialogs/Splash.qml:1089
-#, kde-format
 msgid "Check Online Documentation"
-msgstr "Проверка на онлайн документацията"
+msgstr "Преглед на онлайн документацията"
 
-#: src/dialogs/Splash.qml:1098
-#, kde-format
 msgid "Start Editing"
 msgstr "Начало на редактирането"
 
@@ -29281,10 +29192,8 @@ msgstr "Вертикално обръщане"
 msgid "Remove background using AI model"
 msgstr "Премахване на фона с ИИ"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr "Огледално обръщане"
+msgstr "Обръщане"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29668,10 +29577,8 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Скорост на клип"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
-msgstr "Промяна на скоростта"
+msgstr "Смяна на скорост"
 
 #: src/jobs/speedtask.cpp:56
 #, kde-format
@@ -30710,9 +30617,6 @@ msgstr "Добавяне на ефект"
 msgid "Add Transition"
 msgstr "Добавяне на преход"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Преходи"
 
@@ -30899,8 +30803,6 @@ msgstr ""
 "Това ще изтрие конфигурационния файл на Favor Cut и ще рестартира "
 "приложението. Желаете ли да продължите?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Нулиране на конфигурацията"
@@ -43246,9 +43148,6 @@ msgstr "75%"
 msgid "High"
 msgstr "Високо"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
 msgstr "Енкодер"
 
@@ -43354,9 +43253,6 @@ msgstr "Опашка от задачи"
 msgid "Start Job"
 msgstr "Стартиране на задача"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
 msgstr "Почистване"
 
@@ -44283,16 +44179,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ч"
 
+msgid "Made from Kdenlive"
+msgstr "Създадено на основата на Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Хардуер"
+
+msgid "Show in Folder"
+msgstr "Показване в папката"
+
+msgid "What went wrong"
+msgstr "Какво се обърка"
+
+msgid "Remove from the list"
+msgstr "Премахване от списъка"
+
+msgid "Render Queue"
+msgstr "Опашка за експортиране"
+
+msgid "Finished films will be here"
+msgstr "Тук ще се появят готовите филми"
+
+msgid "Start Export"
+msgstr "Начало на експорта"
+
+msgid "Plays everywhere"
+msgstr "Работи навсякъде"
+
+msgid "Smaller file"
+msgstr "По-малък файл"
+
+msgid "For the web"
+msgstr "За уеб"
+
+msgid "For further work"
+msgstr "За обработка"
+
+msgid "Short loop"
+msgstr "Кратък цикъл"
+
+msgid "Sound only"
+msgstr "Само звук"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Автоматично"
 
+msgid "Graphics Card"
+msgstr "Видеокарта"
+
 msgid "Processor"
 msgstr "Процесор"
 
+msgid "Whole Film"
+msgstr "Целият филм"
+
+msgid "Marked Part"
+msgstr "Маркирана част"
+
+msgid "File Name"
+msgstr "Име на файла"
+
+msgid "What to Export"
+msgstr "Какво да се експортира"
+
+msgid "All Settings…"
+msgstr "Всички настройки…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Такъв файл не може да се създаде тук: липсва енкодер"
+
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Фиксиран"
+msgstr "Постоянно"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Най-добро"
 
 msgctxt "quality"
 msgid "High"
@@ -44302,9 +44266,105 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "Средно"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "Малък файл"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Процесор"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Всички ядра"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Бързи"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Икономични"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Половината"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "По избор"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Бързи ядра"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Икономични ядра"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Видеокарти"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Измерване на скоростта"
+
+msgid "Looking for graphics cards…"
+msgstr "Търсене на видеокарти…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Невронен модул"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Не е намерен в това устройство: невронните ефекти работят на видеокартите."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Измерване…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Отделна видеокарта · %1 ГБ собствена памет"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Вградена в процесора"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · поема невронните ефекти, видеокартите остават свободни"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Умно увеличение от 360p до 1440p: %1 кадъра в секунда · поема %2% от работата"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 от %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Не е намерена видеокарта, която може да изчислява: невронните ефекти ще се изрисуват едва при експортиране на филма."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Всички видеокарти са изключени: невронните ефекти ще се изрисуват едва при експортиране на филма."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Работата се разпределя сама: всяка видеокарта получава толкова кадри, колкото успява да завърши навреме."
+
+msgid "Neural effects run on this card."
+msgstr "Невронните ефекти работят на тази видеокарта."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "пкс"
+
 msgctxt "inspector"
 msgid "Transform"
-msgstr "Трансформиране"
+msgstr "Трансформация"
 
 msgctxt "inspector"
 msgid "Position"
@@ -44312,7 +44372,7 @@ msgstr "Позиция"
 
 msgctxt "inspector"
 msgid "Rotation"
-msgstr "Ротация"
+msgstr "Завъртане"
 
 msgctxt "inspector"
 msgid "Horizontal"
@@ -44322,21 +44382,30 @@ msgctxt "inspector"
 msgid "Vertical"
 msgstr "Вертикално"
 
+msgid "Cropping"
+msgstr "Изрязване"
+
 msgctxt "inspector"
 msgid "Crop Left"
-msgstr "Изрязване отляво"
+msgstr "Вляво"
 
 msgctxt "inspector"
 msgid "Crop Right"
-msgstr "Изрязване отдясно"
+msgstr "Вдясно"
 
 msgctxt "inspector"
 msgid "Crop Top"
-msgstr "Изрязване отгоре"
+msgstr "Горе"
 
 msgctxt "inspector"
 msgid "Crop Bottom"
-msgstr "Изрязване отдолу"
+msgstr "Долу"
+
+msgid "Corner Radius"
+msgstr "Заобляне на ъглите"
+
+msgid "Composite"
+msgstr "Композиране"
 
 msgctxt "inspector"
 msgid "Opacity"
@@ -44344,11 +44413,44 @@ msgstr "Непрозрачност"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "Обръщане"
+msgstr "Отзад напред"
+
+msgid "Keep Pitch"
+msgstr "Запазване на тона"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Плавно движение"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Дорисуване на кадри"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Умно увеличение"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Детайлност"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Почистване"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Панорама"
+
+msgid "Left / Right"
+msgstr "Ляво / дясно"
+
+msgid "Select a clip to change it"
+msgstr "Изберете клип, за да го промените"
 
 msgctxt "page"
 msgid "Media"
@@ -44357,6 +44459,15 @@ msgstr "Медия"
 msgctxt "panel"
 msgid "Scopes"
 msgstr "Видеоанализатори"
+
+msgid "Mixer"
+msgstr "Миксер"
+
+msgid "Inspector"
+msgstr "Инспектор"
+
+msgid "Export"
+msgstr "Експортиране"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44374,18 +44485,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Редактирай"
 
+msgctxt "page"
+msgid "Export"
+msgstr "Експортиране"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Видеоредакторът на FavorOS, създаден на основата на Kdenlive."
+
+msgid "Color Wheels"
+msgstr "Цветни колела"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Приплъзване"
+
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "Въртене около оста Z"
+msgstr "Превъртане"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Процесор"
+msgid "Roll Tool"
+msgstr "Инструмент за превъртане"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Потребителски"
+msgid "Slide Tool"
+msgstr "Инструмент за приплъзване"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Почистване"
+msgid "Save zone"
+msgstr "Запазване на зоната"
+
+msgid "Neural"
+msgstr "Невронни мрежи"
+
+msgid "Smooth Motion"
+msgstr "Плавно движение"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Невронна мрежа дорисува липсващите кадри на забавен клип или на клип с ниска кадрова честота."
+
+msgid "Super Scale"
+msgstr "Умно увеличение"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Невронна мрежа прерисува малък или неясен клип с висока резолюция и добавя липсващите детайли."
+
+msgid "Detail"
+msgstr "Детайлност"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Автоматично,Леко,Бързо,Най-добро"

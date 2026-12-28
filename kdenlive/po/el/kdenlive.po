@@ -2954,13 +2954,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Κατεύθυνση"
 
@@ -3426,16 +3419,6 @@ msgstr "Σχεδίαση άξονα"
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Χρώμα"
 
@@ -4135,8 +4118,6 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
 msgid "Quality"
 msgstr "Ποιότητα"
 
@@ -7504,15 +7485,8 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Διάρκεια"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, fuzzy, kde-format
-#| msgid "untitled"
 msgid "Subtitles"
-msgstr "Χωρίς τίτλο"
+msgstr "Υπότιτλοι"
 
 #: data/effects/avfilter/subtitles.xml:5
 #, kde-format
@@ -26347,22 +26321,14 @@ msgstr ""
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "Το Favor Cut κατέρρευσε στην τελευταία εκκίνηση."
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgid "Reset Configuration"
-msgstr "Διαμόρφωση συσκευών"
+msgstr "Επαναφορά ρυθμίσεων"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "1st Color"
 msgid "Start Normally"
-msgstr "1ο χρώμα"
+msgstr "Κανονική εκκίνηση"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -26371,16 +26337,11 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "Τι νέο υπάρχει"
 
-#: src/dialogs/Simplesplash.qml:321
-#, fuzzy, kde-format
-#| msgid "Contains proxies"
 msgid "Continue"
-msgstr "Περιέχει διαμεσολαβητές"
+msgstr "Συνέχεια"
 
 #: src/dialogs/speechdialog.cpp:44
 #, fuzzy, kde-format
@@ -27145,95 +27106,53 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "Open Project…"
-msgstr "Αρχειοθέτηση έργου…"
+msgstr "Άνοιγμα έργου…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Άνοιγμα εγγράφου"
+msgstr "Άνοιγμα πρόσφατων"
 
-#: src/dialogs/Splash.qml:342
-#, fuzzy, kde-format
-#| msgid "Render Project"
 msgid "Clear History of Recent Projects"
-msgstr "Υλοποίηση βίντεο έργου"
+msgstr "Καθαρισμός ιστορικού πρόσφατων έργων"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove file"
 msgid "Remove file from list"
-msgstr "Αφαίρεση αρχείου"
+msgstr "Αφαίρεση αρχείου από τη λίστα"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "Αρχειοθέτηση έργου…"
+msgstr "Νέο έργο…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Video Profile"
 msgid "New From Profile"
-msgstr "Προφίλ βίντεο"
+msgstr "Νέο από προφίλ"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "Καθαρισμός ιστορικού πρόσφατων προφίλ"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Delete transition from clip"
 msgid "Remove profile from list"
-msgstr "Διαγραφή μετάβασης από το κλιπ"
+msgstr "Αφαίρεση προφίλ από τη λίστα"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Set zone start"
 msgid "Show on Startup"
-msgstr "Ορισμός αρχής ζώνης"
+msgstr "Εμφάνιση κατά την εκκίνηση"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
+msgstr "Το Favor Cut κατέρρευσε στην τελευταία εκκίνηση. Επαναφορά ρυθμίσεων και επανεκκίνηση;"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "Βοηθήστε μας να κάνουμε το Favor Cut ακόμη καλύτερο"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "Συνεισφορά…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr ""
+msgstr "Δωρεά…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "Required for Kdenlive"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "Απαιτείται για το Favor Cut"
+msgstr "<h3>Καλώς ορίσατε στη γρήγορη ρύθμιση του Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "Χρήση πάντα σκούρου θέματος χρωμάτων"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Default Profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "Προκαθορισμένο προφίλ"
+msgstr "<b>Προεπιλεγμένο προφίλ έργου</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27241,51 +27160,26 @@ msgstr "Προκαθορισμένο προφίλ"
 msgid "Resolution"
 msgstr "Ανάλυση"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame Rate:"
 msgid "Frame Rate"
-msgstr "Συχνότητα καρέ:"
+msgstr "Συχνότητα καρέ"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
-msgstr "Πεπλεγμένo"
+msgstr "Πεπλεγμένο"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks"
 msgid "Video Tracks"
 msgstr "Κομμάτια βίντεο"
 
-#: src/dialogs/Splash.qml:1037
-#, fuzzy, kde-format
-#| msgid "Audio tracks"
 msgid "Audio Tracks"
-msgstr "Ηχητικά κομμάτια"
+msgstr "Κομμάτια ήχου"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "Αυτό μπορεί πάντα να αλλάξει αργότερα στις Ρυθμίσεις."
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgid "Document to open"
 msgid "Check Online Documentation"
-msgstr "Έγγραφο για άνοιγμα"
+msgstr "Προβολή τεκμηρίωσης στο διαδίκτυο"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
-#| msgid "Select Transition"
 msgid "Start Editing"
-msgstr "Επιλογή μετάβασης"
+msgstr "Έναρξη επεξεργασίας"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, fuzzy, kde-format
@@ -29242,10 +29136,8 @@ msgstr "Κατακόρυφη"
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr ""
+msgstr "Καθρέφτισμα"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29650,11 +29542,8 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Ταχύτητα"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, fuzzy, kde-format
-#| msgid "Change"
 msgid "Speed Change"
-msgstr "Τροποποίηση"
+msgstr "Ταχύτητα"
 
 #: src/jobs/speedtask.cpp:56
 #, kde-format
@@ -30736,9 +30625,6 @@ msgstr "Προσθήκη εφέ"
 msgid "Add Transition"
 msgstr "Προσθήκη μετάβασης"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Μεταβάσεις"
 
@@ -30930,12 +30816,9 @@ msgid ""
 "Do you want to proceed?"
 msgstr ""
 
-#: src/mainwindow.cpp:1652
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgctxt "@title:window"
 msgid "Reset Configuration"
-msgstr "Διαμόρφωση συσκευών"
+msgstr "Επαναφορά ρυθμίσεων"
 
 #: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
@@ -31108,10 +30991,8 @@ msgstr ""
 msgid "Insert"
 msgstr "Παρεμβολή"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
-#, kde-format
 msgid "Scopes"
-msgstr ""
+msgstr "Παλμογράφοι"
 
 #: src/mainwindow.cpp:2658
 #, fuzzy, kde-format
@@ -43767,12 +43648,8 @@ msgstr "50%"
 msgid "High"
 msgstr ""
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, fuzzy, kde-format
-#| msgid "Encoder threads"
 msgid "Encoder"
-msgstr "Νήματα αποκωδικοποιητή"
+msgstr "Κωδικοποιητής"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -43879,11 +43756,8 @@ msgstr "Λίστα αναμονής εργασιών"
 msgid "Start Job"
 msgstr "Έναρξη εργασίας"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Εκκαθάριση"
+msgstr "Καθαρισμός"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -44857,12 +44731,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr ""
 
+msgid "Made from Kdenlive"
+msgstr "Βασισμένο στο Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Υλικό"
+
+msgid "Show in Folder"
+msgstr "Εμφάνιση στον φάκελο"
+
+msgid "What went wrong"
+msgstr "Τι πήγε στραβά"
+
+msgid "Remove from the list"
+msgstr "Αφαίρεση από τη λίστα"
+
+msgid "Render Queue"
+msgstr "Ουρά εξαγωγής"
+
+msgid "Finished films will be here"
+msgstr "Οι έτοιμες ταινίες θα εμφανίζονται εδώ"
+
+msgid "Start Export"
+msgstr "Έναρξη εξαγωγής"
+
+msgid "Plays everywhere"
+msgstr "Παίζει παντού"
+
+msgid "Smaller file"
+msgstr "Μικρότερο αρχείο"
+
+msgid "For the web"
+msgstr "Για τον ιστό"
+
+msgid "For further work"
+msgstr "Για επεξεργασία"
+
+msgid "Short loop"
+msgstr "Σύντομη επανάληψη"
+
+msgid "Sound only"
+msgstr "Μόνο ήχος"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Αυτόματα"
 
+msgid "Graphics Card"
+msgstr "Κάρτα γραφικών"
+
 msgid "Processor"
 msgstr "Επεξεργαστής"
+
+msgid "Whole Film"
+msgstr "Ολόκληρη η ταινία"
+
+msgid "Marked Part"
+msgstr "Επισημασμένο τμήμα"
+
+msgid "File Name"
+msgstr "Όνομα αρχείου"
+
+msgid "What to Export"
+msgstr "Τι θα εξαχθεί"
+
+msgid "All Settings…"
+msgstr "Όλες οι ρυθμίσεις…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Δεν είναι δυνατή η δημιουργία τέτοιου αρχείου εδώ: λείπει ο κωδικοποιητής"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "Σταθερή"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Βέλτιστη"
 
 msgctxt "quality"
 msgid "High"
@@ -44871,6 +44817,106 @@ msgstr "Υψηλή"
 msgctxt "quality"
 msgid "Medium"
 msgstr "Μεσαίο"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "Μικρό αρχείο"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Επεξεργαστής"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Όλοι οι πυρήνες"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Γρήγοροι"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Οικονομικοί"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Οι μισοί"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Γρήγοροι πυρήνες"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Οικονομικοί πυρήνες"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Κάρτες γραφικών"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Μέτρηση ταχύτητας"
+
+msgid "Looking for graphics cards…"
+msgstr "Αναζήτηση καρτών γραφικών…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Νευρωνική μονάδα"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Δεν βρέθηκε σε αυτήν τη συσκευή: τα νευρωνικά εφέ εκτελούνται στις κάρτες γραφικών."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Μέτρηση…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Ξεχωριστή κάρτα · %1 GB δικής της μνήμης"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Ενσωματωμένη στον επεξεργαστή"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · αναλαμβάνει τα νευρωνικά εφέ, οι κάρτες γραφικών μένουν ελεύθερες"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Υπερανάλυση από 360p σε 1440p: %1 καρέ ανά δευτερόλεπτο · αναλαμβάνει το %2% της εργασίας"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 από %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Δεν βρέθηκε κάρτα γραφικών με δυνατότητα υπολογισμών: τα νευρωνικά εφέ θα δημιουργηθούν μόνο κατά την εξαγωγή της ταινίας."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Όλες οι κάρτες είναι απενεργοποιημένες: τα νευρωνικά εφέ θα δημιουργηθούν μόνο κατά την εξαγωγή της ταινίας."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Η εργασία μοιράζεται αυτόματα: κάθε κάρτα παίρνει όσα καρέ προλαβαίνει να ολοκληρώσει."
+
+msgid "Neural effects run on this card."
+msgstr "Τα νευρωνικά εφέ εκτελούνται σε αυτήν την κάρτα."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "Μετασχηματισμός"
 
 msgctxt "inspector"
 msgid "Position"
@@ -44886,7 +44932,32 @@ msgstr "Οριζόντια"
 
 msgctxt "inspector"
 msgid "Vertical"
-msgstr "Κατακόρυφη"
+msgstr "Κατακόρυφα"
+
+msgid "Cropping"
+msgstr "Περικοπή"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Αριστερά"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Δεξιά"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Πάνω"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Κάτω"
+
+msgid "Corner Radius"
+msgstr "Ακτίνα γωνιών"
+
+msgid "Composite"
+msgstr "Σύνθεση"
 
 msgctxt "inspector"
 msgid "Opacity"
@@ -44896,13 +44967,63 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "Αντιστροφή"
 
+msgid "Keep Pitch"
+msgstr "Διατήρηση τόνου"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Ομαλή κίνηση"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Παρεμβολή καρέ"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Υπερανάλυση"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Λεπτομέρεια"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Καθαρισμός"
+
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Πανοραμική"
+
+msgid "Left / Right"
+msgstr "Αριστερά / δεξιά"
+
+msgid "Select a clip to change it"
+msgstr "Επιλέξτε ένα κλιπ για να το αλλάξετε"
+
 msgctxt "page"
 msgid "Media"
 msgstr "Πολυμέσα"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Παλμογράφοι"
+
+msgid "Mixer"
+msgstr "Μίκτης"
+
+msgid "Inspector"
+msgstr "Επιθεωρητής"
+
+msgid "Export"
+msgstr "Εξαγωγή"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "Σκιές"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -44916,10 +45037,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Επεξεργασία"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Επεξεργαστής"
+msgctxt "page"
+msgid "Export"
+msgstr "Εξαγωγή"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Εκκαθάριση"
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Το πρόγραμμα επεξεργασίας βίντεο του FavorOS, βασισμένο στο Kdenlive."
+
+msgid "Color Wheels"
+msgstr "Τροχοί χρώματος"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Ολίσθηση"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Κύλιση"
+
+msgid "Roll Tool"
+msgstr "Εργαλείο κύλισης"
+
+msgid "Slide Tool"
+msgstr "Εργαλείο ολίσθησης"
+
+msgid "Save zone"
+msgstr "Αποθήκευση ζώνης"
+
+msgid "Neural"
+msgstr "Νευρωνικά"
+
+msgid "Smooth Motion"
+msgstr "Ομαλή κίνηση"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Ένα νευρωνικό δίκτυο σχεδιάζει τα καρέ που λείπουν από ένα κλιπ σε αργή κίνηση ή με χαμηλό ρυθμό καρέ."
+
+msgid "Super Scale"
+msgstr "Υπερανάλυση"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Ένα νευρωνικό δίκτυο ξανασχεδιάζει ένα μικρό ή θολό κλιπ σε υψηλή ανάλυση και προσθέτει τις λεπτομέρειες που λείπουν."
+
+msgid "Detail"
+msgstr "Λεπτομέρεια"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Αυτόματη,Ελαφριά,Γρήγορη,Βέλτιστη"

@@ -2838,13 +2838,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "მიმართულება"
 
@@ -3287,16 +3280,6 @@ msgstr "ყუთის დახატვა"
 msgid "Draw a colored box on the input video"
 msgstr "გაფერადებული ყუთის დახატვა შეყვანილ ვიდეოზე"
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "ფერი"
 
@@ -3984,8 +3967,6 @@ msgstr "fspp"
 msgid "Fast and simple postprocessing"
 msgstr "სწრაფი და მარტივი პოსტპროცესინგი"
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, kde-format
 msgid "Quality"
 msgstr "ხარისხი"
 
@@ -7254,12 +7235,6 @@ msgstr "ი"
 msgid "Duration"
 msgstr "ხანგრძლოვობა"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "სუბტიტრები"
 
@@ -25458,18 +25433,12 @@ msgstr "შეიქმნა KDE-ის მიერ"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut ბოლო გაშვებისას ავარიულად დასრულდა."
 
-#: src/dialogs/Simplesplash.qml:210
-#, kde-format
 msgid "Reset Configuration"
 msgstr "კონფიგურაციის ჩამოყრა"
 
-#: src/dialogs/Simplesplash.qml:238
-#, kde-format
 msgid "Start Normally"
 msgstr "ნორმალურად დაწყება"
 
@@ -25482,13 +25451,9 @@ msgstr ""
 "Kdenlive განახლდა. თუ გნებავთ, <a href=\"%1\">ჩაერიოთ</a> ან დაგვეხმაროთ <a "
 "href=\"%2\">დაფინანსებაში</a>."
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
 msgstr "რა არის ახალი"
 
-#: src/dialogs/Simplesplash.qml:321
-#, kde-format
 msgid "Continue"
 msgstr "გაგრძელება"
 
@@ -26231,87 +26196,53 @@ msgstr "59.94 კადრი/წმ"
 msgid "60 fps"
 msgstr "60 კადრი/წმ"
 
-#: src/dialogs/Splash.qml:307
-#, kde-format
 msgid "Open Project…"
 msgstr "პროექტის გახსნა…"
 
-#: src/dialogs/Splash.qml:334
-#, kde-format
 msgid "Open Recent"
 msgstr "ბოლოს გახსნილი ფაილების გახსნა"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "უახლოესი პროექტების ისტორიის გაწმენდა"
 
-#: src/dialogs/Splash.qml:451
-#, kde-format
 msgid "Remove file from list"
-msgstr "სიიდან წაშლა"
+msgstr "ფაილის წაშლა სიიდან"
 
-#: src/dialogs/Splash.qml:477
-#, kde-format
 msgid "New Project…"
 msgstr "ახალი პროექტი…"
 
-#: src/dialogs/Splash.qml:505
-#, kde-format
 msgid "New From Profile"
 msgstr "ახალი პროფილიდან"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "უახლოესი პროფილების ისტორიის გაწმენდა"
 
-#: src/dialogs/Splash.qml:607
-#, kde-format
 msgid "Remove profile from list"
 msgstr "პროფილის წაშლა სიიდან"
 
-#: src/dialogs/Splash.qml:646
-#, kde-format
 msgid "Show on Startup"
 msgstr "გაშვებისას ჩვენება"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut ბოლო გაშვებისას ავარიულად დასრულდა. გნებავთ ჩამოყაროთ კონფიგურაციის "
-"ფაილები და გადატვირთოთ პროგრამა?"
+msgstr "Favor Cut ბოლო გაშვებისას ავარიულად დასრულდა. გნებავთ ჩამოყაროთ კონფიგურაციის ფაილები და გადატვირთოთ პროგრამა?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "დაგვეხმარეთ, Favor Cut უკეთესი გავხადოთ"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr "შემოწირულობა…"
+msgstr "მონაწილეობის მიღება…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
 msgstr "შეწირვა…"
 
-#: src/dialogs/Splash.qml:824
-#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
 msgstr "<h3>მოგესალმებათ Favor Cut-ის სწრაფი მორგება</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "მუქი თემის გამოყენება ყოველთვის"
 
-#: src/dialogs/Splash.qml:842
-#, kde-format
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>ნაგულისხმევი პროექტის პროფილის</b>"
+msgstr "<b>პროექტის ნაგულისხმევი პროფილი</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -26319,46 +26250,26 @@ msgstr "<b>ნაგულისხმევი პროექტის პრ�
 msgid "Resolution"
 msgstr "გარჩევადობა"
 
-#: src/dialogs/Splash.qml:986
-#, kde-format
 msgid "Frame Rate"
 msgstr "კადრების სიხშირე"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
 msgstr "ხაზგამოტოვებით"
 
-#: src/dialogs/Splash.qml:1028
-#, kde-format
 msgid "Video Tracks"
 msgstr "ვიდეობილიკები"
 
-#: src/dialogs/Splash.qml:1037
-#, kde-format
 msgid "Audio Tracks"
 msgstr "აუდიობილიკები"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "ამისი შეცვლა გარეგნობის პარამეტრებში ყოველთვის შეგიძლიათ."
+msgstr "ამის შეცვლა მოგვიანებით პარამეტრებში ყოველთვის შეგიძლიათ."
 
-#: src/dialogs/Splash.qml:1089
-#, kde-format
 msgid "Check Online Documentation"
-msgstr "ონლაინ-დოკუმენტაციის შემოწმება"
+msgstr "ონლაინ-დოკუმენტაციის ნახვა"
 
-#: src/dialogs/Splash.qml:1098
-#, kde-format
 msgid "Start Editing"
-msgstr "ჩასწორების დაწყება"
+msgstr "მონტაჟის დაწყება"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, kde-format
@@ -28273,8 +28184,6 @@ msgstr "ვერტიკალური გადაბრუნება"
 msgid "Remove background using AI model"
 msgstr "ფონის წაშლა ხი მოდელის გამოყენებით"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
 msgstr "გადაბრუნება"
 
@@ -28652,8 +28561,6 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "კლიპის სიჩქარე"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
 msgstr "სიჩქარის შეცვლა"
 
@@ -29683,9 +29590,6 @@ msgstr "ეფექტის დამატება"
 msgid "Add Transition"
 msgstr "გადასვლის დამატება"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "გადასვლები"
 
@@ -29870,11 +29774,9 @@ msgstr ""
 "ეს წაშლის Favor Cut-ის კონფიგურაციის ფაილს და გადატვირთავს აპლიკაციას. "
 "გააგრძელებთ?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
-msgstr "კონფიგურაციის გასუფთავება"
+msgstr "კონფიგურაციის ჩამოყრა"
 
 #: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
@@ -42125,11 +42027,8 @@ msgstr "75%"
 msgid "High"
 msgstr "მაღალი"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
-msgstr "ეკოდერი"
+msgstr "კოდერი"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -42233,11 +42132,8 @@ msgstr "დავალებების რიგი"
 msgid "Start Job"
 msgstr "დავალების გაშვება"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "მოსუფთავება"
+msgstr "გასუფთავება"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -43163,16 +43059,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1სთ"
 
+msgid "Made from Kdenlive"
+msgstr "შექმნილია Kdenlive-ის საფუძველზე"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "აპარატურა"
+
+msgid "Show in Folder"
+msgstr "საქაღალდეში ჩვენება"
+
+msgid "What went wrong"
+msgstr "რა მოხდა არასწორად"
+
+msgid "Remove from the list"
+msgstr "სიიდან ამოღება"
+
+msgid "Render Queue"
+msgstr "ექსპორტის რიგი"
+
+msgid "Finished films will be here"
+msgstr "მზა ფილმები აქ გამოჩნდება"
+
+msgid "Start Export"
+msgstr "ექსპორტის დაწყება"
+
+msgid "Plays everywhere"
+msgstr "ყველგან იხსნება"
+
+msgid "Smaller file"
+msgstr "უფრო მცირე ფაილი"
+
+msgid "For the web"
+msgstr "ვებისთვის"
+
+msgid "For further work"
+msgstr "დასამუშავებლად"
+
+msgid "Short loop"
+msgstr "მოკლე ციკლი"
+
+msgid "Sound only"
+msgstr "მხოლოდ ხმა"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "ავტომატური"
 
+msgid "Graphics Card"
+msgstr "ვიდეობარათი"
+
 msgid "Processor"
 msgstr "პროცესორი"
 
+msgid "Whole Film"
+msgstr "მთელი ფილმი"
+
+msgid "Marked Part"
+msgstr "მონიშნული ნაწილი"
+
+msgid "File Name"
+msgstr "ფაილის სახელი"
+
+msgid "What to Export"
+msgstr "რისი ექსპორტი"
+
+msgid "All Settings…"
+msgstr "ყველა პარამეტრი…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "ასეთი ფაილის შექმნა აქ შეუძლებელია: საჭირო კოდერი არ არის"
+
 msgctxt "quality"
 msgid "Fixed"
-msgstr "ფიქსირებული"
+msgstr "მუდმივი"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "საუკეთესო"
 
 msgctxt "quality"
 msgid "High"
@@ -43182,9 +43146,105 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "საშუალო"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "მცირე ფაილი"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "პროცესორი"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "ყველა ბირთვი"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "სწრაფი"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "ეკონომიური"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "ნახევარი"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "საკუთარი"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "სწრაფი ბირთვები"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "ეკონომიური ბირთვები"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "ვიდეობარათები"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "სიჩქარის გაზომვა"
+
+msgid "Looking for graphics cards…"
+msgstr "ვიდეობარათების ძებნა…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "ნეირომოდული"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "ამ მოწყობილობაში ვერ მოიძებნა: ნეიროეფექტები ვიდეობარათებზე მუშაობს."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "იზომება…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "ცალკე ვიდეობარათი · საკუთარი მეხსიერება %1 გბ"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "ჩაშენებულია პროცესორში"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · ნეიროეფექტებს თავის თავზე იღებს, ვიდეობარათები თავისუფალი რჩება"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "ჭკვიანი გადიდება 360p-დან 1440p-მდე: %1 კადრი წამში · იღებს სამუშაოს %2%-ს"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "გამოთვლების შემძლე ვიდეობარათი ვერ მოიძებნა: ნეიროეფექტები მხოლოდ ფილმის ექსპორტისას დაიხატება."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "ყველა ვიდეობარათი გამორთულია: ნეიროეფექტები მხოლოდ ფილმის ექსპორტისას დაიხატება."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "სამუშაო თავისით ნაწილდება: თითოეული ვიდეობარათი იმდენ კადრს იღებს, რამდენის დასრულებასაც დროულად ასწრებს."
+
+msgid "Neural effects run on this card."
+msgstr "ნეიროეფექტები ამ ვიდეობარათზე მუშაობს."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "პქს"
+
 msgctxt "inspector"
 msgid "Transform"
-msgstr "ტრასფორმირება"
+msgstr "ტრანსფორმაცია"
 
 msgctxt "inspector"
 msgid "Position"
@@ -43202,21 +43262,30 @@ msgctxt "inspector"
 msgid "Vertical"
 msgstr "ვერტიკალური"
 
+msgid "Cropping"
+msgstr "ჩამოჭრა"
+
 msgctxt "inspector"
 msgid "Crop Left"
-msgstr "მარცხნივ ამოჭრა"
+msgstr "მარცხნიდან"
 
 msgctxt "inspector"
 msgid "Crop Right"
-msgstr "მარჯვნივ ამოჭრა"
+msgstr "მარჯვნიდან"
 
 msgctxt "inspector"
 msgid "Crop Top"
-msgstr "ზედას ამოჭრა"
+msgstr "ზემოდან"
 
 msgctxt "inspector"
 msgid "Crop Bottom"
-msgstr "ქვემოთ ამოჭრა"
+msgstr "ქვემოდან"
+
+msgid "Corner Radius"
+msgstr "კუთხის რადიუსი"
+
+msgid "Composite"
+msgstr "კომპოზიცია"
 
 msgctxt "inspector"
 msgid "Opacity"
@@ -43224,11 +43293,44 @@ msgstr "გაუმჭვირვალობა"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "პირიქით"
+msgstr "უკუღმა დაკვრა"
+
+msgid "Keep Pitch"
+msgstr "ხმის სიმაღლე"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "მდორე მოძრაობა"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "შუალედური კადრები"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "ჭკვიანი გადიდება"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "დეტალურობა"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "გასუფთავება"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "დბ"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "ხმის ბალანსი"
+
+msgid "Left / Right"
+msgstr "მარცხნივ / მარჯვნივ"
+
+msgid "Select a clip to change it"
+msgstr "შესაცვლელად აირჩიეთ კლიპი"
 
 msgctxt "page"
 msgid "Media"
@@ -43236,11 +43338,20 @@ msgstr "მედია"
 
 msgctxt "panel"
 msgid "Scopes"
-msgstr "ფარგლები"
+msgstr "ვიდეოსკოპები"
+
+msgid "Mixer"
+msgstr "მიქსერი"
+
+msgid "Inspector"
+msgstr "ინსპექტორი"
+
+msgid "Export"
+msgstr "ექსპორტი"
 
 msgctxt "color wheel"
 msgid "Lift"
-msgstr "აწევა"
+msgstr "ჩრდილები"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -43254,18 +43365,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "რედაქტირება"
 
+msgctxt "page"
+msgid "Export"
+msgstr "ექსპორტი"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "FavorOS-ის ვიდეორედაქტორი, შექმნილი Kdenlive-ის საფუძველზე."
+
+msgid "Color Wheels"
+msgstr "ფერის წრეები"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "გასრიალება"
+
 msgctxt "Timeline Tool"
 msgid "Roll"
 msgstr "გაგორება"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "პროცესორი"
+msgid "Roll Tool"
+msgstr "გაგორების ხელსაწყო"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "ხელით"
+msgid "Slide Tool"
+msgstr "გასრიალების ხელსაწყო"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "მოსუფთავება"
+msgid "Save zone"
+msgstr "ზონის შენახვა"
+
+msgid "Neural"
+msgstr "ნეიროქსელი"
+
+msgid "Smooth Motion"
+msgstr "მდორე მოძრაობა"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "შენელებული ან დაბალი კადრების სიხშირის მქონე კლიპის ნაკლულ კადრებს ნეირონული ქსელით ხატავს."
+
+msgid "Super Scale"
+msgstr "ჭკვიანი გადიდება"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "პატარა ან ბუნდოვან კლიპს მაღალი გარჩევადობით ხელახლა ხატავს და ნაკლულ დეტალებს ნეირონული ქსელით ამატებს."
+
+msgid "Detail"
+msgstr "დეტალურობა"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "ავტომატური,მსუბუქი,სწრაფი,საუკეთესო"

@@ -2823,13 +2823,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "方向"
 
@@ -3282,16 +3275,6 @@ msgstr "繪製座標軸"
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "色彩"
 
@@ -3979,11 +3962,8 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
-#| msgid "Quality:"
 msgid "Quality"
-msgstr "品質："
+msgstr "品質"
 
 #: data/effects/avfilter/avfilter_fspp.xml:9
 #, kde-format
@@ -7245,12 +7225,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "持續時間"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "字幕"
 
@@ -25610,23 +25584,14 @@ msgstr "由 KDE 製作"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "Favor Cut 上次啟動時當機。"
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Reset Configuration"
 msgid "Reset Configuration"
 msgstr "重設設定"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "Start Color"
 msgid "Start Normally"
-msgstr "開始色彩"
+msgstr "正常啟動"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -25635,16 +25600,11 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "新功能"
 
-#: src/dialogs/Simplesplash.qml:321
-#, fuzzy, kde-format
-#| msgid "Container:"
 msgid "Continue"
-msgstr "容器："
+msgstr "繼續"
 
 #: src/dialogs/speechdialog.cpp:44
 #, kde-format
@@ -26401,99 +26361,53 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "Open Project…"
-msgstr "封存專案…"
+msgstr "開啟專案…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "開啟檔案"
+msgstr "開啟最近的專案"
 
-#: src/dialogs/Splash.qml:342
-#, fuzzy, kde-format
-#| msgid "Render Project"
 msgid "Clear History of Recent Projects"
-msgstr "渲染(導出)設定"
+msgstr "清除最近的專案記錄"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove file"
 msgid "Remove file from list"
-msgstr "移除檔案"
+msgstr "從清單中移除檔案"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "封存專案…"
+msgstr "新增專案…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Test Proxy Profiles"
 msgid "New From Profile"
-msgstr "測試代理設定檔"
+msgstr "從設定檔新增"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "清除最近的設定檔記錄"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Request option from list"
 msgid "Remove profile from list"
-msgstr "從列表請求選項"
+msgstr "從清單中移除設定檔"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
 msgid "Show on Startup"
-msgstr "隱藏幀"
+msgstr "啟動時顯示"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, fuzzy, kde-format
-#| msgid ""
-#| "Kdenlive crashed on last startup.\n"
-#| "Do you want to reset the configuration files ?"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut 上次啟動時崩潰了。\n"
-"您要重設設定檔案嗎？"
+msgstr "Favor Cut 上次啟動時當機。要重設設定並重新啟動嗎？"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "協助我們讓 Favor Cut 變得更好"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "參與貢獻…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr ""
+msgstr "贊助…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "歡迎來到 Favor Cut %1"
+msgstr "<h3>歡迎使用 Favor Cut 快速設定</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "一律使用深色主題"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "變更預設專案編碼方案"
+msgstr "<b>預設專案設定檔</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -26501,51 +26415,26 @@ msgstr "變更預設專案編碼方案"
 msgid "Resolution"
 msgstr "解析度"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame Rate:"
 msgid "Frame Rate"
-msgstr "幀率："
+msgstr "影格率"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
 msgstr "交錯式"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks"
 msgid "Video Tracks"
 msgstr "視訊軌"
 
-#: src/dialogs/Splash.qml:1037
-#, kde-format
 msgid "Audio Tracks"
-msgstr "聲訊軌"
+msgstr "音訊軌"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "之後隨時可以在設定中變更。"
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Online documentation"
 msgid "Check Online Documentation"
-msgstr "線上說明文件"
+msgstr "查看線上說明文件"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
-#| msgid "Start Position"
 msgid "Start Editing"
-msgstr "開始位置"
+msgstr "開始編輯"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, kde-format
@@ -28375,8 +28264,6 @@ msgstr "垂直翻轉"
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
 msgstr "翻轉"
 
@@ -28756,8 +28643,6 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "素材速度"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
 msgstr "速度變更"
 
@@ -29780,11 +29665,8 @@ msgstr "新增效果"
 msgid "Add Transition"
 msgstr "新增轉場特效"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
-msgstr "轉場特效"
+msgstr "轉場"
 
 #. i18n("Favorite Effects"));
 #: src/mainwindow.cpp:520 src/mainwindow.cpp:532 src/mainwindow_actions.cpp:128
@@ -29957,8 +29839,6 @@ msgid ""
 "Do you want to proceed?"
 msgstr "這會刪除 Favor Cut 的設定檔案並重啟應用程式。您要繼續嗎？"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "重設設定"
@@ -42124,9 +42004,6 @@ msgstr "75%"
 msgid "High"
 msgstr "高"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
 msgstr "編碼器"
 
@@ -42231,11 +42108,8 @@ msgstr "算繪工作清單"
 msgid "Start Job"
 msgstr "執行工作"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "清理"
+msgstr "降噪與修復"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -43159,16 +43033,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 小時"
 
+msgid "Made from Kdenlive"
+msgstr "以 Kdenlive 為基礎"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "硬體"
+
+msgid "Show in Folder"
+msgstr "在資料夾中顯示"
+
+msgid "What went wrong"
+msgstr "發生的問題"
+
+msgid "Remove from the list"
+msgstr "從清單中移除"
+
+msgid "Render Queue"
+msgstr "算繪佇列"
+
+msgid "Finished films will be here"
+msgstr "完成的影片會顯示在這裡"
+
+msgid "Start Export"
+msgstr "開始匯出"
+
+msgid "Plays everywhere"
+msgstr "到處都能播放"
+
+msgid "Smaller file"
+msgstr "檔案較小"
+
+msgid "For the web"
+msgstr "供網頁使用"
+
+msgid "For further work"
+msgstr "供後續編輯"
+
+msgid "Short loop"
+msgstr "短循環"
+
+msgid "Sound only"
+msgstr "僅聲音"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "自動"
 
+msgid "Graphics Card"
+msgstr "顯示卡"
+
 msgid "Processor"
 msgstr "處理器"
+
+msgid "Whole Film"
+msgstr "整部影片"
+
+msgid "Marked Part"
+msgstr "標記的部分"
+
+msgid "File Name"
+msgstr "檔案名稱"
+
+msgid "What to Export"
+msgstr "匯出內容"
+
+msgid "All Settings…"
+msgstr "所有設定…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "這裡無法製作這種檔案：缺少編碼器"
 
 msgctxt "quality"
 msgid "Fixed"
 msgstr "固定"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "最佳"
 
 msgctxt "quality"
 msgid "High"
@@ -43178,9 +43120,105 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "中"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "小檔案"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "處理器"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "所有核心"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "高速"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "省電"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "一半"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "自訂"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "高速核心"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "省電核心"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "顯示卡"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "測量速度"
+
+msgid "Looking for graphics cards…"
+msgstr "正在尋找顯示卡…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "神經網路模組"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "在此裝置上找不到：神經網路效果會在顯示卡上執行。"
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "正在測量…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "獨立顯示卡 · 自有記憶體 %1 GB"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "處理器內建"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · 負責神經網路效果，讓顯示卡保持空閒"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "從 360p 超級放大至 1440p：每秒 %1 個影格 · 負擔 %2% 的工作"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 / 共 %2 個"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "找不到可用於運算的顯示卡：神經網路效果只會在匯出影片時產生。"
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "所有顯示卡都已關閉：神經網路效果只會在匯出影片時產生。"
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "工作會自動分配：每張顯示卡負責它能及時完成的影格數。"
+
+msgid "Neural effects run on this card."
+msgstr "神經網路效果在這張顯示卡上執行。"
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
 msgctxt "inspector"
 msgid "Transform"
-msgstr "簡易變形"
+msgstr "變形"
 
 msgctxt "inspector"
 msgid "Position"
@@ -43192,27 +43230,36 @@ msgstr "旋轉"
 
 msgctxt "inspector"
 msgid "Horizontal"
-msgstr "水平"
+msgstr "水平翻轉"
 
 msgctxt "inspector"
 msgid "Vertical"
-msgstr "垂直"
+msgstr "垂直翻轉"
+
+msgid "Cropping"
+msgstr "裁切"
 
 msgctxt "inspector"
 msgid "Crop Left"
-msgstr "裁剪左"
+msgstr "左"
 
 msgctxt "inspector"
 msgid "Crop Right"
-msgstr "裁剪右"
+msgstr "右"
 
 msgctxt "inspector"
 msgid "Crop Top"
-msgstr "裁剪上"
+msgstr "上"
 
 msgctxt "inspector"
 msgid "Crop Bottom"
-msgstr "裁剪下"
+msgstr "下"
+
+msgid "Corner Radius"
+msgstr "圓角"
+
+msgid "Composite"
+msgstr "合成"
 
 msgctxt "inspector"
 msgid "Opacity"
@@ -43220,11 +43267,44 @@ msgstr "不透明度"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "倒轉"
+msgstr "倒轉播放"
+
+msgid "Keep Pitch"
+msgstr "維持音高"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "流暢動態"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "影格內插"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "超級放大"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "細節"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "降噪與修復"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "聲道平衡"
+
+msgid "Left / Right"
+msgstr "左 / 右"
+
+msgid "Select a clip to change it"
+msgstr "選取要變更的片段"
 
 msgctxt "page"
 msgid "Media"
@@ -43234,13 +43314,22 @@ msgctxt "panel"
 msgid "Scopes"
 msgstr "示波器"
 
+msgid "Mixer"
+msgstr "混音器"
+
+msgid "Inspector"
+msgstr "檢閱器"
+
+msgid "Export"
+msgstr "匯出"
+
 msgctxt "color wheel"
 msgid "Lift"
-msgstr "顏色升降"
+msgstr "陰影"
 
 msgctxt "color wheel"
 msgid "Gamma"
-msgstr "Gamma"
+msgstr "中間調"
 
 msgctxt "color wheel"
 msgid "Gain"
@@ -43250,18 +43339,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "編輯"
 
+msgctxt "page"
+msgid "Export"
+msgstr "匯出"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "FavorOS 的影片編輯器，以 Kdenlive 為基礎。"
+
+msgid "Color Wheels"
+msgstr "色輪"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "滑動"
+
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "翻滾"
+msgstr "捲動"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "處理器"
+msgid "Roll Tool"
+msgstr "捲動工具"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "自訂"
+msgid "Slide Tool"
+msgstr "滑動工具"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "清理"
+msgid "Save zone"
+msgstr "儲存區域"
+
+msgid "Neural"
+msgstr "神經網路"
+
+msgid "Smooth Motion"
+msgstr "流暢動態"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "以神經網路為放慢的片段或影格率較低的片段補畫缺少的影格。"
+
+msgid "Super Scale"
+msgstr "超級放大"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "以高解析度重繪較小或模糊的片段，並用神經網路補上缺少的細節。"
+
+msgid "Detail"
+msgstr "細節"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "自動,輕量,快速,精細"

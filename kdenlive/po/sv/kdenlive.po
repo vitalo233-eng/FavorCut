@@ -2923,13 +2923,6 @@ msgstr ""
 "värde. Om den är negativt används det exakta absolutvärdet. Området "
 "definierar kvadraten på fyra bildpunkter omkring aktuell bildpunkt."
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Riktning"
 
@@ -3399,16 +3392,6 @@ msgstr "Rita ruta"
 msgid "Draw a colored box on the input video"
 msgstr "Rita en färgad ruta på indatavideon"
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Färg"
 
@@ -4121,8 +4104,6 @@ msgstr "soee"
 msgid "Fast and simple postprocessing"
 msgstr "Snabb och enkel efterbehandling"
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, kde-format
 msgid "Quality"
 msgstr "Kvalitet"
 
@@ -7498,12 +7479,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Längd"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "Textning"
 
@@ -26322,18 +26297,12 @@ msgstr "Tillverkat av KDE"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut kraschade vid senaste start."
 
-#: src/dialogs/Simplesplash.qml:210
-#, kde-format
 msgid "Reset Configuration"
-msgstr "Nollställ inställning"
+msgstr "Återställ inställningar"
 
-#: src/dialogs/Simplesplash.qml:238
-#, kde-format
 msgid "Start Normally"
 msgstr "Starta normalt"
 
@@ -26347,13 +26316,9 @@ msgstr ""
 "\"%1\">engagera dig</a> eller hjälpa till med <a href=\"%2\">finansiering</"
 "a>."
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
 msgstr "Vad är nytt"
 
-#: src/dialogs/Simplesplash.qml:321
-#, kde-format
 msgid "Continue"
 msgstr "Fortsätt"
 
@@ -27096,84 +27061,51 @@ msgstr "59.94 bilder/s"
 msgid "60 fps"
 msgstr "60 bilder/s"
 
-#: src/dialogs/Splash.qml:307
-#, kde-format
 msgid "Open Project…"
 msgstr "Öppna projekt…"
 
-#: src/dialogs/Splash.qml:334
-#, kde-format
 msgid "Open Recent"
 msgstr "Öppna senaste"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "Rensa historik över senaste projekt"
 
-#: src/dialogs/Splash.qml:451
-#, kde-format
 msgid "Remove file from list"
 msgstr "Ta bort fil från lista"
 
-#: src/dialogs/Splash.qml:477
-#, kde-format
 msgid "New Project…"
 msgstr "Nytt projekt…"
 
-#: src/dialogs/Splash.qml:505
-#, kde-format
 msgid "New From Profile"
 msgstr "Nytt från profil"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "Rensa historiken över senaste profiler"
 
-#: src/dialogs/Splash.qml:607
-#, kde-format
 msgid "Remove profile from list"
 msgstr "Ta bort profil från lista"
 
-#: src/dialogs/Splash.qml:646
-#, kde-format
 msgid "Show on Startup"
 msgstr "Visa vid start"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut kraschade vid senaste start. Återställ inställning och starta om?"
+msgstr "Favor Cut kraschade vid senaste start. Återställ inställningarna och starta om?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Hjälp oss göra Favor Cut ännu bättre"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
 msgstr "Medverka…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
 msgstr "Ge ett bidrag…"
 
-#: src/dialogs/Splash.qml:824
-#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Välkommen till Favor Cut snabbinställning</h3>"
+msgstr "<h3>Välkommen till snabbinställningen av Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Använd alltid mörkt färgtema"
 
-#: src/dialogs/Splash.qml:842
-#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Förvald projektprofil</b>"
 
@@ -27183,44 +27115,24 @@ msgstr "<b>Förvald projektprofil</b>"
 msgid "Resolution"
 msgstr "Upplösning"
 
-#: src/dialogs/Splash.qml:986
-#, kde-format
 msgid "Frame Rate"
 msgstr "Bildfrekvens"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
 msgstr "Inflätad"
 
-#: src/dialogs/Splash.qml:1028
-#, kde-format
 msgid "Video Tracks"
 msgstr "Videospår"
 
-#: src/dialogs/Splash.qml:1037
-#, kde-format
 msgid "Audio Tracks"
 msgstr "Ljudspår"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "Det kan alltid ändras senare i inställningarna."
 
-#: src/dialogs/Splash.qml:1089
-#, kde-format
 msgid "Check Online Documentation"
-msgstr "Kontrollera dokumentation på nätet"
+msgstr "Läs dokumentationen på nätet"
 
-#: src/dialogs/Splash.qml:1098
-#, kde-format
 msgid "Start Editing"
 msgstr "Börja redigera"
 
@@ -29138,8 +29050,6 @@ msgstr "Vertikal vändning"
 msgid "Remove background using AI model"
 msgstr "Ta bort bakgrund med en AI-modell"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
 msgstr "Vänd"
 
@@ -29522,8 +29432,6 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Klipphastighet"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
 msgstr "Hastighetsändring"
 
@@ -30546,9 +30454,6 @@ msgstr "Lägg till effekt"
 msgid "Add Transition"
 msgstr "Lägg till övertoning"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Övertoningar"
 
@@ -30737,11 +30642,9 @@ msgstr ""
 "Tar bort Kdenlives inställningsfil och startar om programmet. Vill du "
 "fortsätta?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
-msgstr "Nollställ inställning"
+msgstr "Återställ inställningar"
 
 #: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
@@ -43003,9 +42906,6 @@ msgstr "75 %"
 msgid "High"
 msgstr "Hög"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
 msgstr "Kodare"
 
@@ -43111,11 +43011,8 @@ msgstr "Jobbkö"
 msgid "Start Job"
 msgstr "Starta jobb"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Rensa"
+msgstr "Upprensning"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -44041,16 +43938,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1 t"
 
+msgid "Made from Kdenlive"
+msgstr "Byggd på Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Hårdvara"
+
+msgid "Show in Folder"
+msgstr "Visa i mapp"
+
+msgid "What went wrong"
+msgstr "Vad som gick fel"
+
+msgid "Remove from the list"
+msgstr "Ta bort från listan"
+
+msgid "Render Queue"
+msgstr "Renderingskö"
+
+msgid "Finished films will be here"
+msgstr "Färdiga filmer visas här"
+
+msgid "Start Export"
+msgstr "Starta export"
+
+msgid "Plays everywhere"
+msgstr "Spelas överallt"
+
+msgid "Smaller file"
+msgstr "Mindre fil"
+
+msgid "For the web"
+msgstr "För webben"
+
+msgid "For further work"
+msgstr "För redigering"
+
+msgid "Short loop"
+msgstr "Kort slinga"
+
+msgid "Sound only"
+msgstr "Endast ljud"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatiskt"
 
+msgid "Graphics Card"
+msgstr "Grafikkort"
+
 msgid "Processor"
 msgstr "Processor"
 
+msgid "Whole Film"
+msgstr "Hela filmen"
+
+msgid "Marked Part"
+msgstr "Markerad del"
+
+msgid "File Name"
+msgstr "Filnamn"
+
+msgid "What to Export"
+msgstr "Vad som ska exporteras"
+
+msgid "All Settings…"
+msgstr "Alla inställningar…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Den här typen av fil kan inte skapas här: kodaren saknas"
+
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Fast"
+msgstr "Konstant"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Bästa"
 
 msgctxt "quality"
 msgid "High"
@@ -44059,6 +44024,102 @@ msgstr "Hög"
 msgctxt "quality"
 msgid "Medium"
 msgstr "Medel"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "Liten fil"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Processor"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Alla kärnor"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Snabba"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Energisnåla"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Hälften"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Eget val"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Snabba kärnor"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Energisnåla kärnor"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Grafikkort"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Mät hastigheten"
+
+msgid "Looking for graphics cards…"
+msgstr "Söker efter grafikkort…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Neuralmodul"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Hittades inte i den här enheten: neurala effekter körs på grafikkorten."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Mäter…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Separat kort · %1 GB eget minne"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Inbyggt i processorn"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · tar hand om neurala effekter, grafikkorten förblir lediga"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Smart uppskalning från 360p till 1440p: %1 bildrutor per sekund · tar %2 % av arbetet"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 av %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Inget grafikkort som kan utföra beräkningar hittades: neurala effekter syns först i den exporterade filmen."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Alla kort är avstängda: neurala effekter syns först i den exporterade filmen."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Arbetet fördelas av sig självt: varje kort får så många bildrutor som det hinner med."
+
+msgid "Neural effects run on this card."
+msgstr "Neurala effekter körs på det här kortet."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
 
 msgctxt "inspector"
 msgid "Transform"
@@ -44074,39 +44135,81 @@ msgstr "Rotation"
 
 msgctxt "inspector"
 msgid "Horizontal"
-msgstr "Horisontell"
+msgstr "Horisontellt"
 
 msgctxt "inspector"
 msgid "Vertical"
-msgstr "Vertikal"
+msgstr "Vertikalt"
+
+msgid "Cropping"
+msgstr "Beskärning"
 
 msgctxt "inspector"
 msgid "Crop Left"
-msgstr "Beskär vänster"
+msgstr "Vänster"
 
 msgctxt "inspector"
 msgid "Crop Right"
-msgstr "Beskär höger"
+msgstr "Höger"
 
 msgctxt "inspector"
 msgid "Crop Top"
-msgstr "Beskär över"
+msgstr "Överkant"
 
 msgctxt "inspector"
 msgid "Crop Bottom"
-msgstr "Beskär under"
+msgstr "Nederkant"
+
+msgid "Corner Radius"
+msgstr "Hörnradie"
+
+msgid "Composite"
+msgstr "Komposition"
 
 msgctxt "inspector"
 msgid "Opacity"
-msgstr "Ogenomskinlighet"
+msgstr "Opacitet"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "Vänd"
+msgstr "Baklänges"
+
+msgid "Keep Pitch"
+msgstr "Behåll tonhöjd"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Mjuk rörelse"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Mellanbilder"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Smart uppskalning"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Detalj"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Upprensning"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Panorering"
+
+msgid "Left / Right"
+msgstr "Vänster / höger"
+
+msgid "Select a clip to change it"
+msgstr "Välj ett klipp för att ändra det"
 
 msgctxt "page"
 msgid "Media"
@@ -44114,11 +44217,20 @@ msgstr "Media"
 
 msgctxt "panel"
 msgid "Scopes"
-msgstr "Oscilloskop"
+msgstr "Videoskop"
+
+msgid "Mixer"
+msgstr "Mixer"
+
+msgid "Inspector"
+msgstr "Inspektör"
+
+msgid "Export"
+msgstr "Exportera"
 
 msgctxt "color wheel"
 msgid "Lift"
-msgstr "Höj"
+msgstr "Lift"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -44132,18 +44244,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Redigera"
 
+msgctxt "page"
+msgid "Export"
+msgstr "Exportera"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Videoredigeraren i FavorOS, byggd på Kdenlive."
+
+msgid "Color Wheels"
+msgstr "Färghjul"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Skjut"
+
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "Roll"
+msgstr "Rulla"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Processor"
+msgid "Roll Tool"
+msgstr "Rullverktyg"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Anpassad"
+msgid "Slide Tool"
+msgstr "Skjutverktyg"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Rensa"
+msgid "Save zone"
+msgstr "Spara zon"
+
+msgid "Neural"
+msgstr "Neuralt"
+
+msgid "Smooth Motion"
+msgstr "Mjuk rörelse"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Ritar de saknade bildrutorna i ett nedsaktat klipp, eller i ett klipp med låg bildfrekvens, med ett neuralt nätverk."
+
+msgid "Super Scale"
+msgstr "Smart uppskalning"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Ritar om ett litet eller oskarpt klipp i hög upplösning och lägger till saknade detaljer med ett neuralt nätverk."
+
+msgid "Detail"
+msgstr "Detalj"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Automatisk,Lätt,Snabb,Fin"

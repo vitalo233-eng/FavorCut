@@ -1,0 +1,564 @@
+msgid ""
+msgstr ""
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Made from Kdenlive"
+msgstr "สร้างจาก Kdenlive"
+
+msgid "Favor Cut"
+msgstr "Favor Cut"
+
+msgid "Favor Cut crashed on last start."
+msgstr "Favor Cut ขัดข้องเมื่อเริ่มครั้งล่าสุด"
+
+msgid "Reset Configuration"
+msgstr "รีเซ็ตการกำหนดค่า"
+
+msgid "Starting…"
+msgstr "กำลังเริ่ม…"
+
+msgid "Start Normally"
+msgstr "เริ่มตามปกติ"
+
+msgid "What's New"
+msgstr "มีอะไรใหม่"
+
+msgid "Continue"
+msgstr "ดำเนินการต่อ"
+
+msgid "Open Project…"
+msgstr "เปิดโปรเจกต์…"
+
+msgid "Open Recent"
+msgstr "เปิดล่าสุด"
+
+msgid "Clear History of Recent Projects"
+msgstr "ล้างประวัติโปรเจกต์ล่าสุด"
+
+msgid "Remove file from list"
+msgstr "นำไฟล์ออกจากรายการ"
+
+msgid "New Project…"
+msgstr "โปรเจกต์ใหม่…"
+
+msgid "New From Profile"
+msgstr "สร้างใหม่จากโปรไฟล์"
+
+msgid "Clear History of Recent Profiles"
+msgstr "ล้างประวัติโปรไฟล์ล่าสุด"
+
+msgid "Remove profile from list"
+msgstr "นำโปรไฟล์ออกจากรายการ"
+
+msgid "Show on Startup"
+msgstr "แสดงเมื่อเริ่มโปรแกรม"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut ขัดข้องเมื่อเริ่มครั้งล่าสุด ต้องการรีเซ็ตการกำหนดค่าแล้วเริ่มใหม่หรือไม่?"
+
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgid "Help us make Favor Cut even better"
+msgstr "ช่วยเราทำให้ Favor Cut ดียิ่งขึ้น"
+
+msgid "Contribute…"
+msgstr "มีส่วนร่วม…"
+
+msgid "Donate…"
+msgstr "บริจาค…"
+
+msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
+msgstr "<h3>ยินดีต้อนรับสู่การตั้งค่าด่วนของ Favor Cut</h3>"
+
+msgid "Always Use Dark Color Theme"
+msgstr "ใช้ธีมสีเข้มเสมอ"
+
+msgid "<b>Default Project Profile</b>"
+msgstr "<b>โปรไฟล์โปรเจกต์เริ่มต้น</b>"
+
+msgid "Horizontal"
+msgstr "แนวนอน"
+
+msgid "Vertical"
+msgstr "แนวตั้ง"
+
+msgid "Resolution"
+msgstr "ความละเอียด"
+
+msgid "Frame Rate"
+msgstr "อัตราเฟรม"
+
+msgid "Interlaced"
+msgstr "อินเทอร์เลซ"
+
+msgid "Video Tracks"
+msgstr "แทร็กวิดีโอ"
+
+msgid "Audio Tracks"
+msgstr "แทร็กเสียง"
+
+msgid "This can always be changed later in the Settings."
+msgstr "เปลี่ยนได้ทุกเมื่อในการตั้งค่าภายหลัง"
+
+msgid "Check Online Documentation"
+msgstr "ดูเอกสารออนไลน์"
+
+msgid "Start Editing"
+msgstr "เริ่มตัดต่อ"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "ฮาร์ดแวร์"
+
+msgid "Capture"
+msgstr "บันทึก"
+
+msgid "Automatic"
+msgstr "อัตโนมัติ"
+
+msgid "Default"
+msgstr "ค่าเริ่มต้น"
+
+msgid "Play"
+msgstr "เล่น"
+
+msgid "Show in Folder"
+msgstr "แสดงในโฟลเดอร์"
+
+msgid "What went wrong"
+msgstr "เกิดข้อผิดพลาดอะไร"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Remove from the list"
+msgstr "นำออกจากรายการ"
+
+msgid "Render Queue"
+msgstr "คิวเรนเดอร์"
+
+msgid "Finished films will be here"
+msgstr "วิดีโอที่เสร็จแล้วจะแสดงที่นี่"
+
+msgid "Start Export"
+msgstr "เริ่มส่งออก"
+
+msgid "Plays everywhere"
+msgstr "เล่นได้ทุกที่"
+
+msgid "Smaller file"
+msgstr "ไฟล์เล็กกว่า"
+
+msgid "For the web"
+msgstr "สำหรับเว็บ"
+
+msgid "For further work"
+msgstr "สำหรับนำไปตัดต่อต่อ"
+
+msgid "Short loop"
+msgstr "ลูปสั้น"
+
+msgid "Sound only"
+msgstr "เสียงเท่านั้น"
+
+msgctxt "encoder"
+msgid "Automatic"
+msgstr "อัตโนมัติ"
+
+msgid "Graphics Card"
+msgstr "การ์ดจอ"
+
+msgid "Processor"
+msgstr "โปรเซสเซอร์"
+
+msgid "Whole Film"
+msgstr "ทั้งเรื่อง"
+
+msgid "Marked Part"
+msgstr "ส่วนที่ทำเครื่องหมาย"
+
+msgid "Format"
+msgstr "รูปแบบ"
+
+msgid "File Name"
+msgstr "ชื่อไฟล์"
+
+msgid "Folder"
+msgstr "โฟลเดอร์"
+
+msgid "Quality"
+msgstr "คุณภาพ"
+
+msgid "Encoder"
+msgstr "ตัวเข้ารหัส"
+
+msgid "What to Export"
+msgstr "สิ่งที่จะส่งออก"
+
+msgid "All Settings…"
+msgstr "การตั้งค่าทั้งหมด…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "สร้างไฟล์ชนิดนี้ที่นี่ไม่ได้: ไม่มีตัวเข้ารหัส"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "คงที่"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "ดีที่สุด"
+
+msgctxt "quality"
+msgid "High"
+msgstr "สูง"
+
+msgctxt "quality"
+msgid "Medium"
+msgstr "ปานกลาง"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "ไฟล์ขนาดเล็ก"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "โปรเซสเซอร์"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "ทุกคอร์"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "เร็ว"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "ประหยัดพลังงาน"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "ครึ่งหนึ่ง"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "คอร์เร็ว"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "คอร์ประหยัดพลังงาน"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "การ์ดจอ"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "วัดความเร็ว"
+
+msgid "Looking for graphics cards…"
+msgstr "กำลังค้นหาการ์ดจอ…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "โมดูลนิวรัล"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "ไม่พบในอุปกรณ์นี้: เอฟเฟกต์นิวรัลจะทำงานบนการ์ดจอ"
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "กำลังวัด…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "การ์ดแยก · หน่วยความจำของตัวเอง %1 GB"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "อยู่ในตัวประมวลผล"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · รับงานเอฟเฟกต์นิวรัล การ์ดจอจึงยังว่าง"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "ซูเปอร์สเกลจาก 360p เป็น 1440p: %1 เฟรมต่อวินาที · รับงาน %2%"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 จาก %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "ไม่พบการ์ดจอที่ใช้ประมวลผลได้: เอฟเฟกต์นิวรัลจะถูกสร้างเฉพาะเมื่อส่งออกวิดีโอเท่านั้น"
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "ปิดการ์ดจอทั้งหมดแล้ว: เอฟเฟกต์นิวรัลจะถูกสร้างเฉพาะเมื่อส่งออกวิดีโอเท่านั้น"
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "งานจะแบ่งกันเองโดยอัตโนมัติ: การ์ดแต่ละใบรับเฟรมเท่าที่ทำเสร็จได้ทันเวลา"
+
+msgid "Neural effects run on this card."
+msgstr "เอฟเฟกต์นิวรัลทำงานบนการ์ดนี้"
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "แปลงรูป"
+
+msgid "Zoom"
+msgstr "ซูม"
+
+msgctxt "inspector"
+msgid "Position"
+msgstr "ตำแหน่ง"
+
+msgctxt "inspector"
+msgid "Rotation"
+msgstr "การหมุน"
+
+msgid "Flip"
+msgstr "พลิก"
+
+msgctxt "inspector"
+msgid "Horizontal"
+msgstr "แนวนอน"
+
+msgctxt "inspector"
+msgid "Vertical"
+msgstr "แนวตั้ง"
+
+msgid "Cropping"
+msgstr "ครอบตัด"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "ซ้าย"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "ขวา"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "บน"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "ล่าง"
+
+msgid "Corner Radius"
+msgstr "ความโค้งมุม"
+
+msgid "Composite"
+msgstr "คอมโพสิต"
+
+msgctxt "inspector"
+msgid "Opacity"
+msgstr "ความทึบ"
+
+msgid "Speed Change"
+msgstr "เปลี่ยนความเร็ว"
+
+msgid "Speed"
+msgstr "ความเร็ว"
+
+msgid "Direction"
+msgstr "ทิศทาง"
+
+msgctxt "inspector"
+msgid "Reverse"
+msgstr "เล่นย้อนกลับ"
+
+msgid "Keep Pitch"
+msgstr "รักษาโทนเสียง"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "เคลื่อนไหวลื่นไหล"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "แทรกเฟรม"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "ซูเปอร์สเกล"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "รายละเอียด"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "ลดนอยส์และปรับแต่ง"
+
+msgid "Volume"
+msgstr "ระดับเสียง"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "แพน"
+
+msgid "Left / Right"
+msgstr "ซ้าย / ขวา"
+
+msgid "Select a clip to change it"
+msgstr "เลือกคลิปเพื่อปรับแต่ง"
+
+msgid "Video"
+msgstr "วิดีโอ"
+
+msgid "Audio"
+msgstr "เสียง"
+
+msgid "Effects"
+msgstr "เอฟเฟกต์"
+
+msgctxt "page"
+msgid "Media"
+msgstr "สื่อ"
+
+msgid "Transitions"
+msgstr "ทรานสิชัน"
+
+msgid "Subtitles"
+msgstr "คำบรรยาย"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "สโคป"
+
+msgid "Mixer"
+msgstr "มิกเซอร์"
+
+msgid "Inspector"
+msgstr "ตัวตรวจสอบ"
+
+msgid "Export"
+msgstr "ส่งออก"
+
+msgid "Untitled"
+msgstr "ไม่มีชื่อ"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "ส่วนมืด"
+
+msgctxt "color wheel"
+msgid "Gamma"
+msgstr "แกมมา"
+
+msgctxt "color wheel"
+msgid "Gain"
+msgstr "เกน"
+
+msgctxt "page"
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "Color"
+msgstr "สี"
+
+msgctxt "page"
+msgid "Export"
+msgstr "ส่งออก"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "โปรแกรมตัดต่อวิดีโอของ FavorOS สร้างจาก Kdenlive"
+
+msgid "Library"
+msgstr "ไลบรารี"
+
+msgid "Clean"
+msgstr "สะอาด"
+
+msgid "Color Wheels"
+msgstr "วงล้อสี"
+
+msgctxt "general keyboard shortcuts"
+msgid "General"
+msgstr "ทั่วไป"
+
+msgctxt "@title:window"
+msgid "Reset Configuration"
+msgstr "รีเซ็ตการกำหนดค่า"
+
+msgid "Select"
+msgstr "เลือก"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "สไลด์"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "โรล"
+
+msgid "Scopes"
+msgstr "สโคป"
+
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "ค่าเริ่มต้น"
+
+msgid "Record"
+msgstr "บันทึกวิดีโอ"
+
+msgid "Roll Tool"
+msgstr "เครื่องมือโรล"
+
+msgid "Slide Tool"
+msgstr "เครื่องมือสไลด์"
+
+msgid "Auto"
+msgstr "อัตโนมัติ"
+
+msgid "Source"
+msgstr "ต้นทาง"
+
+msgid "Save zone"
+msgstr "บันทึกโซน"
+
+msgid "Neural"
+msgstr "นิวรัล"
+
+msgid "Smooth Motion"
+msgstr "เคลื่อนไหวลื่นไหล"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "ใช้โครงข่ายประสาทเทียมวาดเฟรมที่ขาดหายไปของคลิปที่ทำให้ช้าลงหรือคลิปที่มีอัตราเฟรมต่ำ"
+
+msgid "Super Scale"
+msgstr "ซูเปอร์สเกล"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "วาดคลิปที่เล็กหรือไม่คมชัดใหม่ในความละเอียดสูง และเติมรายละเอียดที่ขาดหายไปด้วยโครงข่ายประสาทเทียม"
+
+msgid "Detail"
+msgstr "รายละเอียด"
+
+msgid "Clean Up"
+msgstr "ลดนอยส์และปรับแต่ง"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "อัตโนมัติ,เบา,เร็ว,ละเอียด"

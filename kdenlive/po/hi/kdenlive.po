@@ -2945,13 +2945,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "दिशा"
 
@@ -3420,16 +3413,6 @@ msgstr "अक्ष बनाएं"
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "रंग"
 
@@ -4140,11 +4123,8 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
-#| msgid "Quality:"
 msgid "Quality"
-msgstr "गुणवत्ता:"
+msgstr "गुणवत्ता"
 
 #: data/effects/avfilter/avfilter_fspp.xml:9
 #, kde-format
@@ -7514,14 +7494,8 @@ msgstr "और"
 msgid "Duration"
 msgstr "अवधि"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
-msgstr "उपशीर्षक"
+msgstr "सबटाइटल"
 
 #: data/effects/avfilter/subtitles.xml:5
 #, fuzzy, kde-format
@@ -26584,23 +26558,14 @@ msgstr "केडीई द्वारा निर्मित"
 msgid "Favor Cut"
 msgstr "केडेनलाइव"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "पिछली बार शुरू होते समय Favor Cut क्रैश हो गया।"
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Reset Configuration"
 msgid "Reset Configuration"
 msgstr "कॉन्फ़िगरेशन रीसेट करें"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "1st Color"
 msgid "Start Normally"
-msgstr "पहला रंग"
+msgstr "सामान्य रूप से शुरू करें"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -26609,16 +26574,11 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "नया क्या है"
 
-#: src/dialogs/Simplesplash.qml:321
-#, fuzzy, kde-format
-#| msgid "Container:"
 msgid "Continue"
-msgstr "कंटेनर:"
+msgstr "जारी रखें"
 
 #: src/dialogs/speechdialog.cpp:44
 #, kde-format
@@ -27367,99 +27327,53 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "Open Project…"
-msgstr "पुरालेख परियोजना…"
+msgstr "प्रोजेक्ट खोलें…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "दस्तावेज़ खोलें"
+msgstr "हाल के खोलें"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr ""
+msgstr "हाल के प्रोजेक्ट का इतिहास साफ़ करें"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove from favorites"
 msgid "Remove file from list"
-msgstr "पसंदीदा से हटाएं"
+msgstr "सूची से फ़ाइल हटाएँ"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "पुरालेख परियोजना…"
+msgstr "नया प्रोजेक्ट…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Test Proxy Profiles"
 msgid "New From Profile"
-msgstr "प्रॉक्सी प्रोफाइल का परीक्षण करें"
+msgstr "प्रोफ़ाइल से नया"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "हाल की प्रोफ़ाइल का इतिहास साफ़ करें"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Request option from list"
 msgid "Remove profile from list"
-msgstr "सूची से विकल्प का अनुरोध करें"
+msgstr "सूची से प्रोफ़ाइल हटाएँ"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Go to Zone Start"
 msgid "Show on Startup"
-msgstr "ज़ोन प्रारंभ पर जाएँ"
+msgstr "शुरू होने पर दिखाएँ"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, fuzzy, kde-format
-#| msgid ""
-#| "Kdenlive crashed on last startup.\n"
-#| "Do you want to reset the configuration files ?"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut पिछले स्टार्टअप पर क्रैश हो गया। क्या आप कॉन्फ़िगरेशन फ़ाइलों को रीसेट करना "
-"चाहते हैं?"
+msgstr "पिछली बार शुरू होते समय Favor Cut क्रैश हो गया। कॉन्फ़िगरेशन रीसेट करके फिर से शुरू करें?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "Favor Cut को और बेहतर बनाने में हमारी मदद करें"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "योगदान करें…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr ""
+msgstr "दान करें…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "केडेनलाइव%1 में आपका स्वागत है"
+msgstr "<h3>Favor Cut के त्वरित सेटअप में आपका स्वागत है</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "हमेशा गहरी रंग थीम का उपयोग करें"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "डिफ़ॉल्ट प्रोजेक्ट प्रोफ़ाइल बदलें"
+msgstr "<b>डिफ़ॉल्ट प्रोजेक्ट प्रोफ़ाइल</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27467,52 +27381,26 @@ msgstr "डिफ़ॉल्ट प्रोजेक्ट प्रोफ़�
 msgid "Resolution"
 msgstr "संकल्प"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame Rate:"
 msgid "Frame Rate"
-msgstr "फ्रेम रेट:"
+msgstr "फ़्रेम दर"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
-msgstr "interlaced"
+msgstr "इंटरलेस्ड"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks:"
 msgid "Video Tracks"
-msgstr "वीडियो ट्रैक:"
+msgstr "वीडियो ट्रैक"
 
-#: src/dialogs/Splash.qml:1037
-#, fuzzy, kde-format
-#| msgid "Audio tracks:"
 msgid "Audio Tracks"
-msgstr "ऑडियो ट्रैक:"
+msgstr "ऑडियो ट्रैक"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "इसे बाद में सेटिंग्स में कभी भी बदला जा सकता है।"
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Online documentation"
 msgid "Check Online Documentation"
-msgstr "ऑनलाइन दस्तावेज़ीकरण"
+msgstr "ऑनलाइन दस्तावेज़ देखें"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
-#| msgid "Start Position"
 msgid "Start Editing"
-msgstr "प्रारंभिक स्थिति"
+msgstr "संपादन शुरू करें"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, kde-format
@@ -29400,10 +29288,8 @@ msgstr "वर्टिकल फ्लिप"
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr "पलटना"
+msgstr "पलटें"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29789,8 +29675,6 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "क्लिप स्पीड"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
 msgstr "गति परिवर्तन"
 
@@ -30845,11 +30729,8 @@ msgstr "प्रभाव जोड़ें"
 msgid "Add Transition"
 msgstr "संक्रमण जोड़ें"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
-msgstr "बदलाव"
+msgstr "ट्रांज़िशन"
 
 #. i18n("Favorite Effects"));
 #: src/mainwindow.cpp:520 src/mainwindow.cpp:532 src/mainwindow_actions.cpp:128
@@ -31043,8 +30924,6 @@ msgstr ""
 "इससे Favor Cut की कॉन्फ़िगरेशन फ़ाइल मिट जाएगी और एप्लिकेशन पुनः प्रारंभ हो जाएगा। क्या "
 "आप आगे बढ़ना चाहते हैं?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "कॉन्फ़िगरेशन रीसेट करें"
@@ -43480,11 +43359,8 @@ msgstr "75%"
 msgid "High"
 msgstr "उच्च"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
-msgstr "एनकोडर"
+msgstr "एन्कोडर"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -43590,11 +43466,8 @@ msgstr "नौकरी कतार"
 msgid "Start Job"
 msgstr "नौकरी शुरू करें"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "साफ - सफाई"
+msgstr "सफ़ाई और सुधार"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -44523,16 +44396,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1घंटा"
 
+msgid "Made from Kdenlive"
+msgstr "Kdenlive पर आधारित"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "हार्डवेयर"
+
+msgid "Show in Folder"
+msgstr "फ़ोल्डर में दिखाएँ"
+
+msgid "What went wrong"
+msgstr "क्या गड़बड़ी हुई"
+
+msgid "Remove from the list"
+msgstr "सूची से हटाएँ"
+
+msgid "Render Queue"
+msgstr "रेंडर कतार"
+
+msgid "Finished films will be here"
+msgstr "तैयार फ़िल्में यहाँ दिखेंगी"
+
+msgid "Start Export"
+msgstr "निर्यात शुरू करें"
+
+msgid "Plays everywhere"
+msgstr "हर जगह चलता है"
+
+msgid "Smaller file"
+msgstr "फ़ाइल और छोटी"
+
+msgid "For the web"
+msgstr "वेब के लिए"
+
+msgid "For further work"
+msgstr "संपादन के लिए"
+
+msgid "Short loop"
+msgstr "छोटा लूप"
+
+msgid "Sound only"
+msgstr "केवल ध्वनि"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "स्वचालित"
 
+msgid "Graphics Card"
+msgstr "ग्राफ़िक्स कार्ड"
+
 msgid "Processor"
 msgstr "प्रोसेसर"
 
+msgid "Whole Film"
+msgstr "पूरी फ़िल्म"
+
+msgid "Marked Part"
+msgstr "चिह्नित भाग"
+
+msgid "File Name"
+msgstr "फ़ाइल का नाम"
+
+msgid "What to Export"
+msgstr "क्या निर्यात करें"
+
+msgid "All Settings…"
+msgstr "सभी सेटिंग्स…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "इस तरह की फ़ाइल यहाँ नहीं बनाई जा सकती: एन्कोडर मौजूद नहीं है"
+
 msgctxt "quality"
 msgid "Fixed"
-msgstr "तय"
+msgstr "स्थिर"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "सर्वोत्तम"
 
 msgctxt "quality"
 msgid "High"
@@ -44542,9 +44483,105 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "मध्यम"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "छोटी फ़ाइल"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "प्रोसेसर"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "सभी कोर"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "तेज़"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "किफ़ायती"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "आधे"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "कस्टम"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "तेज़ कोर"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "किफ़ायती कोर"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "ग्राफ़िक्स कार्ड"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "गति मापें"
+
+msgid "Looking for graphics cards…"
+msgstr "ग्राफ़िक्स कार्ड खोजे जा रहे हैं…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "न्यूरल मॉड्यूल"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "इस डिवाइस में नहीं मिला: न्यूरल इफ़ेक्ट ग्राफ़िक्स कार्ड पर चलते हैं।"
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "मापा जा रहा है…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "अलग कार्ड · अपनी मेमोरी %1 GB"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "प्रोसेसर में अंतर्निहित"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · न्यूरल इफ़ेक्ट संभालता है, ग्राफ़िक्स कार्ड खाली रहते हैं"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "360p से 1440p तक सुपर स्केल: %1 फ़्रेम प्रति सेकंड · %2% काम संभालता है"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%2 में से %1"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "गणना कर सकने वाला कोई ग्राफ़िक्स कार्ड नहीं मिला: न्यूरल इफ़ेक्ट केवल फ़िल्म निर्यात करते समय बनाए जाएँगे।"
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "सभी ग्राफ़िक्स कार्ड बंद हैं: न्यूरल इफ़ेक्ट केवल फ़िल्म निर्यात करते समय बनाए जाएँगे।"
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "काम अपने आप बँटता है: हर कार्ड उतने ही फ़्रेम लेता है जितने वह समय पर पूरे कर सके।"
+
+msgid "Neural effects run on this card."
+msgstr "न्यूरल इफ़ेक्ट इस कार्ड पर चलते हैं।"
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
 msgctxt "inspector"
 msgid "Transform"
-msgstr "परिवर्तन"
+msgstr "ट्रांसफ़ॉर्म"
 
 msgctxt "inspector"
 msgid "Position"
@@ -44552,7 +44589,7 @@ msgstr "स्थिति"
 
 msgctxt "inspector"
 msgid "Rotation"
-msgstr "ROTATION"
+msgstr "घुमाव"
 
 msgctxt "inspector"
 msgid "Horizontal"
@@ -44560,19 +44597,77 @@ msgstr "क्षैतिज"
 
 msgctxt "inspector"
 msgid "Vertical"
-msgstr "खड़ा"
+msgstr "लंबवत"
+
+msgid "Cropping"
+msgstr "क्रॉप"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "बाएँ"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "दाएँ"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "ऊपर"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "नीचे"
+
+msgid "Corner Radius"
+msgstr "कोनों की गोलाई"
+
+msgid "Composite"
+msgstr "कंपोज़िट"
 
 msgctxt "inspector"
 msgid "Opacity"
-msgstr "अस्पष्टता"
+msgstr "अपारदर्शिता"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "रिवर्स"
+msgstr "उल्टा चलाएँ"
+
+msgid "Keep Pitch"
+msgstr "पिच बनाए रखें"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "सहज गति"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "नए फ़्रेम बनाएँ"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "सुपर स्केल"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "बारीकी"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "सफ़ाई और सुधार"
 
 msgctxt "decibel, a unit"
 msgid "dB"
-msgstr "डीबी"
+msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "पैन"
+
+msgid "Left / Right"
+msgstr "बाएँ / दाएँ"
+
+msgid "Select a clip to change it"
+msgstr "बदलने के लिए क्लिप चुनें"
 
 msgctxt "page"
 msgid "Media"
@@ -44580,11 +44675,20 @@ msgstr "मीडिया"
 
 msgctxt "panel"
 msgid "Scopes"
-msgstr "कार्यक्षेत्र"
+msgstr "स्कोप"
+
+msgid "Mixer"
+msgstr "मिक्सर"
+
+msgid "Inspector"
+msgstr "इंस्पेक्टर"
+
+msgid "Export"
+msgstr "निर्यात"
 
 msgctxt "color wheel"
 msgid "Lift"
-msgstr "उठाना"
+msgstr "लिफ़्ट"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -44598,14 +44702,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "संपादित करें"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "प्रोसेसर"
+msgctxt "page"
+msgid "Export"
+msgstr "निर्यात"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "रिवाज़"
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "FavorOS का वीडियो संपादक, Kdenlive पर आधारित।"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "साफ - सफाई"
+msgid "Color Wheels"
+msgstr "कलर व्हील"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "स्लाइड"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "रोल"
+
+msgid "Roll Tool"
+msgstr "रोल टूल"
+
+msgid "Slide Tool"
+msgstr "स्लाइड टूल"
+
+msgid "Save zone"
+msgstr "ज़ोन सहेजें"
+
+msgid "Neural"
+msgstr "न्यूरल"
+
+msgid "Smooth Motion"
+msgstr "सहज गति"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "धीमी की गई या कम फ़्रेम दर वाली क्लिप के छूटे हुए फ़्रेम न्यूरल नेटवर्क से बनाता है।"
+
+msgid "Super Scale"
+msgstr "सुपर स्केल"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "छोटी या धुंधली क्लिप को उच्च रिज़ॉल्यूशन में फिर से बनाता है और छूटी हुई बारीकियाँ न्यूरल नेटवर्क से जोड़ता है।"
+
+msgid "Detail"
+msgstr "बारीकी"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "स्वचालित,हल्का,तेज़,बेहतरीन"

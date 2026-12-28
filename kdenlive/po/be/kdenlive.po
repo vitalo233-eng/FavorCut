@@ -1,0 +1,564 @@
+msgid ""
+msgstr ""
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Made from Kdenlive"
+msgstr "На аснове Kdenlive"
+
+msgid "Favor Cut"
+msgstr "Favor Cut"
+
+msgid "Favor Cut crashed on last start."
+msgstr "Падчас апошняга запуску адбыўся збой Favor Cut."
+
+msgid "Reset Configuration"
+msgstr "Скінуць налады"
+
+msgid "Starting…"
+msgstr "Запускаецца…"
+
+msgid "Start Normally"
+msgstr "Звычайны запуск"
+
+msgid "What's New"
+msgstr "Што новага"
+
+msgid "Continue"
+msgstr "Працягнуць"
+
+msgid "Open Project…"
+msgstr "Адкрыць праект…"
+
+msgid "Open Recent"
+msgstr "Адкрыць нядаўнія"
+
+msgid "Clear History of Recent Projects"
+msgstr "Ачысціць гісторыю нядаўніх праектаў"
+
+msgid "Remove file from list"
+msgstr "Прыбраць файл са спіса"
+
+msgid "New Project…"
+msgstr "Новы праект…"
+
+msgid "New From Profile"
+msgstr "Новы з профілю"
+
+msgid "Clear History of Recent Profiles"
+msgstr "Ачысціць гісторыю нядаўніх профіляў"
+
+msgid "Remove profile from list"
+msgstr "Прыбраць профіль са спіса"
+
+msgid "Show on Startup"
+msgstr "Паказваць пры запуску"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Падчас апошняга запуску адбыўся збой Favor Cut. Скінуць налады і перазапусціць?"
+
+msgid "Reset"
+msgstr "Скінуць"
+
+msgid "Help us make Favor Cut even better"
+msgstr "Дапамажыце нам зрабіць Favor Cut яшчэ лепшым"
+
+msgid "Contribute…"
+msgstr "Далучыцца…"
+
+msgid "Donate…"
+msgstr "Падтрымаць…"
+
+msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
+msgstr "<h3>Вітаем у хуткай наладзе Favor Cut</h3>"
+
+msgid "Always Use Dark Color Theme"
+msgstr "Заўсёды выкарыстоўваць цёмную каляровую тэму"
+
+msgid "<b>Default Project Profile</b>"
+msgstr "<b>Прадвызначаны профіль праекта</b>"
+
+msgid "Horizontal"
+msgstr "Па гарызанталі"
+
+msgid "Vertical"
+msgstr "Па вертыкалі"
+
+msgid "Resolution"
+msgstr "Разрозненне"
+
+msgid "Frame Rate"
+msgstr "Частата кадраў"
+
+msgid "Interlaced"
+msgstr "Чарэзрадковая"
+
+msgid "Video Tracks"
+msgstr "Відэадарожкі"
+
+msgid "Audio Tracks"
+msgstr "Гукавыя дарожкі"
+
+msgid "This can always be changed later in the Settings."
+msgstr "Гэта заўсёды можна змяніць пазней у наладах."
+
+msgid "Check Online Documentation"
+msgstr "Паглядзець дакументацыю ў інтэрнэце"
+
+msgid "Start Editing"
+msgstr "Пачаць мантаж"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Абсталяванне"
+
+msgid "Capture"
+msgstr "Запіс"
+
+msgid "Automatic"
+msgstr "Аўтаматычна"
+
+msgid "Default"
+msgstr "Па змаўчанні"
+
+msgid "Play"
+msgstr "Гуляць"
+
+msgid "Show in Folder"
+msgstr "Паказаць у папцы"
+
+msgid "What went wrong"
+msgstr "Што пайшло не так"
+
+msgid "Cancel"
+msgstr "Скасаваць"
+
+msgid "Remove from the list"
+msgstr "Прыбраць са спіса"
+
+msgid "Render Queue"
+msgstr "Чарга экспарту"
+
+msgid "Finished films will be here"
+msgstr "Тут з’явяцца гатовыя фільмы"
+
+msgid "Start Export"
+msgstr "Пачаць экспарт"
+
+msgid "Plays everywhere"
+msgstr "Прайграецца ўсюды"
+
+msgid "Smaller file"
+msgstr "Меншы файл"
+
+msgid "For the web"
+msgstr "Для сайтаў"
+
+msgid "For further work"
+msgstr "Для апрацоўкі"
+
+msgid "Short loop"
+msgstr "Кароткі паўтор"
+
+msgid "Sound only"
+msgstr "Толькі гук"
+
+msgctxt "encoder"
+msgid "Automatic"
+msgstr "Аўтаматычна"
+
+msgid "Graphics Card"
+msgstr "Відэакарта"
+
+msgid "Processor"
+msgstr "Працэсар"
+
+msgid "Whole Film"
+msgstr "Увесь фільм"
+
+msgid "Marked Part"
+msgstr "Пазначаная частка"
+
+msgid "Format"
+msgstr "Фармат"
+
+msgid "File Name"
+msgstr "Імя файла"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "Quality"
+msgstr "Якасць"
+
+msgid "Encoder"
+msgstr "Кадавальнік"
+
+msgid "What to Export"
+msgstr "Што экспартаваць"
+
+msgid "All Settings…"
+msgstr "Усе налады…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Такі файл тут не зрабіць: няма патрэбнага кадавальніка"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "Сталая"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Найлепшая"
+
+msgctxt "quality"
+msgid "High"
+msgstr "Высокая"
+
+msgctxt "quality"
+msgid "Medium"
+msgstr "Сярэдняя"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "Малы файл"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Працэсар"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Усе ядры"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Хуткія"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Эканомныя"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Палова"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Свой выбар"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Хуткія ядры"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Эканомныя ядры"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Відэакарты"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Вымераць хуткасць"
+
+msgid "Looking for graphics cards…"
+msgstr "Пошук відэакарт…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Нейрамодуль"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "У гэтай прыладзе не знойдзены: нейраэфекты працуюць на відэакартах."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Вымярэнне…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Асобная відэакарта · %1 ГБ уласнай памяці"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Убудавана ў працэсар"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · бярэ нейраэфекты на сябе, відэакарты застаюцца свабоднымі"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Разумнае павелічэнне з 360p да 1440p: %1 кадраў за секунду · бярэ %2% работы"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 з %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Не знойдзена відэакарта, здольная да вылічэнняў: нейраэфекты будуць намаляваны толькі пры экспарце фільма."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Усе відэакарты выключаны: нейраэфекты будуць намаляваны толькі пры экспарце фільма."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Работа дзеліцца сама: кожная відэакарта атрымлівае столькі кадраў, колькі паспявае зрабіць своечасова."
+
+msgid "Neural effects run on this card."
+msgstr "Нейраэфекты працуюць на гэтай відэакарце."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "пкс"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "Трансфармацыя"
+
+msgid "Zoom"
+msgstr "Маштаб"
+
+msgctxt "inspector"
+msgid "Position"
+msgstr "Размяшчэнне"
+
+msgctxt "inspector"
+msgid "Rotation"
+msgstr "Паварот"
+
+msgid "Flip"
+msgstr "Адлюстраванне"
+
+msgctxt "inspector"
+msgid "Horizontal"
+msgstr "Па гарызанталі"
+
+msgctxt "inspector"
+msgid "Vertical"
+msgstr "Па вертыкалі"
+
+msgid "Cropping"
+msgstr "Абрэзка"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Злева"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Справа"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Зверху"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Знізу"
+
+msgid "Corner Radius"
+msgstr "Закругленне вуглоў"
+
+msgid "Composite"
+msgstr "Накладанне"
+
+msgctxt "inspector"
+msgid "Opacity"
+msgstr "Непразрыстасць"
+
+msgid "Speed Change"
+msgstr "Змена хуткасці"
+
+msgid "Speed"
+msgstr "Хуткасць"
+
+msgid "Direction"
+msgstr "Напрамак"
+
+msgctxt "inspector"
+msgid "Reverse"
+msgstr "Задам наперад"
+
+msgid "Keep Pitch"
+msgstr "Захоўваць тон"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Плаўны рух"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Дамалёўваць кадры"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Разумнае павелічэнне"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Дэталёвасць"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Ачыстка"
+
+msgid "Volume"
+msgstr "Гучнасць"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "дБ"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Панарама"
+
+msgid "Left / Right"
+msgstr "Лева / права"
+
+msgid "Select a clip to change it"
+msgstr "Выберыце кліп, каб змяніць яго"
+
+msgid "Video"
+msgstr "Відэа"
+
+msgid "Audio"
+msgstr "Аўдыя"
+
+msgid "Effects"
+msgstr "Эфекты"
+
+msgctxt "page"
+msgid "Media"
+msgstr "Медыя"
+
+msgid "Transitions"
+msgstr "Пераходы"
+
+msgid "Subtitles"
+msgstr "Субцітры"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Прыборы"
+
+msgid "Mixer"
+msgstr "Мікшар"
+
+msgid "Inspector"
+msgstr "Інспектар"
+
+msgid "Export"
+msgstr "Экспарт"
+
+msgid "Untitled"
+msgstr "Без назвы"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "Цені"
+
+msgctxt "color wheel"
+msgid "Gamma"
+msgstr "Сярэднія тоны"
+
+msgctxt "color wheel"
+msgid "Gain"
+msgstr "Узмацненне"
+
+msgctxt "page"
+msgid "Edit"
+msgstr "Рэдагаваць"
+
+msgid "Color"
+msgstr "Колер"
+
+msgctxt "page"
+msgid "Export"
+msgstr "Экспарт"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Відэарэдактар FavorOS, зроблены на аснове Kdenlive."
+
+msgid "Library"
+msgstr "Бібліятэка"
+
+msgid "Clean"
+msgstr "Чысты"
+
+msgid "Color Wheels"
+msgstr "Каляровыя кругі"
+
+msgctxt "general keyboard shortcuts"
+msgid "General"
+msgstr "Агульныя"
+
+msgctxt "@title:window"
+msgid "Reset Configuration"
+msgstr "Скінуць налады"
+
+msgid "Select"
+msgstr "Вылучыць"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Слізганне"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Пракрутка"
+
+msgid "Scopes"
+msgstr "Прыборы"
+
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "Па змаўчанні"
+
+msgid "Record"
+msgstr "Запісаць"
+
+msgid "Roll Tool"
+msgstr "Інструмент пракруткі"
+
+msgid "Slide Tool"
+msgstr "Інструмент слізгання"
+
+msgid "Auto"
+msgstr "Аўта"
+
+msgid "Source"
+msgstr "Крыніца"
+
+msgid "Save zone"
+msgstr "Захаваць зону"
+
+msgid "Neural"
+msgstr "Нейрасеткі"
+
+msgid "Smooth Motion"
+msgstr "Плаўны рух"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Нейрасетка дамалёўвае кадры, якіх не хапае ў запаволеным кліпе або ў кліпе з нізкай частатой кадраў."
+
+msgid "Super Scale"
+msgstr "Разумнае павелічэнне"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Нейрасетка перамалёўвае маленькі або невыразны кліп у высокай раздзяляльнасці і дадае дэталі, якіх не хапае."
+
+msgid "Detail"
+msgstr "Дэталёвасць"
+
+msgid "Clean Up"
+msgstr "Ачыстка"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Аўтаматычна,Лёгкая,Хуткая,Найлепшая"

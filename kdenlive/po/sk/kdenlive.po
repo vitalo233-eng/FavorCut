@@ -2921,13 +2921,6 @@ msgstr ""
 "hodnoty. Ak je záporná, použije sa presná absolútna hodnota. Rozsah definuje "
 "štvorec štyroch pixelov okolo aktuálneho pixelu."
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Smer"
 
@@ -3392,16 +3385,6 @@ msgstr "Nakresliť rámček"
 msgid "Draw a colored box on the input video"
 msgstr "Nakreslí farebný obdĺžnik na vstupné video"
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Farba"
 
@@ -4111,8 +4094,6 @@ msgstr "fspp"
 msgid "Fast and simple postprocessing"
 msgstr "Rýchle a jednoduché postspracovanie"
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, kde-format
 msgid "Quality"
 msgstr "Kvalita"
 
@@ -7466,12 +7447,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Trvanie"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "Titulky"
 
@@ -26242,18 +26217,12 @@ msgstr "Vytvorené KDE"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr "Favor Cut zlyhalo pri poslednom spustení."
+msgstr "Favor Cut havaroval pri poslednom spustení."
 
-#: src/dialogs/Simplesplash.qml:210
-#, kde-format
 msgid "Reset Configuration"
 msgstr "Obnoviť konfiguráciu"
 
-#: src/dialogs/Simplesplash.qml:238
-#, kde-format
 msgid "Start Normally"
 msgstr "Spustiť normálne"
 
@@ -26266,13 +26235,9 @@ msgstr ""
 "Kdenlive was upgraded. If you like it, consider <a href=\"%1\">getting "
 "involved</a> or help <a href=\"%2\">funding</a>."
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
 msgstr "Čo je nové"
 
-#: src/dialogs/Simplesplash.qml:321
-#, kde-format
 msgid "Continue"
 msgstr "Pokračovať"
 
@@ -27015,87 +26980,53 @@ msgstr "59.94 fps"
 msgid "60 fps"
 msgstr "60 fps"
 
-#: src/dialogs/Splash.qml:307
-#, kde-format
 msgid "Open Project…"
 msgstr "Otvoriť projekt…"
 
-#: src/dialogs/Splash.qml:334
-#, kde-format
 msgid "Open Recent"
-msgstr "Otvoriť dokument"
+msgstr "Otvoriť nedávne"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr "Nedávne projekty"
+msgstr "Vymazať históriu nedávnych projektov"
 
-#: src/dialogs/Splash.qml:451
-#, kde-format
 msgid "Remove file from list"
-msgstr "Odstrániť súbor"
+msgstr "Odstrániť súbor zo zoznamu"
 
-#: src/dialogs/Splash.qml:477
-#, kde-format
 msgid "New Project…"
 msgstr "Nový projekt…"
 
-#: src/dialogs/Splash.qml:505
-#, kde-format
 msgid "New From Profile"
-msgstr "Video profil"
+msgstr "Nový z profilu"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Vyčistiť históriu posledných profilov"
+msgstr "Vymazať históriu nedávnych profilov"
 
-#: src/dialogs/Splash.qml:607
-#, kde-format
 msgid "Remove profile from list"
 msgstr "Odstrániť profil zo zoznamu"
 
-#: src/dialogs/Splash.qml:646
-#, kde-format
 msgid "Show on Startup"
-msgstr "Skryť pri štarte"
+msgstr "Zobraziť pri spustení"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut havaroval pri poslednom spustení. Resetovať konfiguráciu a "
-"reštartovať?"
+msgstr "Favor Cut havaroval pri poslednom spustení. Obnoviť predvolenú konfiguráciu a reštartovať?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Pomôžte nám urobiť Favor Cut ešte lepším"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr "Prispieť…"
+msgstr "Zapojiť sa…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr "Podporiť"
+msgstr "Podporiť…"
 
-#: src/dialogs/Splash.qml:824
-#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
 msgstr "<h3>Vitajte v rýchlom nastavení Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "Always Use Dark Color Theme"
+msgstr "Vždy používať tmavú farebnú tému"
 
-#: src/dialogs/Splash.qml:842
-#, kde-format
 msgid "<b>Default Project Profile</b>"
-msgstr "Štandardný profil"
+msgstr "<b>Predvolený profil projektu</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27103,46 +27034,26 @@ msgstr "Štandardný profil"
 msgid "Resolution"
 msgstr "Rozlíšenie"
 
-#: src/dialogs/Splash.qml:986
-#, kde-format
 msgid "Frame Rate"
 msgstr "Snímková frekvencia"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
-msgstr "Prekladaný"
+msgstr "Prekladané"
 
-#: src/dialogs/Splash.qml:1028
-#, kde-format
 msgid "Video Tracks"
 msgstr "Video stopy"
 
-#: src/dialogs/Splash.qml:1037
-#, kde-format
 msgid "Audio Tracks"
 msgstr "Zvukové stopy"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "Toto je vždy možné neskôr zmeniť v Nastaveniach."
+msgstr "Toto je vždy možné neskôr zmeniť v nastaveniach."
 
-#: src/dialogs/Splash.qml:1089
-#, kde-format
 msgid "Check Online Documentation"
-msgstr "Skontrolovať online dokumentáciu"
+msgstr "Zobraziť online dokumentáciu"
 
-#: src/dialogs/Splash.qml:1098
-#, kde-format
 msgid "Start Editing"
-msgstr "Vybrať prechod"
+msgstr "Začať strihať"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, kde-format
@@ -29060,10 +28971,8 @@ msgstr "Vertikálne zrkadlenie"
 msgid "Remove background using AI model"
 msgstr "Remove background using AI model"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr "Prevrátiť"
+msgstr "Prevrátenie"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29441,8 +29350,6 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Rýchlosť klipu"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
 msgstr "Zmena rýchlosti"
 
@@ -30461,9 +30368,6 @@ msgstr "Pridať efekt"
 msgid "Add Transition"
 msgstr "Pridať prechod"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Prechody"
 
@@ -30654,8 +30558,6 @@ msgstr ""
 "Tým sa vymaže konfiguračný súbor Favor Cut a aplikácia sa reštartuje. Chcete "
 "pokračovať?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Obnoviť konfiguráciu"
@@ -42906,11 +42808,8 @@ msgstr "75%"
 msgid "High"
 msgstr "Vysoká"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
-msgstr "Rýchlosť dekodéra"
+msgstr "Kodér"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -43014,11 +42913,8 @@ msgstr "Poradie úloh"
 msgid "Start Job"
 msgstr "Spustiť úlohu"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Vyčistiť"
+msgstr "Vyčistenie"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -43942,16 +43838,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+msgid "Made from Kdenlive"
+msgstr "Vychádza z Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Hardvér"
+
+msgid "Show in Folder"
+msgstr "Zobraziť v priečinku"
+
+msgid "What went wrong"
+msgstr "Čo sa nepodarilo"
+
+msgid "Remove from the list"
+msgstr "Odstrániť zo zoznamu"
+
+msgid "Render Queue"
+msgstr "Front exportu"
+
+msgid "Finished films will be here"
+msgstr "Tu sa objavia hotové filmy"
+
+msgid "Start Export"
+msgstr "Spustiť export"
+
+msgid "Plays everywhere"
+msgstr "Prehrá sa všade"
+
+msgid "Smaller file"
+msgstr "Menší súbor"
+
+msgid "For the web"
+msgstr "Pre web"
+
+msgid "For further work"
+msgstr "Na ďalší strih"
+
+msgid "Short loop"
+msgstr "Krátka slučka"
+
+msgid "Sound only"
+msgstr "Iba zvuk"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automaticky"
 
+msgid "Graphics Card"
+msgstr "Grafická karta"
+
 msgid "Processor"
 msgstr "Procesor"
 
+msgid "Whole Film"
+msgstr "Celý film"
+
+msgid "Marked Part"
+msgstr "Označená časť"
+
+msgid "File Name"
+msgstr "Názov súboru"
+
+msgid "What to Export"
+msgstr "Čo exportovať"
+
+msgid "All Settings…"
+msgstr "Všetky nastavenia…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Tento druh súboru sa tu nedá vytvoriť: chýba kodér"
+
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Opravené"
+msgstr "Stála"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Najlepšia"
 
 msgctxt "quality"
 msgid "High"
@@ -43961,9 +43925,105 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "Stredná"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "Malý súbor"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Procesor"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Všetky jadrá"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Rýchle"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Úsporné"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Polovica"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Vlastné"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Rýchle jadrá"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Úsporné jadrá"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Grafické karty"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Zmerať rýchlosť"
+
+msgid "Looking for graphics cards…"
+msgstr "Hľadanie grafických kariet…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Neurónový modul"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "V tomto zariadení sa nenašiel: neurónové efekty bežia na grafických kartách."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Meranie…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Samostatná karta · %1 GB vlastnej pamäte"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Vstavaná v procesore"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · preberá neurónové efekty, grafické karty zostávajú voľné"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Chytré zväčšenie z 360p na 1440p: %1 snímok za sekundu · preberá %2 % práce"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 z %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Nenašla sa žiadna grafická karta schopná výpočtov: neurónové efekty sa vykreslia až pri exporte filmu."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Všetky karty sú vypnuté: neurónové efekty sa vykreslia až pri exporte filmu."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Práca sa rozdeľuje sama: každá karta dostane toľko snímok, koľko stihne včas dokončiť."
+
+msgid "Neural effects run on this card."
+msgstr "Neurónové efekty bežia na tejto karte."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
 msgctxt "inspector"
 msgid "Transform"
-msgstr "Transformovať"
+msgstr "Transformácia"
 
 msgctxt "inspector"
 msgid "Position"
@@ -43975,27 +44035,36 @@ msgstr "Otočenie"
 
 msgctxt "inspector"
 msgid "Horizontal"
-msgstr "Horizontálne"
+msgstr "Vodorovne"
 
 msgctxt "inspector"
 msgid "Vertical"
-msgstr "Vertikálne"
+msgstr "Zvislo"
+
+msgid "Cropping"
+msgstr "Orezanie"
 
 msgctxt "inspector"
 msgid "Crop Left"
-msgstr "Orezať vľavo"
+msgstr "Vľavo"
 
 msgctxt "inspector"
 msgid "Crop Right"
-msgstr "Orezať vpravo"
+msgstr "Vpravo"
 
 msgctxt "inspector"
 msgid "Crop Top"
-msgstr "Orezať hore"
+msgstr "Hore"
 
 msgctxt "inspector"
 msgid "Crop Bottom"
-msgstr "Orezať dolu"
+msgstr "Dole"
+
+msgid "Corner Radius"
+msgstr "Zaoblenie rohov"
+
+msgid "Composite"
+msgstr "Kompozícia"
 
 msgctxt "inspector"
 msgid "Opacity"
@@ -44003,11 +44072,44 @@ msgstr "Nepriehľadnosť"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "Otočiť"
+msgstr "Odzadu"
+
+msgid "Keep Pitch"
+msgstr "Zachovať výšku tónu"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Plynulý pohyb"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Dokresliť snímky"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Chytré zväčšenie"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Detail"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Vyčistenie"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Panoráma"
+
+msgid "Left / Right"
+msgstr "Vľavo / vpravo"
+
+msgid "Select a clip to change it"
+msgstr "Vyberte klip, ktorý chcete upraviť"
 
 msgctxt "page"
 msgid "Media"
@@ -44015,7 +44117,16 @@ msgstr "Médiá"
 
 msgctxt "panel"
 msgid "Scopes"
-msgstr "Rozsahy"
+msgstr "Meracie prístroje"
+
+msgid "Mixer"
+msgstr "Mixér"
+
+msgid "Inspector"
+msgstr "Inšpektor"
+
+msgid "Export"
+msgstr "Export"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44033,18 +44144,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Upraviť"
 
+msgctxt "page"
+msgid "Export"
+msgstr "Export"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Videoeditor systému FavorOS, vychádza z Kdenlive."
+
+msgid "Color Wheels"
+msgstr "Farebné kruhy"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Posúvanie"
+
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "Náklon"
+msgstr "Rolovanie"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Procesor"
+msgid "Roll Tool"
+msgstr "Nástroj rolovania"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Vlastné"
+msgid "Slide Tool"
+msgstr "Nástroj posúvania"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Vyčistiť"
+msgid "Save zone"
+msgstr "Uložiť zónu"
+
+msgid "Neural"
+msgstr "Neurónové siete"
+
+msgid "Smooth Motion"
+msgstr "Plynulý pohyb"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Neurónová sieť dokreslí chýbajúce snímky spomaleného klipu alebo klipu s nízkou snímkovou frekvenciou."
+
+msgid "Super Scale"
+msgstr "Chytré zväčšenie"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Neurónová sieť prekreslí malý alebo neostrý klip vo vysokom rozlíšení a doplní chýbajúce detaily."
+
+msgid "Detail"
+msgstr "Detail"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Automaticky,Nenáročná,Rýchla,Najlepšia"

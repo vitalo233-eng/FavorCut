@@ -2973,13 +2973,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "İstiqamət"
 
@@ -3451,16 +3444,6 @@ msgstr "Oxları çəkin"
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Rəng"
 
@@ -4177,11 +4160,8 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
-#| msgid "Quality:"
 msgid "Quality"
-msgstr "Keyfiyyət:"
+msgstr "Keyfiyyət"
 
 #: data/effects/avfilter/avfilter_fspp.xml:9
 #, kde-format
@@ -7579,12 +7559,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Müddət"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "Altyazılar"
 
@@ -26619,23 +26593,14 @@ msgstr "KDE tərəfindən hazırlanıb"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "Favor Cut son başladılmada qəzaya uğradı."
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Reset Configuration"
 msgid "Reset Configuration"
 msgstr "Tənzimləmələri sıfırlayın"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "1st Color"
 msgid "Start Normally"
-msgstr "1-ci rəng"
+msgstr "Adi qaydada başlat"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -26644,16 +26609,11 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "Yeniliklər"
 
-#: src/dialogs/Simplesplash.qml:321
-#, fuzzy, kde-format
-#| msgid "Container:"
 msgid "Continue"
-msgstr "Konteyner:"
+msgstr "Davam et"
 
 #: src/dialogs/speechdialog.cpp:44
 #, kde-format
@@ -27416,101 +27376,53 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "Open Project…"
-msgstr "Layihəni arxivləyin..."
+msgstr "Layihə aç…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Sənədi açın"
+msgstr "Sonuncuları aç"
 
-#: src/dialogs/Splash.qml:342
-#, fuzzy, kde-format
-#| msgid "Recent Projects"
 msgid "Clear History of Recent Projects"
-msgstr "Əvvəlki layihələr"
+msgstr "Son layihələrin tarixçəsini təmizlə"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove file"
 msgid "Remove file from list"
-msgstr "Faylı silin"
+msgstr "Faylı siyahıdan çıxar"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "Layihəni arxivləyin..."
+msgstr "Yeni layihə…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Test Proxy Profiles"
 msgid "New From Profile"
-msgstr "Proksi profillərini yoxlayın"
+msgstr "Profildən yeni"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "Son profillərin tarixçəsini təmizlə"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Request option from list"
 msgid "Remove profile from list"
-msgstr "Seçimi siyahıdan tələb edin"
+msgstr "Profili siyahıdan çıxar"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Hide on startup"
 msgid "Show on Startup"
-msgstr "Başlanğıcda gizlədilsin"
+msgstr "Başlanğıcda göstər"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, fuzzy, kde-format
-#| msgid ""
-#| "Kdenlive crashed on last startup.\n"
-#| "Do you want to reset the configuration files ?"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut son başladılmada çökdü.\n"
-"Tənzimləmə fayllarını sıfırlamaq istəyirsiniz?"
+msgstr "Favor Cut son başladılmada qəzaya uğradı. Tənzimləmələr sıfırlanıb yenidən başladılsın?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "Favor Cut-u daha da yaxşılaşdırmağa kömək edin"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "Töhfə ver…"
 
-#: src/dialogs/Splash.qml:771
-#, fuzzy, kde-format
-#| msgid "Donate"
 msgid "Donate…"
-msgstr "Maddi Dəstək"
+msgstr "İanə et…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "Favor Cut %1 tətbiqinə xoş gəldiniz"
+msgstr "<h3>Favor Cut-un sürətli quraşdırılmasına xoş gəlmisiniz</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "Həmişə tünd rəng mövzusundan istifadə et"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "Standart layihə profilini dəyişin"
+msgstr "<b>Standart layihə profili</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27518,51 +27430,26 @@ msgstr "Standart layihə profilini dəyişin"
 msgid "Resolution"
 msgstr "Təsvir imkanları"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame Rate:"
 msgid "Frame Rate"
-msgstr "Kadrın tezliyi:"
+msgstr "Kadr tezliyi"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
 msgstr "İç-içə keçmiş"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks"
 msgid "Video Tracks"
 msgstr "Video cığırlar"
 
-#: src/dialogs/Splash.qml:1037
-#, fuzzy, kde-format
-#| msgid "Audio tracks:"
 msgid "Audio Tracks"
-msgstr "Səs cığırları:"
+msgstr "Səs cığırları"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "Bunu sonra istənilən vaxt ayarlarda dəyişmək olar."
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgid "Kdenlive document to open."
 msgid "Check Online Documentation"
-msgstr "Açılacaq Kdenlive sənədi."
+msgstr "Onlayn sənədlərə bax"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
-#| msgid "Start Position"
 msgid "Start Editing"
-msgstr "Başlama mövqeyi"
+msgstr "Montaja başla"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, kde-format
@@ -29514,11 +29401,8 @@ msgstr "Şaquli"
 msgid "Remove background using AI model"
 msgstr "Statik videonun arxa planını silin"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, fuzzy, kde-format
-#| msgid "Flippo"
 msgid "Flip"
-msgstr "Flippo"
+msgstr "Əks etdirmə"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29912,8 +29796,6 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Klip sürəti"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
 msgstr "Sürəti dəyişin"
 
@@ -30970,9 +30852,6 @@ msgstr "Effekt əlavə edin"
 msgid "Add Transition"
 msgstr "Keçid əlavə edin"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Keçidlər"
 
@@ -31169,8 +31048,6 @@ msgstr ""
 "Bu, Favor Cut tənzimləmə faylını siləcək və tətbiqi yenidən başladacaq. Davam "
 "etmək istəyirsiniz?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Tənzimləmələri sıfırlayın"
@@ -31362,10 +31239,8 @@ msgstr "Çoxsaylı kamera"
 msgid "Insert"
 msgstr "Daxil etmək"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
-#, kde-format
 msgid "Scopes"
-msgstr ""
+msgstr "Videoskoplar"
 
 #: src/mainwindow.cpp:2658
 #, fuzzy, kde-format
@@ -43798,11 +43673,8 @@ msgstr "75%"
 msgid "High"
 msgstr "Yüksək"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
-msgstr "Şifrələmə"
+msgstr "Kodlayıcı"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -43909,11 +43781,8 @@ msgstr "İş növbəliyi"
 msgid "Start Job"
 msgstr "İşi baladın"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Təmizləyin"
+msgstr "Təmizləmə"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -44854,16 +44723,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1s"
 
+msgid "Made from Kdenlive"
+msgstr "Kdenlive əsasında hazırlanıb"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Avadanlıq"
+
+msgid "Show in Folder"
+msgstr "Qovluqda göstər"
+
+msgid "What went wrong"
+msgstr "Nə səhv getdi"
+
+msgid "Remove from the list"
+msgstr "Siyahıdan çıxar"
+
+msgid "Render Queue"
+msgstr "İxrac növbəsi"
+
+msgid "Finished films will be here"
+msgstr "Hazır filmlər burada görünəcək"
+
+msgid "Start Export"
+msgstr "İxraca başla"
+
+msgid "Plays everywhere"
+msgstr "Hər yerdə oxunur"
+
+msgid "Smaller file"
+msgstr "Daha kiçik fayl"
+
+msgid "For the web"
+msgstr "Veb üçün"
+
+msgid "For further work"
+msgstr "Sonrakı emal üçün"
+
+msgid "Short loop"
+msgstr "Qısa dövr"
+
+msgid "Sound only"
+msgstr "Yalnız səs"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Avtomatik"
 
+msgid "Graphics Card"
+msgstr "Video kart"
+
 msgid "Processor"
 msgstr "Prosessor"
 
+msgid "Whole Film"
+msgstr "Bütün film"
+
+msgid "Marked Part"
+msgstr "İşarələnmiş hissə"
+
+msgid "File Name"
+msgstr "Fayl adı"
+
+msgid "What to Export"
+msgstr "Nə ixrac edilsin"
+
+msgid "All Settings…"
+msgstr "Bütün ayarlar…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Belə fayl burada yaradıla bilməz: lazımi kodlayıcı yoxdur"
+
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Sabitlənmiş"
+msgstr "Sabit"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Ən yaxşı"
 
 msgctxt "quality"
 msgid "High"
@@ -44872,6 +44809,102 @@ msgstr "Yüksək"
 msgctxt "quality"
 msgid "Medium"
 msgstr "Orta"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "Kiçik fayl"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Prosessor"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Bütün nüvələr"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Sürətli"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Qənaətli"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Yarısı"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Öz seçimim"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Sürətli nüvələr"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Qənaətli nüvələr"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Video kartlar"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Sürəti ölç"
+
+msgid "Looking for graphics cards…"
+msgstr "Video kartlar axtarılır…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Neyromodul"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Bu cihazda tapılmadı: neyroeffektlər video kartlarda işləyir."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Ölçülür…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Ayrıca video kart · %1 GB öz yaddaşı"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Prosessora daxil edilib"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · neyroeffektləri öz üzərinə götürür, video kartlar boş qalır"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "360p-dən 1440p-yə ağıllı böyütmə: saniyədə %1 kadr · işin %2%-ni götürür"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Hesablama apara bilən video kart tapılmadı: neyroeffektlər yalnız film ixrac edilərkən çəkiləcək."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Bütün video kartlar söndürülüb: neyroeffektlər yalnız film ixrac edilərkən çəkiləcək."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "İş öz-özünə bölünür: hər video kart vaxtında bitirə bildiyi qədər kadr götürür."
+
+msgid "Neural effects run on this card."
+msgstr "Neyroeffektlər bu video kartda işləyir."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
 
 msgctxt "inspector"
 msgid "Transform"
@@ -44893,25 +44926,96 @@ msgctxt "inspector"
 msgid "Vertical"
 msgstr "Şaquli"
 
+msgid "Cropping"
+msgstr "Kəsmə"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Soldan"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Sağdan"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Yuxarıdan"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Aşağıdan"
+
+msgid "Corner Radius"
+msgstr "Künc radiusu"
+
+msgid "Composite"
+msgstr "Birləşdirmə"
+
 msgctxt "inspector"
 msgid "Opacity"
 msgstr "Qeyri-şəffaflıq"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "Əks sıralama"
+msgstr "Tərsinə oxutma"
+
+msgid "Keep Pitch"
+msgstr "Səs tonunu saxla"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Axıcı hərəkət"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Ara kadrlar"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Ağıllı böyütmə"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Təfərrüat"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Təmizləmə"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Səs balansı"
+
+msgid "Left / Right"
+msgstr "Sol / Sağ"
+
+msgid "Select a clip to change it"
+msgstr "Dəyişmək üçün klip seçin"
+
 msgctxt "page"
 msgid "Media"
 msgstr "Media"
 
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Videoskoplar"
+
+msgid "Mixer"
+msgstr "Mikser"
+
+msgid "Inspector"
+msgstr "İnspektor"
+
+msgid "Export"
+msgstr "İxrac"
+
 msgctxt "color wheel"
 msgid "Lift"
-msgstr "Kölgə"
+msgstr "Kölgələr"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -44925,14 +45029,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Redaktə et"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Prosessor"
+msgctxt "page"
+msgid "Export"
+msgstr "İxrac"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Xüsusi"
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "FavorOS-un video redaktoru, Kdenlive əsasında hazırlanıb."
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Təmizləyin"
+msgid "Color Wheels"
+msgstr "Rəng çarxları"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Sürüşdürmə"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Yuvarlama"
+
+msgid "Roll Tool"
+msgstr "Yuvarlama aləti"
+
+msgid "Slide Tool"
+msgstr "Sürüşdürmə aləti"
+
+msgid "Save zone"
+msgstr "Zonanı saxla"
+
+msgid "Neural"
+msgstr "Neyroşəbəkə"
+
+msgid "Smooth Motion"
+msgstr "Axıcı hərəkət"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Yavaşladılmış və ya kadr tezliyi aşağı olan klipin çatışmayan kadrlarını neyron şəbəkə ilə çəkir."
+
+msgid "Super Scale"
+msgstr "Ağıllı böyütmə"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Kiçik və ya bulanıq klipi yüksək təsvir ölçüsündə yenidən çəkir və çatışmayan detalları neyron şəbəkə ilə əlavə edir."
+
+msgid "Detail"
+msgstr "Təfərrüat"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Avtomatik,Yüngül,Sürətli,Ən yaxşı"

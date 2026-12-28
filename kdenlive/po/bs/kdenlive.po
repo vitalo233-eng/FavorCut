@@ -44649,6 +44649,10 @@ msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatski"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Podešen"
+
 msgctxt "inspector"
 msgid "Position"
 msgstr "Položaj"
@@ -44661,14 +44665,10 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "Obrni"
 
-msgctxt "page"
-msgid "Edit"
-msgstr "Izmjena"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Podešen"
-
 msgctxt "inspector"
 msgid "Clean Up"
 msgstr "Očisti"
+
+msgctxt "page"
+msgid "Edit"
+msgstr "Izmjena"

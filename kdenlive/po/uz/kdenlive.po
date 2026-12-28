@@ -1,0 +1,564 @@
+msgid ""
+msgstr ""
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Made from Kdenlive"
+msgstr "Kdenlive asosida yaratilgan"
+
+msgid "Favor Cut"
+msgstr "Favor Cut"
+
+msgid "Favor Cut crashed on last start."
+msgstr "Favor Cut oxirgi marta ishga tushganda ishdan chiqdi."
+
+msgid "Reset Configuration"
+msgstr "Sozlamalarni asliga qaytarish"
+
+msgid "Starting…"
+msgstr "Ishga tushmoqda…"
+
+msgid "Start Normally"
+msgstr "Odatdagidek ishga tushirish"
+
+msgid "What's New"
+msgstr "Yangiliklar"
+
+msgid "Continue"
+msgstr "Davom etish"
+
+msgid "Open Project…"
+msgstr "Loyihani ochish…"
+
+msgid "Open Recent"
+msgstr "Oxirgilarini ochish"
+
+msgid "Clear History of Recent Projects"
+msgstr "Oxirgi loyihalar tarixini tozalash"
+
+msgid "Remove file from list"
+msgstr "Faylni ro‘yxatdan olib tashlash"
+
+msgid "New Project…"
+msgstr "Yangi loyiha…"
+
+msgid "New From Profile"
+msgstr "Profildan yangi"
+
+msgid "Clear History of Recent Profiles"
+msgstr "Oxirgi profillar tarixini tozalash"
+
+msgid "Remove profile from list"
+msgstr "Profilni ro‘yxatdan olib tashlash"
+
+msgid "Show on Startup"
+msgstr "Ishga tushganda ko‘rsatish"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut oxirgi marta ishga tushganda ishdan chiqdi. Sozlamalar asl holiga qaytarilib, qayta ishga tushirilsinmi?"
+
+msgid "Reset"
+msgstr "Asliga qaytarish"
+
+msgid "Help us make Favor Cut even better"
+msgstr "Favor Cut dasturini yanada yaxshilashga yordam bering"
+
+msgid "Contribute…"
+msgstr "Hissa qo‘shish…"
+
+msgid "Donate…"
+msgstr "Xayriya qilish…"
+
+msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
+msgstr "<h3>Favor Cut tezkor sozlashiga xush kelibsiz</h3>"
+
+msgid "Always Use Dark Color Theme"
+msgstr "Har doim to‘q ranglar mavzusidan foydalanish"
+
+msgid "<b>Default Project Profile</b>"
+msgstr "<b>Standart loyiha profili</b>"
+
+msgid "Horizontal"
+msgstr "Gorizontal"
+
+msgid "Vertical"
+msgstr "Vertikal"
+
+msgid "Resolution"
+msgstr "Aniqlik"
+
+msgid "Frame Rate"
+msgstr "Kadr chastotasi"
+
+msgid "Interlaced"
+msgstr "Satrlararo"
+
+msgid "Video Tracks"
+msgstr "Video yo‘laklari"
+
+msgid "Audio Tracks"
+msgstr "Tovush yo‘laklari"
+
+msgid "This can always be changed later in the Settings."
+msgstr "Buni keyinroq istalgan vaqtda sozlamalarda o‘zgartirish mumkin."
+
+msgid "Check Online Documentation"
+msgstr "Onlayn hujjatlarni ko‘rish"
+
+msgid "Start Editing"
+msgstr "Montajni boshlash"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Apparat ta’minoti"
+
+msgid "Capture"
+msgstr "Yozib olish"
+
+msgid "Automatic"
+msgstr "Avtomatik"
+
+msgid "Default"
+msgstr "Standart"
+
+msgid "Play"
+msgstr "O‘ynash"
+
+msgid "Show in Folder"
+msgstr "Jildda ko‘rsatish"
+
+msgid "What went wrong"
+msgstr "Nima xato ketdi"
+
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+msgid "Remove from the list"
+msgstr "Ro‘yxatdan olib tashlash"
+
+msgid "Render Queue"
+msgstr "Eksport navbati"
+
+msgid "Finished films will be here"
+msgstr "Tayyor filmlar shu yerda paydo bo‘ladi"
+
+msgid "Start Export"
+msgstr "Eksportni boshlash"
+
+msgid "Plays everywhere"
+msgstr "Hamma joyda"
+
+msgid "Smaller file"
+msgstr "Fayl kichikroq"
+
+msgid "For the web"
+msgstr "Veb uchun"
+
+msgid "For further work"
+msgstr "Ishlov uchun"
+
+msgid "Short loop"
+msgstr "Qisqa takror"
+
+msgid "Sound only"
+msgstr "Faqat tovush"
+
+msgctxt "encoder"
+msgid "Automatic"
+msgstr "Avtomatik"
+
+msgid "Graphics Card"
+msgstr "Video karta"
+
+msgid "Processor"
+msgstr "Protsessor"
+
+msgid "Whole Film"
+msgstr "Butun film"
+
+msgid "Marked Part"
+msgstr "Belgilangan qism"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "File Name"
+msgstr "Fayl nomi"
+
+msgid "Folder"
+msgstr "Jild"
+
+msgid "Quality"
+msgstr "Sifat"
+
+msgid "Encoder"
+msgstr "Kodlovchi"
+
+msgid "What to Export"
+msgstr "Nimani eksport qilish"
+
+msgid "All Settings…"
+msgstr "Barcha sozlamalar…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Bunday faylni bu yerda yaratib bo‘lmaydi: kerakli kodlovchi yo‘q"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "Doimiy"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Eng yaxshi"
+
+msgctxt "quality"
+msgid "High"
+msgstr "Yuqori"
+
+msgctxt "quality"
+msgid "Medium"
+msgstr "O‘rtacha"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "Kichik fayl"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Protsessor"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Barcha yadrolar"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Tezkor"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Tejamkor"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Yarmi"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "O‘z tanlovim"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Tezkor yadrolar"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Tejamkor yadrolar"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Video kartalar"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Tezlikni o‘lchash"
+
+msgid "Looking for graphics cards…"
+msgstr "Video kartalar qidirilmoqda…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Neyromodul"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Bu qurilmada topilmadi: neyroeffektlar video kartalarda ishlaydi."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "O‘lchanmoqda…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Alohida video karta · o‘z xotirasi %1 GB"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Protsessorga o‘rnatilgan"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · neyroeffektlarni o‘z zimmasiga oladi, video kartalar bo‘sh qoladi"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "360p dan 1440p ga aqlli miqyoslash: soniyasiga %1 kadr · ishning %2% qismini oladi"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Hisoblay oladigan video karta topilmadi: neyroeffektlar faqat film eksport qilinayotganda chiziladi."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Barcha video kartalar o‘chirilgan: neyroeffektlar faqat film eksport qilinayotganda chiziladi."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Ish o‘z-o‘zidan taqsimlanadi: har bir video karta o‘z vaqtida ulguradigan miqdorda kadr oladi."
+
+msgid "Neural effects run on this card."
+msgstr "Neyroeffektlar shu video kartada ishlaydi."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "Transformatsiya"
+
+msgid "Zoom"
+msgstr "Masshtab"
+
+msgctxt "inspector"
+msgid "Position"
+msgstr "Joylashuv"
+
+msgctxt "inspector"
+msgid "Rotation"
+msgstr "Burish"
+
+msgid "Flip"
+msgstr "Aks ettirish"
+
+msgctxt "inspector"
+msgid "Horizontal"
+msgstr "Gorizontal"
+
+msgctxt "inspector"
+msgid "Vertical"
+msgstr "Vertikal"
+
+msgid "Cropping"
+msgstr "Kesish"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Chapdan"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "O‘ngdan"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Yuqoridan"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Pastdan"
+
+msgid "Corner Radius"
+msgstr "Burchak radiusi"
+
+msgid "Composite"
+msgstr "Ustma-ust qo‘yish"
+
+msgctxt "inspector"
+msgid "Opacity"
+msgstr "Shaffofsizlik"
+
+msgid "Speed Change"
+msgstr "Tezlik o‘zgarishi"
+
+msgid "Speed"
+msgstr "Tezlik"
+
+msgid "Direction"
+msgstr "Yo‘nalish"
+
+msgctxt "inspector"
+msgid "Reverse"
+msgstr "Teskari ijro"
+
+msgid "Keep Pitch"
+msgstr "Tovush ohangi"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Silliq harakat"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Oraliq kadrlar"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Aqlli miqyoslash"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Tafsilot"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Tozalash"
+
+msgid "Volume"
+msgstr "Ovoz balandligi"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Tovush balansi"
+
+msgid "Left / Right"
+msgstr "Chap / O‘ng"
+
+msgid "Select a clip to change it"
+msgstr "O‘zgartirish uchun klipni tanlang"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Effects"
+msgstr "Effektlar"
+
+msgctxt "page"
+msgid "Media"
+msgstr "Media"
+
+msgid "Transitions"
+msgstr "O‘tishlar"
+
+msgid "Subtitles"
+msgstr "Subtitrlar"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Videoskoplar"
+
+msgid "Mixer"
+msgstr "Mikser"
+
+msgid "Inspector"
+msgstr "Inspektor"
+
+msgid "Export"
+msgstr "Eksport"
+
+msgid "Untitled"
+msgstr "Nomsiz"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "Soyalar"
+
+msgctxt "color wheel"
+msgid "Gamma"
+msgstr "Gamma"
+
+msgctxt "color wheel"
+msgid "Gain"
+msgstr "Kuchaytirish"
+
+msgctxt "page"
+msgid "Edit"
+msgstr "Tahrirlash"
+
+msgid "Color"
+msgstr "Rang"
+
+msgctxt "page"
+msgid "Export"
+msgstr "Eksport"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "FavorOS video muharriri, Kdenlive asosida yaratilgan."
+
+msgid "Library"
+msgstr "Kutubxona"
+
+msgid "Clean"
+msgstr "Toza"
+
+msgid "Color Wheels"
+msgstr "Rang doiralari"
+
+msgctxt "general keyboard shortcuts"
+msgid "General"
+msgstr "Umumiy"
+
+msgctxt "@title:window"
+msgid "Reset Configuration"
+msgstr "Sozlamalarni asliga qaytarish"
+
+msgid "Select"
+msgstr "Tanlash"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Klipni surish"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Chegarani surish"
+
+msgid "Scopes"
+msgstr "Videoskoplar"
+
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "Standart"
+
+msgid "Record"
+msgstr "Yozib olish"
+
+msgid "Roll Tool"
+msgstr "Chegarani surish vositasi"
+
+msgid "Slide Tool"
+msgstr "Klipni surish vositasi"
+
+msgid "Auto"
+msgstr "Avto"
+
+msgid "Source"
+msgstr "Manba"
+
+msgid "Save zone"
+msgstr "Zonani saqlash"
+
+msgid "Neural"
+msgstr "Neyrotarmoq"
+
+msgid "Smooth Motion"
+msgstr "Silliq harakat"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Sekinlashtirilgan yoki kadr chastotasi past klipning yetishmayotgan kadrlarini neyron tarmoq yordamida chizadi."
+
+msgid "Super Scale"
+msgstr "Aqlli miqyoslash"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Kichik yoki xira klipni yuqori aniqlikda qayta chizadi va yetishmayotgan tafsilotlarni neyron tarmoq yordamida qo‘shadi."
+
+msgid "Detail"
+msgstr "Tafsilot"
+
+msgid "Clean Up"
+msgstr "Tozalash"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Avtomatik,Yengil,Tez,Eng yaxshi"

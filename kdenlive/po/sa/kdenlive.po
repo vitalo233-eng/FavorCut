@@ -44481,6 +44481,10 @@ msgctxt "quality"
 msgid "High"
 msgstr "उच्चैः"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "आचारः"
+
 msgctxt "inspector"
 msgid "Transform"
 msgstr "परिवर्तनं कुरुत"
@@ -44509,6 +44513,10 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "विपरीत"
 
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "स्वच्छं कुरुत"
+
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
@@ -44532,11 +44540,3 @@ msgstr "प्राप्ति"
 msgctxt "page"
 msgid "Edit"
 msgstr "सम्पादन"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "आचारः"
-
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "स्वच्छं कुरुत"

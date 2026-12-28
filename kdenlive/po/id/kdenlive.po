@@ -2954,13 +2954,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Arah"
 
@@ -3429,16 +3422,6 @@ msgstr "Poros gambar"
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Warna"
 
@@ -4151,11 +4134,8 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
-#| msgid "Quality:"
 msgid "Quality"
-msgstr "Kualitas:"
+msgstr "Kualitas"
 
 #: data/effects/avfilter/avfilter_fspp.xml:9
 #, kde-format
@@ -7534,12 +7514,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Durasi"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "Subtitel"
 
@@ -26372,23 +26346,14 @@ msgstr "Dibuat oleh KDE"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "Favor Cut mogok saat terakhir dimulai."
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Reset Configuration"
 msgid "Reset Configuration"
-msgstr "Atur Ulang Konfigurasi"
+msgstr "Atur ulang konfigurasi"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "1st Color"
 msgid "Start Normally"
-msgstr "Warna pertama"
+msgstr "Mulai secara normal"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -26397,16 +26362,11 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "Yang baru"
 
-#: src/dialogs/Simplesplash.qml:321
-#, fuzzy, kde-format
-#| msgid "Container:"
 msgid "Continue"
-msgstr "Wadah:"
+msgstr "Lanjutkan"
 
 #: src/dialogs/speechdialog.cpp:44
 #, kde-format
@@ -27168,101 +27128,53 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "Open Project…"
-msgstr "Arsipkan Proyek..."
+msgstr "Buka proyek…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Buka Dokumen"
+msgstr "Buka terbaru"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr ""
+msgstr "Hapus riwayat proyek terbaru"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove from favorites"
 msgid "Remove file from list"
-msgstr "Singkirkan dari favorit"
+msgstr "Hapus file dari daftar"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "Arsipkan Proyek..."
+msgstr "Proyek baru…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Test Proxy Profiles"
 msgid "New From Profile"
-msgstr "Uji Profil Proxy"
+msgstr "Baru dari profil"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "Hapus riwayat profil terbaru"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Remove proxy clip"
-#| msgid_plural "Remove proxy clips"
 msgid "Remove profile from list"
-msgstr "Singkirkan klip proxy"
+msgstr "Hapus profil dari daftar"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Go to Zone Start"
 msgid "Show on Startup"
-msgstr "Menuju ke Awal Zona"
+msgstr "Tampilkan saat dimulai"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, fuzzy, kde-format
-#| msgid ""
-#| "Kdenlive crashed on last startup.\n"
-#| "Do you want to reset the configuration files ?"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut mogok saat startup terakhir.\n"
-"Apakah Anda ingin mengatur ulang file konfigurasi?"
+msgstr "Favor Cut mogok saat terakhir dimulai. Atur ulang konfigurasi dan mulai ulang?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "Bantu kami membuat Favor Cut lebih baik lagi"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "Berkontribusi…"
 
-#: src/dialogs/Splash.qml:771
-#, fuzzy, kde-format
-#| msgid "Donate"
 msgid "Donate…"
-msgstr "Donasi"
+msgstr "Donasi…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "Selamat Datang di Favor Cut %1"
+msgstr "<h3>Selamat datang di Penyiapan Cepat Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "Selalu gunakan tema warna gelap"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "Ubah profil proyek baku"
+msgstr "<b>Profil proyek default</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27270,51 +27182,26 @@ msgstr "Ubah profil proyek baku"
 msgid "Resolution"
 msgstr "Resolusi"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame Rate:"
 msgid "Frame Rate"
-msgstr "Laju Frame:"
+msgstr "Laju frame"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
-msgstr "Terjalin"
+msgstr "Interlaced"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks"
 msgid "Video Tracks"
 msgstr "Trek video"
 
-#: src/dialogs/Splash.qml:1037
-#, fuzzy, kde-format
-#| msgid "Audio tracks:"
 msgid "Audio Tracks"
-msgstr "Trek audio:"
+msgstr "Trek audio"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "Ini selalu bisa diubah nanti di Setelan."
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgid "Kdenlive document to open."
 msgid "Check Online Documentation"
-msgstr "Dokumen Kdenlive untuk dibuka."
+msgstr "Lihat dokumentasi online"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
-#| msgid "Start Position"
 msgid "Start Editing"
-msgstr "Posisi Mulai"
+msgstr "Mulai mengedit"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, kde-format
@@ -29243,10 +29130,8 @@ msgstr "Vertikal"
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr ""
+msgstr "Balik"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29644,10 +29529,8 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Kecepatan Klip"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
-msgstr "Ubah Kecepatan"
+msgstr "Ubah kecepatan"
 
 #: src/jobs/speedtask.cpp:56
 #, kde-format
@@ -30699,9 +30582,6 @@ msgstr "Tambahkan Efek"
 msgid "Add Transition"
 msgstr "Tambahkan Transisi"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Transisi"
 
@@ -30896,11 +30776,9 @@ msgstr ""
 "Ini akan menghapus file konfigurasi Favor Cut dan menjalankan ulang aplikasi."
 "Apakah Anda ingin memrosesnya?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
-msgstr "Atur Ulang Konfigurasi"
+msgstr "Atur ulang konfigurasi"
 
 #: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
@@ -31089,10 +30967,8 @@ msgstr "Multikam"
 msgid "Insert"
 msgstr "Sisipkan"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
-#, kde-format
 msgid "Scopes"
-msgstr ""
+msgstr "Scope"
 
 #: src/mainwindow.cpp:2658
 #, fuzzy, kde-format
@@ -43480,11 +43356,8 @@ msgstr "75%"
 msgid "High"
 msgstr "Tinggi"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
-msgstr "Pengenkode"
+msgstr "Encoder"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -43591,11 +43464,8 @@ msgstr "Antrean Tugas"
 msgid "Start Job"
 msgstr "Jalankan Tugas"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Bersihkan"
+msgstr "Pembersihan"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -44536,16 +44406,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1jm"
 
+msgid "Made from Kdenlive"
+msgstr "Dibuat dari Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Perangkat keras"
+
+msgid "Show in Folder"
+msgstr "Tampilkan di folder"
+
+msgid "What went wrong"
+msgstr "Apa yang salah"
+
+msgid "Remove from the list"
+msgstr "Hapus dari daftar"
+
+msgid "Render Queue"
+msgstr "Antrean render"
+
+msgid "Finished films will be here"
+msgstr "Film yang selesai akan muncul di sini"
+
+msgid "Start Export"
+msgstr "Mulai ekspor"
+
+msgid "Plays everywhere"
+msgstr "Bisa di mana saja"
+
+msgid "Smaller file"
+msgstr "File lebih kecil"
+
+msgid "For the web"
+msgstr "Untuk web"
+
+msgid "For further work"
+msgstr "Untuk diedit lagi"
+
+msgid "Short loop"
+msgstr "Loop pendek"
+
+msgid "Sound only"
+msgstr "Hanya suara"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Otomatis"
 
+msgid "Graphics Card"
+msgstr "Kartu grafis"
+
 msgid "Processor"
 msgstr "Prosesor"
+
+msgid "Whole Film"
+msgstr "Seluruh film"
+
+msgid "Marked Part"
+msgstr "Bagian yang ditandai"
+
+msgid "File Name"
+msgstr "Nama file"
+
+msgid "What to Export"
+msgstr "Yang diekspor"
+
+msgid "All Settings…"
+msgstr "Semua setelan…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Jenis file ini tidak dapat dibuat di sini: encoder tidak ada"
 
 msgctxt "quality"
 msgid "Fixed"
 msgstr "Tetap"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Terbaik"
 
 msgctxt "quality"
 msgid "High"
@@ -44554,6 +44492,102 @@ msgstr "Tinggi"
 msgctxt "quality"
 msgid "Medium"
 msgstr "Sedang"
+
+msgctxt "quality"
+msgid "Small File"
+msgstr "File kecil"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Prosesor"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Semua inti"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Cepat"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Hemat daya"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Setengah"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Kustom"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Inti cepat"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Inti hemat daya"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Kartu grafis"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Ukur kecepatan"
+
+msgid "Looking for graphics cards…"
+msgstr "Mencari kartu grafis…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Modul neural"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Tidak ditemukan di perangkat ini: efek neural berjalan di kartu grafis."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Mengukur…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Kartu terpisah · memori sendiri %1 GB"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Terpasang di prosesor"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · menangani efek neural, kartu grafis tetap bebas"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Super Scale dari 360p ke 1440p: %1 frame per detik · menangani %2% pekerjaan"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 dari %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Tidak ditemukan kartu grafis yang mampu melakukan komputasi: efek neural hanya akan dibuat saat film diekspor."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Semua kartu grafis dimatikan: efek neural hanya akan dibuat saat film diekspor."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Pekerjaan dibagi otomatis: setiap kartu mengambil frame sebanyak yang bisa diselesaikannya tepat waktu."
+
+msgid "Neural effects run on this card."
+msgstr "Efek neural berjalan di kartu ini."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
 
 msgctxt "inspector"
 msgid "Transform"
@@ -44565,15 +44599,40 @@ msgstr "Posisi"
 
 msgctxt "inspector"
 msgid "Rotation"
-msgstr "Perotasian"
+msgstr "Rotasi"
 
 msgctxt "inspector"
 msgid "Horizontal"
-msgstr "Horisontal"
+msgstr "Horizontal"
 
 msgctxt "inspector"
 msgid "Vertical"
 msgstr "Vertikal"
+
+msgid "Cropping"
+msgstr "Pangkas"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Kiri"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Kanan"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Atas"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Bawah"
+
+msgid "Corner Radius"
+msgstr "Radius sudut"
+
+msgid "Composite"
+msgstr "Komposit"
 
 msgctxt "inspector"
 msgid "Opacity"
@@ -44581,15 +44640,61 @@ msgstr "Opasitas"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "Mundur"
+msgstr "Putar mundur"
+
+msgid "Keep Pitch"
+msgstr "Pertahankan nada"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Gerakan mulus"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Interpolasi frame"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Super Scale"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Detail"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Pembersihan"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Pan"
+
+msgid "Left / Right"
+msgstr "Kiri / Kanan"
+
+msgid "Select a clip to change it"
+msgstr "Pilih klip untuk mengubahnya"
+
 msgctxt "page"
 msgid "Media"
 msgstr "Media"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Scope"
+
+msgid "Mixer"
+msgstr "Mixer"
+
+msgid "Inspector"
+msgstr "Pemeriksa"
+
+msgid "Export"
+msgstr "Ekspor"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44607,14 +44712,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Sunting"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Prosesor"
+msgctxt "page"
+msgid "Export"
+msgstr "Ekspor"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Kustom"
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Editor video FavorOS, dibuat dari Kdenlive."
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Bersihkan"
+msgid "Color Wheels"
+msgstr "Roda warna"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Slide"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Roll"
+
+msgid "Roll Tool"
+msgstr "Alat Roll"
+
+msgid "Slide Tool"
+msgstr "Alat Slide"
+
+msgid "Save zone"
+msgstr "Simpan zona"
+
+msgid "Neural"
+msgstr "Neural"
+
+msgid "Smooth Motion"
+msgstr "Gerakan mulus"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Menggambar frame yang hilang pada klip yang diperlambat atau klip dengan laju frame rendah menggunakan jaringan saraf."
+
+msgid "Super Scale"
+msgstr "Super Scale"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Menggambar ulang klip yang kecil atau kurang tajam dalam resolusi tinggi dan menambahkan detail yang hilang dengan jaringan saraf."
+
+msgid "Detail"
+msgstr "Detail"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Otomatis,Ringan,Cepat,Halus"

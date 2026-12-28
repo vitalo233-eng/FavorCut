@@ -2971,13 +2971,6 @@ msgstr ""
 "значение, будет использоваться точное значение по модулю. Диапазон "
 "определяет квадрат из четырёх пикселов вокруг текущего пиксела."
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Направление"
 
@@ -3450,16 +3443,6 @@ msgstr "Рисование рамки"
 msgid "Draw a colored box on the input video"
 msgstr "Рисование цветной рамки на входном видео"
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Цвет"
 
@@ -4175,8 +4158,6 @@ msgstr "fspp"
 msgid "Fast and simple postprocessing"
 msgstr "Простая и быстрая постобработка"
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, kde-format
 msgid "Quality"
 msgstr "Качество"
 
@@ -7592,12 +7573,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Длительность"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "Субтитры"
 
@@ -26616,18 +26591,12 @@ msgstr "Разработано сообществом KDE"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
 msgstr "Во время последнего запуска Favor Cut произошёл сбой."
 
-#: src/dialogs/Simplesplash.qml:210
-#, kde-format
 msgid "Reset Configuration"
 msgstr "Сброс конфигурации"
 
-#: src/dialogs/Simplesplash.qml:238
-#, kde-format
 msgid "Start Normally"
 msgstr "Обычный запуск"
 
@@ -26641,13 +26610,9 @@ msgstr ""
 "в <a href=\"%1\">разработке программы</a> или её <a href="
 "\"%2\">финансировании</a>."
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
 msgstr "Что нового?"
 
-#: src/dialogs/Simplesplash.qml:321
-#, kde-format
 msgid "Continue"
 msgstr "Продолжить"
 
@@ -27390,85 +27355,51 @@ msgstr "59.94 кадра/с"
 msgid "60 fps"
 msgstr "60 кадров/с"
 
-#: src/dialogs/Splash.qml:307
-#, kde-format
 msgid "Open Project…"
 msgstr "Открыть проект…"
 
-#: src/dialogs/Splash.qml:334
-#, kde-format
 msgid "Open Recent"
 msgstr "Открыть последние"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "Очистить журнал последних проектов"
 
-#: src/dialogs/Splash.qml:451
-#, kde-format
 msgid "Remove file from list"
 msgstr "Удалить файл из списка"
 
-#: src/dialogs/Splash.qml:477
-#, kde-format
 msgid "New Project…"
 msgstr "Новый проект…"
 
-#: src/dialogs/Splash.qml:505
-#, kde-format
 msgid "New From Profile"
 msgstr "Новый из профиля"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "Очистить журнал последних профилей"
 
-#: src/dialogs/Splash.qml:607
-#, kde-format
 msgid "Remove profile from list"
 msgstr "Удалить профиль из списка"
 
-#: src/dialogs/Splash.qml:646
-#, kde-format
 msgid "Show on Startup"
 msgstr "Показать при запуске"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Во время последнего запуска Favor Cut произошёл сбой. Сбросить конфигурацию и "
-"перезапустить?"
+msgstr "Во время последнего запуска Favor Cut произошёл сбой. Сбросить конфигурацию и перезапустить?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Помогите нам сделать Favor Cut ещё лучше"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
 msgstr "Принять участие…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
 msgstr "Поддержать…"
 
-#: src/dialogs/Splash.qml:824
-#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
 msgstr "<h3>Добро пожаловать в раздел быстрой настройки Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Всегда использовать тёмную цветовую схему"
 
-#: src/dialogs/Splash.qml:842
-#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Профиль проекта по умолчанию</b>"
 
@@ -27478,44 +27409,24 @@ msgstr "<b>Профиль проекта по умолчанию</b>"
 msgid "Resolution"
 msgstr "Разрешение"
 
-#: src/dialogs/Splash.qml:986
-#, kde-format
 msgid "Frame Rate"
 msgstr "Кадровая частота"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
 msgstr "Чересстрочная"
 
-#: src/dialogs/Splash.qml:1028
-#, kde-format
 msgid "Video Tracks"
 msgstr "Видеодорожки"
 
-#: src/dialogs/Splash.qml:1037
-#, kde-format
 msgid "Audio Tracks"
 msgstr "Звуковые дорожки"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "Это возможно изменить в разделе настройки позже."
 
-#: src/dialogs/Splash.qml:1089
-#, kde-format
 msgid "Check Online Documentation"
 msgstr "Посмотреть документацию в Интернете"
 
-#: src/dialogs/Splash.qml:1098
-#, kde-format
 msgid "Start Editing"
 msgstr "Начать редактирование"
 
@@ -29473,8 +29384,6 @@ msgstr "Отражение по вертикали"
 msgid "Remove background using AI model"
 msgstr "Удалить фон с помощью модели ИИ"
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
 msgstr "Отражение"
 
@@ -29860,8 +29769,6 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Скорость клипа"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
 msgstr "Изменение скорости"
 
@@ -30909,9 +30816,6 @@ msgstr "Добавить эффект"
 msgid "Add Transition"
 msgstr "Добавить переход"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Переходы"
 
@@ -31109,8 +31013,6 @@ msgstr ""
 "Файл конфигурации Favor Cut будет удалён, а приложение будет перезапущено. "
 "Продолжить?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Сброс конфигурации"
@@ -43474,9 +43376,6 @@ msgstr "75%"
 msgid "High"
 msgstr "Высокое"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
 msgstr "Кодировщик"
 
@@ -44513,6 +44412,10 @@ msgstr "%1ч"
 msgid "Made from Kdenlive"
 msgstr "Сделано из Kdenlive"
 
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Оборудование"
+
 msgid "Show in Folder"
 msgstr "Показать в папке"
 
@@ -44596,144 +44499,6 @@ msgstr "Среднее"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Малый файл"
-
-msgctxt "pixels, a unit"
-msgid "px"
-msgstr "пикс."
-
-msgctxt "inspector"
-msgid "Transform"
-msgstr "Положение и размер"
-
-msgctxt "inspector"
-msgid "Position"
-msgstr "Положение"
-
-msgctxt "inspector"
-msgid "Rotation"
-msgstr "Поворот"
-
-msgctxt "inspector"
-msgid "Horizontal"
-msgstr "Зеркально"
-
-msgctxt "inspector"
-msgid "Vertical"
-msgstr "Вверх дном"
-
-msgid "Cropping"
-msgstr "Обрезка"
-
-msgctxt "inspector"
-msgid "Crop Left"
-msgstr "Слева"
-
-msgctxt "inspector"
-msgid "Crop Right"
-msgstr "Справа"
-
-msgctxt "inspector"
-msgid "Crop Top"
-msgstr "Сверху"
-
-msgctxt "inspector"
-msgid "Crop Bottom"
-msgstr "Снизу"
-
-msgid "Corner Radius"
-msgstr "Скругление"
-
-msgid "Composite"
-msgstr "Наложение"
-
-msgctxt "inspector"
-msgid "Opacity"
-msgstr "Видимость"
-
-msgctxt "inspector"
-msgid "Reverse"
-msgstr "Задом наперёд"
-
-msgid "Keep Pitch"
-msgstr "Тон голоса"
-
-msgctxt "decibel, a unit"
-msgid "dB"
-msgstr "дБ"
-
-msgctxt "inspector"
-msgid "Pan"
-msgstr "Баланс"
-
-msgid "Left / Right"
-msgstr "Лево / право"
-
-msgid "Select a clip to change it"
-msgstr "Выберите клип, чтобы изменить его"
-
-msgctxt "page"
-msgid "Media"
-msgstr "Медиа"
-
-msgctxt "panel"
-msgid "Scopes"
-msgstr "Приборы"
-
-msgid "Mixer"
-msgstr "Микшер"
-
-msgid "Inspector"
-msgstr "Инспектор"
-
-msgid "Export"
-msgstr "Экспорт"
-
-msgctxt "color wheel"
-msgid "Lift"
-msgstr "Тени"
-
-msgctxt "color wheel"
-msgid "Gamma"
-msgstr "Средние тона"
-
-msgctxt "color wheel"
-msgid "Gain"
-msgstr "Света"
-
-msgctxt "page"
-msgid "Edit"
-msgstr "Монтаж"
-
-msgctxt "page"
-msgid "Export"
-msgstr "Экспорт"
-
-msgid "The video editor of FavorOS, made from Kdenlive."
-msgstr "Видеоредактор FavorOS, сделан из Kdenlive."
-
-msgid "Color Wheels"
-msgstr "Цветовые круги"
-
-msgctxt "Timeline Tool"
-msgid "Slide"
-msgstr "Скольжение"
-
-msgctxt "Timeline Tool"
-msgid "Roll"
-msgstr "Прокрутка"
-
-msgid "Roll Tool"
-msgstr "Прокрутка"
-
-msgid "Slide Tool"
-msgstr "Скольжение"
-
-msgid "Save zone"
-msgstr "Сохранить зону"
-
-msgctxt "settings"
-msgid "Hardware"
-msgstr "Оборудование"
 
 msgctxt "settings"
 msgid "Processor"
@@ -44823,6 +44588,66 @@ msgstr "Работа делится сама: каждая видеокарта 
 msgid "Neural effects run on this card."
 msgstr "Нейроэффекты работают на этой видеокарте."
 
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "пикс."
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "Положение и размер"
+
+msgctxt "inspector"
+msgid "Position"
+msgstr "Положение"
+
+msgctxt "inspector"
+msgid "Rotation"
+msgstr "Поворот"
+
+msgctxt "inspector"
+msgid "Horizontal"
+msgstr "Зеркально"
+
+msgctxt "inspector"
+msgid "Vertical"
+msgstr "Вверх дном"
+
+msgid "Cropping"
+msgstr "Обрезка"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Слева"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Справа"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Сверху"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Снизу"
+
+msgid "Corner Radius"
+msgstr "Скругление"
+
+msgid "Composite"
+msgstr "Наложение"
+
+msgctxt "inspector"
+msgid "Opacity"
+msgstr "Видимость"
+
+msgctxt "inspector"
+msgid "Reverse"
+msgstr "Задом наперёд"
+
+msgid "Keep Pitch"
+msgstr "Тон голоса"
+
 msgctxt "inspector"
 msgid "Smooth Motion"
 msgstr "Плавность"
@@ -44842,6 +44667,80 @@ msgstr "Детализация"
 msgctxt "inspector"
 msgid "Clean Up"
 msgstr "Очистка"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "дБ"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Баланс"
+
+msgid "Left / Right"
+msgstr "Лево / право"
+
+msgid "Select a clip to change it"
+msgstr "Выберите клип, чтобы изменить его"
+
+msgctxt "page"
+msgid "Media"
+msgstr "Медиа"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Приборы"
+
+msgid "Mixer"
+msgstr "Микшер"
+
+msgid "Inspector"
+msgstr "Инспектор"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "Тени"
+
+msgctxt "color wheel"
+msgid "Gamma"
+msgstr "Средние тона"
+
+msgctxt "color wheel"
+msgid "Gain"
+msgstr "Света"
+
+msgctxt "page"
+msgid "Edit"
+msgstr "Монтаж"
+
+msgctxt "page"
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Видеоредактор FavorOS, сделан из Kdenlive."
+
+msgid "Color Wheels"
+msgstr "Цветовые круги"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Скольжение"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Прокрутка"
+
+msgid "Roll Tool"
+msgstr "Прокрутка"
+
+msgid "Slide Tool"
+msgstr "Скольжение"
+
+msgid "Save zone"
+msgstr "Сохранить зону"
 
 msgid "Neural"
 msgstr "Нейросети"

@@ -2930,13 +2930,6 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Kryptis"
 
@@ -3403,16 +3396,6 @@ msgstr ""
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Spalva"
 
@@ -4114,11 +4097,8 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
-#| msgid "Video clip"
 msgid "Quality"
-msgstr "Video iškarpa"
+msgstr "Kokybė"
 
 #: data/effects/avfilter/avfilter_fspp.xml:9
 #, kde-format
@@ -7458,15 +7438,8 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Trukmė"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, fuzzy, kde-format
-#| msgid "untitled"
 msgid "Subtitles"
-msgstr "nepavadintas"
+msgstr "Subtitrai"
 
 #: data/effects/avfilter/subtitles.xml:5
 #, kde-format
@@ -26341,22 +26314,14 @@ msgstr ""
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "Paskutinį kartą paleidžiant Favor Cut nulūžo."
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgid "Reset Configuration"
-msgstr "Įrenginio konfigūracija"
+msgstr "Atstatyti konfigūraciją"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "Color"
 msgid "Start Normally"
-msgstr "Spalva"
+msgstr "Paleisti įprastai"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -26365,14 +26330,9 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "Kas naujo"
 
-#: src/dialogs/Simplesplash.qml:321
-#, fuzzy, kde-format
-#| msgid "Continue"
 msgid "Continue"
 msgstr "Tęsti"
 
@@ -27133,94 +27093,53 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Archive Project"
 msgid "Open Project…"
-msgstr "Archyvuoti projektą"
+msgstr "Atverti projektą…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Atverti dokumentą"
+msgstr "Atverti paskiausius"
 
-#: src/dialogs/Splash.qml:342
-#, fuzzy, kde-format
-#| msgid "Text clip"
 msgid "Clear History of Recent Projects"
-msgstr "Tekstas iškarpa"
+msgstr "Išvalyti paskiausių projektų istoriją"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove file"
 msgid "Remove file from list"
-msgstr "Pašalinti failą"
+msgstr "Pašalinti failą iš sąrašo"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Archive Project"
 msgid "New Project…"
-msgstr "Archyvuoti projektą"
+msgstr "Naujas projektas…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Video Profile"
 msgid "New From Profile"
-msgstr "Video profilis"
+msgstr "Naujas pagal profilį"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "Išvalyti paskiausių profilių istoriją"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Remove file"
 msgid "Remove profile from list"
-msgstr "Pašalinti failą"
+msgstr "Pašalinti profilį iš sąrašo"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Show/Hide options"
 msgid "Show on Startup"
-msgstr "Rodyti/slėpti pasirinktis"
+msgstr "Rodyti paleidžiant"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
+msgstr "Paskutinį kartą paleidžiant Favor Cut nulūžo. Atstatyti konfigūraciją ir paleisti iš naujo?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "Padėkite mums dar labiau patobulinti Favor Cut"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "Prisidėti…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr ""
+msgstr "Paaukoti…"
 
-#: src/dialogs/Splash.qml:824
-#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr ""
+msgstr "<h3>Sveiki, čia greitoji Favor Cut sąranka</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "Visada naudoti tamsią spalvų temą"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Default Profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "Numatytas profilis"
+msgstr "<b>Numatytasis projekto profilis</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27228,51 +27147,26 @@ msgstr "Numatytas profilis"
 msgid "Resolution"
 msgstr "Skiriamoji geba"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame rate"
 msgid "Frame Rate"
 msgstr "Kadrų dažnis"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
-msgstr "Sumaišytas"
+msgstr "Persipynęs"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks"
 msgid "Video Tracks"
-msgstr "Video takeliai"
+msgstr "Vaizdo takeliai"
 
-#: src/dialogs/Splash.qml:1037
-#, fuzzy, kde-format
-#| msgid "Audio tracks"
 msgid "Audio Tracks"
 msgstr "Garso takeliai"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "Tai visada galima vėliau pakeisti nustatymuose."
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgid "Document to open"
 msgid "Check Online Documentation"
-msgstr "Atvertinas dokumentas"
+msgstr "Žiūrėti dokumentaciją internete"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
-#| msgid "Show/Hide options"
 msgid "Start Editing"
-msgstr "Rodyti/slėpti pasirinktis"
+msgstr "Pradėti montažą"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, fuzzy, kde-format
@@ -29199,10 +29093,8 @@ msgstr "Vertikaliai"
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr ""
+msgstr "Atspindėjimas"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29612,11 +29504,8 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Greitis"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, fuzzy, kde-format
-#| msgid "Change"
 msgid "Speed Change"
-msgstr "Keisti"
+msgstr "Greičio keitimas"
 
 #: src/jobs/speedtask.cpp:56
 #, fuzzy, kde-format
@@ -30680,9 +30569,6 @@ msgstr ""
 msgid "Add Transition"
 msgstr ""
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Perėjimai"
 
@@ -30858,12 +30744,9 @@ msgid ""
 "Do you want to proceed?"
 msgstr ""
 
-#: src/mainwindow.cpp:1652
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgctxt "@title:window"
 msgid "Reset Configuration"
-msgstr "Įrenginio konfigūracija"
+msgstr "Atstatyti konfigūraciją"
 
 #: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
@@ -31035,10 +30918,8 @@ msgstr ""
 msgid "Insert"
 msgstr "Įterpimas"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
-#, kde-format
 msgid "Scopes"
-msgstr ""
+msgstr "Matuokliai"
 
 #: src/mainwindow.cpp:2658
 #, fuzzy, kde-format
@@ -43603,12 +43484,8 @@ msgstr "75% dėžė"
 msgid "High"
 msgstr ""
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, fuzzy, kde-format
-#| msgid "Transcode"
 msgid "Encoder"
-msgstr "&Perkoduoti"
+msgstr "Koduotuvas"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -43716,11 +43593,8 @@ msgstr ""
 msgid "Start Job"
 msgstr ""
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, fuzzy, kde-format
 msgid "Clean Up"
-msgstr "Išvalyti"
+msgstr "Valymas"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -44715,12 +44589,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr ""
 
+msgid "Made from Kdenlive"
+msgstr "Sukurta iš Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Aparatinė įranga"
+
+msgid "Show in Folder"
+msgstr "Rodyti aplanke"
+
+msgid "What went wrong"
+msgstr "Kas nepavyko"
+
+msgid "Remove from the list"
+msgstr "Pašalinti iš sąrašo"
+
+msgid "Render Queue"
+msgstr "Eksporto eilė"
+
+msgid "Finished films will be here"
+msgstr "Čia bus rodomi baigti filmai"
+
+msgid "Start Export"
+msgstr "Pradėti eksportą"
+
+msgid "Plays everywhere"
+msgstr "Veikia visur"
+
+msgid "Smaller file"
+msgstr "Mažesnis failas"
+
+msgid "For the web"
+msgstr "Žiniatinkliui"
+
+msgid "For further work"
+msgstr "Apdorojimui"
+
+msgid "Short loop"
+msgstr "Trumpas kartojimas"
+
+msgid "Sound only"
+msgstr "Tik garsas"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatiškai"
 
+msgid "Graphics Card"
+msgstr "Vaizdo plokštė"
+
 msgid "Processor"
 msgstr "Procesorius"
+
+msgid "Whole Film"
+msgstr "Visas filmas"
+
+msgid "Marked Part"
+msgstr "Pažymėta dalis"
+
+msgid "File Name"
+msgstr "Failo vardas"
+
+msgid "What to Export"
+msgstr "Ką eksportuoti"
+
+msgid "All Settings…"
+msgstr "Visi nustatymai…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Tokio failo čia sukurti negalima: trūksta koduotuvo"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "Pastovi"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Geriausia"
 
 msgctxt "quality"
 msgid "High"
@@ -44730,9 +44676,113 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "Vidutinis"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "Mažas failas"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Procesorius"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Visi branduoliai"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Greitieji"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Taupieji"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Pusė"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Savas pasirinkimas"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Greitieji branduoliai"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Taupieji branduoliai"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Vaizdo plokštės"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Matuoti greitį"
+
+msgid "Looking for graphics cards…"
+msgstr "Ieškoma vaizdo plokščių…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Neuroninis modulis"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Šiame įrenginyje nerastas: neuroniniai efektai veikia vaizdo plokštėse."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Matuojama…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Atskira vaizdo plokštė · %1 GB savos atminties"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Integruota į procesorių"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · perima neuroninius efektus, vaizdo plokštės lieka laisvos"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Išmanus didinimas iš 360p į 1440p: %1 kadrų per sekundę · atlieka %2 % darbo"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 iš %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Skaičiavimams tinkamos vaizdo plokštės nerasta: neuroniniai efektai bus matomi tik eksportuotame filme."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Visos vaizdo plokštės išjungtos: neuroniniai efektai bus matomi tik eksportuotame filme."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Darbas pasiskirsto savaime: kiekviena vaizdo plokštė gauna tiek kadrų, kiek spėja apdoroti."
+
+msgid "Neural effects run on this card."
+msgstr "Neuroniniai efektai veikia šioje vaizdo plokštėje."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "Transformavimas"
+
 msgctxt "inspector"
 msgid "Position"
 msgstr "Padėtis"
+
+msgctxt "inspector"
+msgid "Rotation"
+msgstr "Pasukimas"
 
 msgctxt "inspector"
 msgid "Horizontal"
@@ -44742,17 +44792,96 @@ msgctxt "inspector"
 msgid "Vertical"
 msgstr "Vertikaliai"
 
+msgid "Cropping"
+msgstr "Apkirpimas"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Kairė"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Dešinė"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Viršus"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Apačia"
+
+msgid "Corner Radius"
+msgstr "Kampų spindulys"
+
+msgid "Composite"
+msgstr "Komponavimas"
+
 msgctxt "inspector"
 msgid "Opacity"
 msgstr "Nepermatomumas"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "Atvirkščiai"
+msgstr "Atbulai"
+
+msgid "Keep Pitch"
+msgstr "Išlaikyti toną"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Sklandus judesys"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Tarpiniai kadrai"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Išmanus didinimas"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Detalumas"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Valymas"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Panorama"
+
+msgid "Left / Right"
+msgstr "Kairė / dešinė"
+
+msgid "Select a clip to change it"
+msgstr "Pasirinkite klipą, kad jį pakeistumėte"
 
 msgctxt "page"
 msgid "Media"
 msgstr "Medijos grotuvas"
+
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Matuokliai"
+
+msgid "Mixer"
+msgstr "Maišytuvas"
+
+msgid "Inspector"
+msgstr "Inspektorius"
+
+msgid "Export"
+msgstr "Eksportas"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "Šešėliai"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -44766,10 +44895,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Keisti"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Procesorius"
+msgctxt "page"
+msgid "Export"
+msgstr "Eksportas"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Savitas"
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "FavorOS vaizdo įrašų rengyklė, sukurta iš Kdenlive."
+
+msgid "Color Wheels"
+msgstr "Spalvų ratai"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Stūmimas"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Ritinimas"
+
+msgid "Roll Tool"
+msgstr "Ritinimo įrankis"
+
+msgid "Slide Tool"
+msgstr "Stūmimo įrankis"
+
+msgid "Save zone"
+msgstr "Įrašyti zoną"
+
+msgid "Neural"
+msgstr "Neuroniniai"
+
+msgid "Smooth Motion"
+msgstr "Sklandus judesys"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Neuroninis tinklas nupiešia trūkstamus sulėtinto arba mažo kadrų dažnio klipo kadrus."
+
+msgid "Super Scale"
+msgstr "Išmanus didinimas"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Perpiešia mažą arba neryškų klipą didele raiška ir neuroniniu tinklu prideda trūkstamų detalių."
+
+msgid "Detail"
+msgstr "Detalumas"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Automatinė,Lengva,Greita,Aukščiausia"

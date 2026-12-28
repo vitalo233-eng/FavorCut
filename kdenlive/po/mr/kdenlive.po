@@ -43137,6 +43137,10 @@ msgctxt "encoder"
 msgid "Automatic"
 msgstr "स्वयंचलित"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "ऐच्छिक"
+
 msgctxt "inspector"
 msgid "Position"
 msgstr "स्थिती"
@@ -43152,7 +43156,3 @@ msgstr "मागे"
 msgctxt "color wheel"
 msgid "Gamma"
 msgstr "गॅमा"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "ऐच्छिक"

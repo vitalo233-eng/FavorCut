@@ -2896,15 +2896,8 @@ msgid ""
 "four pixels around current pixel."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, fuzzy, kde-format
 msgid "Direction"
-msgstr "Trajanje"
+msgstr "Smjer"
 
 #: data/effects/avfilter/avfilter_deband.xml:35
 #, kde-format
@@ -3364,16 +3357,6 @@ msgstr ""
 msgid "Draw a colored box on the input video"
 msgstr ""
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Boja"
 
@@ -4063,11 +4046,8 @@ msgstr ""
 msgid "Fast and simple postprocessing"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, fuzzy, kde-format
-#| msgid "Video Only"
 msgid "Quality"
-msgstr "Samo video"
+msgstr "Kvaliteta"
 
 #: data/effects/avfilter/avfilter_fspp.xml:9
 #, kde-format
@@ -7296,14 +7276,8 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Trajanje"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, fuzzy, kde-format
 msgid "Subtitles"
-msgstr "Bez naziva"
+msgstr "Titlovi"
 
 #: data/effects/avfilter/subtitles.xml:5
 #, kde-format
@@ -13328,11 +13302,8 @@ msgid ""
 "        the input. 0=left/top, 1=right/bottom"
 msgstr ""
 
-#: data/effects/frei0r/frei0r_slitscan0r.xml:19 data/effects/wave.xml:28
-#: src/dialogs/Splash.qml:947
-#, fuzzy, kde-format
 msgid "Vertical"
-msgstr "Vertikalno raspršenje"
+msgstr "Okomito"
 
 #: data/effects/frei0r/frei0r_slitscan0r.xml:20
 #, kde-format
@@ -19126,10 +19097,8 @@ msgstr "Amplituda"
 msgid "Wave Amplitude"
 msgstr "Amplituda"
 
-#: data/effects/wave.xml:25 src/dialogs/Splash.qml:900
-#, fuzzy, kde-format
 msgid "Horizontal"
-msgstr "Horizontalni scatter"
+msgstr "Vodoravno"
 
 #: data/generators/count.xml:3
 #, kde-format
@@ -25753,22 +25722,14 @@ msgstr ""
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr ""
+msgstr "Favor Cut srušio se pri zadnjem pokretanju."
 
-#: src/dialogs/Simplesplash.qml:210
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgid "Reset Configuration"
-msgstr "Postavke uređaja"
+msgstr "Vrati zadane postavke"
 
-#: src/dialogs/Simplesplash.qml:238
-#, fuzzy, kde-format
-#| msgid "Color"
 msgid "Start Normally"
-msgstr "Boja"
+msgstr "Pokreni normalno"
 
 #: src/dialogs/Simplesplash.qml:283 src/dialogs/Splash.qml:715
 #, kde-format
@@ -25777,15 +25738,11 @@ msgid ""
 "involved</a> or help <a href=\"%2\">funding</a>."
 msgstr ""
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
-msgstr ""
+msgstr "Što je novo"
 
-#: src/dialogs/Simplesplash.qml:321
-#, kde-format
 msgid "Continue"
-msgstr ""
+msgstr "Nastavi"
 
 #: src/dialogs/speechdialog.cpp:44
 #, fuzzy, kde-format
@@ -26538,143 +26495,77 @@ msgstr ""
 msgid "60 fps"
 msgstr ""
 
-#: src/dialogs/Splash.qml:307
-#, fuzzy, kde-format
-#| msgid "Save DVD Project"
 msgid "Open Project…"
-msgstr "Spremi DVD projekt"
+msgstr "Otvori projekt…"
 
-#: src/dialogs/Splash.qml:334
-#, fuzzy, kde-format
-#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Otvori dokument"
+msgstr "Otvori nedavno"
 
-#: src/dialogs/Splash.qml:342
-#, fuzzy, kde-format
-#| msgid "Render Project"
 msgid "Clear History of Recent Projects"
-msgstr "Stvori projekt"
+msgstr "Očisti povijest nedavnih projekata"
 
-#: src/dialogs/Splash.qml:451
-#, fuzzy, kde-format
-#| msgid "Remove file"
 msgid "Remove file from list"
-msgstr "Ukloni datoteku"
+msgstr "Ukloni datoteku s popisa"
 
-#: src/dialogs/Splash.qml:477
-#, fuzzy, kde-format
-#| msgid "Save DVD Project"
 msgid "New Project…"
-msgstr "Spremi DVD projekt"
+msgstr "Novi projekt…"
 
-#: src/dialogs/Splash.qml:505
-#, fuzzy, kde-format
-#| msgid "Video Profile"
 msgid "New From Profile"
-msgstr "Video profil"
+msgstr "Novi iz profila"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr ""
+msgstr "Očisti povijest nedavnih profila"
 
-#: src/dialogs/Splash.qml:607
-#, fuzzy, kde-format
-#| msgid "Delete transition from clip"
 msgid "Remove profile from list"
-msgstr "Obriši prijelaz iz isječka"
+msgstr "Ukloni profil s popisa"
 
-#: src/dialogs/Splash.qml:646
-#, fuzzy, kde-format
-#| msgid "Set zone start"
 msgid "Show on Startup"
-msgstr "Postavi početak zone"
+msgstr "Prikaži pri pokretanju"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
+msgstr "Favor Cut srušio se pri zadnjem pokretanju. Vratiti zadane postavke i ponovno ga pokrenuti?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr ""
+msgstr "Pomozite nam da Favor Cut bude još bolji"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr ""
+msgstr "Uključi se…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr ""
+msgstr "Doniraj…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "Required for screen capture"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "Potrebno za hvatanje ekrana"
+msgstr "<h3>Dobro došli u brzo postavljanje programa Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr ""
+msgstr "Uvijek koristi tamnu temu boja"
 
-#: src/dialogs/Splash.qml:842
-#, fuzzy, kde-format
-#| msgid "Default Profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "Zadani profil"
+msgstr "<b>Zadani profil projekta</b>"
 
 msgid "Resolution"
 msgstr "Razlučivost"
 
-#: src/dialogs/Splash.qml:986
-#, fuzzy, kde-format
-#| msgid "Frame rate"
 msgid "Frame Rate"
-msgstr "Frame rate"
+msgstr "Broj sličica u sekundi"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
-msgstr "Interlaced"
+msgstr "Isprepleteno"
 
-#: src/dialogs/Splash.qml:1028
-#, fuzzy, kde-format
-#| msgid "Video tracks"
 msgid "Video Tracks"
-msgstr "Video trake"
+msgstr "Videotrake"
 
-#: src/dialogs/Splash.qml:1037
-#, fuzzy, kde-format
-#| msgid "Audio tracks"
 msgid "Audio Tracks"
-msgstr "Audio trake"
+msgstr "Zvučne trake"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr ""
+msgstr "To se uvijek može kasnije promijeniti u postavkama."
 
-#: src/dialogs/Splash.qml:1089
-#, fuzzy, kde-format
-#| msgid "Document to open"
 msgid "Check Online Documentation"
-msgstr "Dokument za otvoriti"
+msgstr "Pogledaj dokumentaciju na internetu"
 
-#: src/dialogs/Splash.qml:1098
-#, fuzzy, kde-format
 msgid "Start Editing"
-msgstr "Prijelaz"
+msgstr "Započni montažu"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, fuzzy, kde-format
@@ -28574,10 +28465,8 @@ msgstr "Vertikalno raspršenje"
 msgid "Remove background using AI model"
 msgstr ""
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr ""
+msgstr "Zrcaljenje"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -28982,11 +28871,8 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Uredi brzinu isječka"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, fuzzy, kde-format
-#| msgid "Change"
 msgid "Speed Change"
-msgstr "Promijeni"
+msgstr "Promjena brzine"
 
 #: src/jobs/speedtask.cpp:56
 #, fuzzy, kde-format
@@ -30037,11 +29923,8 @@ msgstr "Dodaj audio efekt"
 msgid "Add Transition"
 msgstr "Dodaj prijelaz"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, fuzzy, kde-format
 msgid "Transitions"
-msgstr "Prijelaz"
+msgstr "Prijelazi"
 
 #. i18n("Favorite Effects"));
 #: src/mainwindow.cpp:520 src/mainwindow.cpp:532 src/mainwindow_actions.cpp:128
@@ -30213,12 +30096,9 @@ msgid ""
 "Do you want to proceed?"
 msgstr ""
 
-#: src/mainwindow.cpp:1652
-#, fuzzy, kde-format
-#| msgid "Device configuration"
 msgctxt "@title:window"
 msgid "Reset Configuration"
-msgstr "Postavke uređaja"
+msgstr "Vrati zadane postavke"
 
 #: src/mainwindow.cpp:1824 src/mainwindow.cpp:1851
 #, kde-format
@@ -30385,10 +30265,8 @@ msgstr ""
 msgid "Insert"
 msgstr "Prijelaz"
 
-#: src/mainwindow.cpp:2651 src/mainwindow.cpp:2653
-#, kde-format
 msgid "Scopes"
-msgstr ""
+msgstr "Mjerni instrumenti"
 
 #: src/mainwindow.cpp:2658
 #, fuzzy, kde-format
@@ -42818,12 +42696,8 @@ msgstr "50%"
 msgid "High"
 msgstr ""
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, fuzzy, kde-format
-#| msgid "Decoding threads"
 msgid "Encoder"
-msgstr "Niti dekodiranja"
+msgstr "Koder"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, speedLabel)
 #. i18n: ectx: property (toolTip), widget (QSlider, speed)
@@ -42933,11 +42807,8 @@ msgstr "Poredak poslova"
 msgid "Start Job"
 msgstr "Početak"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Očisti"
+msgstr "Čišćenje"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -43917,12 +43788,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr ""
 
+msgid "Made from Kdenlive"
+msgstr "Temelji se na programu Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Hardver"
+
+msgid "Show in Folder"
+msgstr "Prikaži u mapi"
+
+msgid "What went wrong"
+msgstr "Što je pošlo po zlu"
+
+msgid "Remove from the list"
+msgstr "Ukloni s popisa"
+
+msgid "Render Queue"
+msgstr "Red za izvoz"
+
+msgid "Finished films will be here"
+msgstr "Ovdje će se pojaviti gotovi filmovi"
+
+msgid "Start Export"
+msgstr "Započni izvoz"
+
+msgid "Plays everywhere"
+msgstr "Radi svugdje"
+
+msgid "Smaller file"
+msgstr "Manja datoteka"
+
+msgid "For the web"
+msgstr "Za web"
+
+msgid "For further work"
+msgstr "Za daljnju obradu"
+
+msgid "Short loop"
+msgstr "Kratka petlja"
+
+msgid "Sound only"
+msgstr "Samo zvuk"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatski"
 
+msgid "Graphics Card"
+msgstr "Grafička kartica"
+
 msgid "Processor"
 msgstr "Procesor"
+
+msgid "Whole Film"
+msgstr "Cijeli film"
+
+msgid "Marked Part"
+msgstr "Označeni dio"
+
+msgid "File Name"
+msgstr "Naziv datoteke"
+
+msgid "What to Export"
+msgstr "Što izvesti"
+
+msgid "All Settings…"
+msgstr "Sve postavke…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Ovakva se datoteka ovdje ne može izraditi: nedostaje koder"
+
+msgctxt "quality"
+msgid "Fixed"
+msgstr "Stalna"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Najbolja"
 
 msgctxt "quality"
 msgid "High"
@@ -43932,21 +43875,216 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "Srednje"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "Mala datoteka"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Procesor"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Sve jezgre"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Brze"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Štedljive"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Polovica"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Prilagođeno"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Brze jezgre"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Štedljive jezgre"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Grafičke kartice"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Izmjeri brzinu"
+
+msgid "Looking for graphics cards…"
+msgstr "Traženje grafičkih kartica…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Neuronski modul"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Nije pronađen u ovom uređaju: neuronski efekti rade na grafičkim karticama."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Mjerenje…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Zasebna kartica · %1 GB vlastite memorije"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Ugrađena u procesor"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · preuzima neuronske efekte, grafičke kartice ostaju slobodne"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Pametno povećanje s 360p na 1440p: %1 sličica u sekundi · preuzima %2 % posla"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 od %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Nije pronađena grafička kartica koja može računati: neuronski efekti iscrtat će se tek pri izvozu filma."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Sve su kartice isključene: neuronski efekti iscrtat će se tek pri izvozu filma."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Posao se dijeli sam: svaka kartica dobiva onoliko sličica koliko ih stigne dovršiti na vrijeme."
+
+msgid "Neural effects run on this card."
+msgstr "Neuronski efekti rade na ovoj kartici."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
+msgctxt "inspector"
+msgid "Transform"
+msgstr "Transformacija"
+
 msgctxt "inspector"
 msgid "Position"
 msgstr "Položaj"
 
 msgctxt "inspector"
+msgid "Rotation"
+msgstr "Rotacija"
+
+msgctxt "inspector"
+msgid "Horizontal"
+msgstr "Vodoravno"
+
+msgctxt "inspector"
+msgid "Vertical"
+msgstr "Okomito"
+
+msgid "Cropping"
+msgstr "Obrezivanje"
+
+msgctxt "inspector"
+msgid "Crop Left"
+msgstr "Lijevo"
+
+msgctxt "inspector"
+msgid "Crop Right"
+msgstr "Desno"
+
+msgctxt "inspector"
+msgid "Crop Top"
+msgstr "Gore"
+
+msgctxt "inspector"
+msgid "Crop Bottom"
+msgstr "Dolje"
+
+msgid "Corner Radius"
+msgstr "Zaobljenost kutova"
+
+msgid "Composite"
+msgstr "Kompozicija"
+
+msgctxt "inspector"
 msgid "Opacity"
-msgstr "Prozirnost"
+msgstr "Neprozirnost"
+
+msgctxt "inspector"
+msgid "Reverse"
+msgstr "Unatrag"
+
+msgid "Keep Pitch"
+msgstr "Zadrži visinu tona"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Glatko kretanje"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Docrtaj sličice"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Pametno povećanje"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Detaljnost"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Čišćenje"
+
+msgctxt "decibel, a unit"
+msgid "dB"
+msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Panorama"
+
+msgid "Left / Right"
+msgstr "Lijevo / desno"
+
+msgid "Select a clip to change it"
+msgstr "Odaberite isječak da biste ga promijenili"
 
 msgctxt "page"
 msgid "Media"
 msgstr "Mediji"
 
+msgctxt "panel"
+msgid "Scopes"
+msgstr "Mjerni instrumenti"
+
+msgid "Mixer"
+msgstr "Mikser"
+
+msgid "Inspector"
+msgstr "Inspektor"
+
+msgid "Export"
+msgstr "Izvoz"
+
+msgctxt "color wheel"
+msgid "Lift"
+msgstr "Sjene"
+
 msgctxt "color wheel"
 msgid "Gamma"
-msgstr "Gamma"
+msgstr "Gama"
 
 msgctxt "color wheel"
 msgid "Gain"
@@ -43956,14 +44094,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Uredi"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Procesor"
+msgctxt "page"
+msgid "Export"
+msgstr "Izvoz"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Prilagođeno"
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "Uređivač videa sustava FavorOS, temelji se na programu Kdenlive."
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Očisti"
+msgid "Color Wheels"
+msgstr "Kotači boja"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Klizanje"
+
+msgctxt "Timeline Tool"
+msgid "Roll"
+msgstr "Kotrljanje"
+
+msgid "Roll Tool"
+msgstr "Alat za kotrljanje"
+
+msgid "Slide Tool"
+msgstr "Alat za klizanje"
+
+msgid "Save zone"
+msgstr "Spremi zonu"
+
+msgid "Neural"
+msgstr "Neuronske mreže"
+
+msgid "Smooth Motion"
+msgstr "Glatko kretanje"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Neuronska mreža docrtava sličice koje nedostaju u usporenom isječku ili isječku s malim brojem sličica u sekundi."
+
+msgid "Super Scale"
+msgstr "Pametno povećanje"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Neuronska mreža iznova iscrtava malen ili neoštar isječak u visokoj razlučivosti i dodaje detalje koji nedostaju."
+
+msgid "Detail"
+msgstr "Detaljnost"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Automatski,Lagana,Brza,Najbolja"

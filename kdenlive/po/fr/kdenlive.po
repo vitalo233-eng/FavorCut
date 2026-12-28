@@ -2992,13 +2992,6 @@ msgstr ""
 "sera utilisée. L'intervalle définit un carré de quatre pixels autour du "
 "pixel courant."
 
-#: data/effects/avfilter/avfilter_deband.xml:33
-#: data/effects/avfilter/avfilter_shufflepixels.xml:8
-#: data/effects/avfilter/avfilter_transpose.xml:8
-#: data/effects/frei0r/frei0r_aech0r.xml:12
-#: data/effects/frei0r/frei0r_pixels0rt.xml:12 data/effects/timer.xml:103
-#: data/transitions/slide.xml:8
-#, kde-format
 msgid "Direction"
 msgstr "Direction"
 
@@ -3476,16 +3469,6 @@ msgstr "Dessiner une boite"
 msgid "Draw a colored box on the input video"
 msgstr "Dessiner une boite colorée sur la vidéo d'entrée"
 
-#. i18n: file: data/layouts/color.json
-#: data/effects/avfilter/avfilter_drawbox.xml:15
-#: data/effects/avfilter/avfilter_drawgrid.xml:24
-#: data/effects/avfilter/avfilter_fillborders.xml:12
-#: data/effects/dropshadow.xml:20
-#: data/effects/frei0r/frei0r_bluescreen0r.xml:11
-#: data/effects/frei0r/frei0r_camerashake.xml:37
-#: data/effects/frei0r/frei0r_flarefx.xml:28 src/bin/bin.cpp:3408
-#: src/mltcontroller/clippropertiescontroller.cpp:658
-#, kde-format
 msgid "Color"
 msgstr "Couleur"
 
@@ -4206,8 +4189,6 @@ msgstr "fspp"
 msgid "Fast and simple postprocessing"
 msgstr "Post-traitement rapide et simple"
 
-#: data/effects/avfilter/avfilter_fspp.xml:8
-#, kde-format
 msgid "Quality"
 msgstr "Qualité"
 
@@ -7620,12 +7601,6 @@ msgstr "Y"
 msgid "Duration"
 msgstr "Durée"
 
-#. i18n: ectx: Menu (subtitles)
-#: data/effects/avfilter/subtitles.xml:4 src/bin/model/subtitlemodel.cpp:89
-#: src/core.cpp:1197 src/kdenliveui.rc:196 src/mainwindow.cpp:277
-#: src/project/dialogs/archivewidget.cpp:149
-#: src/project/dialogs/projectsettings.cpp:431
-#, kde-format
 msgid "Subtitles"
 msgstr "Sous-titres"
 
@@ -26664,18 +26639,12 @@ msgstr "Développé par KDE"
 msgid "Favor Cut"
 msgstr "Favor Cut"
 
-#: src/dialogs/Simplesplash.qml:201
-#, kde-format
 msgid "Favor Cut crashed on last start."
-msgstr "Favor Cut s'est planté lors du dernier démarrage."
+msgstr "Favor Cut s’est planté lors du dernier démarrage."
 
-#: src/dialogs/Simplesplash.qml:210
-#, kde-format
 msgid "Reset Configuration"
 msgstr "Réinitialiser la configuration"
 
-#: src/dialogs/Simplesplash.qml:238
-#, kde-format
 msgid "Start Normally"
 msgstr "Démarrer normalement"
 
@@ -26689,13 +26658,9 @@ msgstr ""
 "<a href=\"%1\">impliquer</a> ou d'aider <a href=\"%2\"> à son financement</"
 "a>."
 
-#: src/dialogs/Simplesplash.qml:299 src/dialogs/Splash.qml:732
-#, kde-format
 msgid "What's New"
 msgstr "Quoi de neuf"
 
-#: src/dialogs/Simplesplash.qml:321
-#, kde-format
 msgid "Continue"
 msgstr "Continuer"
 
@@ -27446,86 +27411,51 @@ msgstr "59.94 FPS"
 msgid "60 fps"
 msgstr "60 FPS"
 
-#: src/dialogs/Splash.qml:307
-#, kde-format
 msgid "Open Project…"
-msgstr "Ouvrir un projet..."
+msgstr "Ouvrir un projet…"
 
-#: src/dialogs/Splash.qml:334
-#, kde-format
 msgid "Open Recent"
 msgstr "Ouvrir un élément récent"
 
-#: src/dialogs/Splash.qml:342
-#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr "Effacer l'historique des projets récents"
+msgstr "Effacer l’historique des projets récents"
 
-#: src/dialogs/Splash.qml:451
-#, kde-format
 msgid "Remove file from list"
 msgstr "Supprimer le fichier de la liste"
 
-#: src/dialogs/Splash.qml:477
-#, kde-format
 msgid "New Project…"
 msgstr "Nouveau projet…"
 
-#: src/dialogs/Splash.qml:505
-#, kde-format
 msgid "New From Profile"
 msgstr "Nouveau à partir du profil"
 
-#: src/dialogs/Splash.qml:514
-#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Effacer l'historique des profils récents"
+msgstr "Effacer l’historique des profils récents"
 
-#: src/dialogs/Splash.qml:607
-#, kde-format
 msgid "Remove profile from list"
 msgstr "Supprimer le profil de la liste"
 
-#: src/dialogs/Splash.qml:646
-#, kde-format
 msgid "Show on Startup"
 msgstr "Afficher lors du démarrage"
 
-#: src/dialogs/Splash.qml:679 src/dialogs/Splash.qml:1068
-#, kde-format
 msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr ""
-"Favor Cut s'est planté au dernier démarrage. Voulez-vous ré-initialiser la "
-"configuration et re-démarrer ?"
+msgstr "Favor Cut s’est planté lors du dernier démarrage. Réinitialiser la configuration et redémarrer ?"
 
-#: src/dialogs/Splash.qml:760
-#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Aidez-nous à rendre Favor Cut encore meilleur"
 
-#: src/dialogs/Splash.qml:765
-#, kde-format
 msgid "Contribute…"
-msgstr "Contribuer..."
+msgstr "Contribuer…"
 
-#: src/dialogs/Splash.qml:771
-#, kde-format
 msgid "Donate…"
-msgstr "Faire un don..."
+msgstr "Faire un don…"
 
-#: src/dialogs/Splash.qml:824
-#, fuzzy, kde-format
-#| msgid "<b>Welcome to Kdenlive Quick Setup</b>"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<b>Bienvenue dans la configuration rapide de Favor Cut</b>"
+msgstr "<h3>Bienvenue dans la configuration rapide de Favor Cut</h3>"
 
-#: src/dialogs/Splash.qml:830
-#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Toujours utiliser un thème de couleur sombre"
 
-#: src/dialogs/Splash.qml:842
-#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Profil de projet par défaut</b>"
 
@@ -27535,46 +27465,26 @@ msgstr "<b>Profil de projet par défaut</b>"
 msgid "Resolution"
 msgstr "Résolution vidéo"
 
-#: src/dialogs/Splash.qml:986
-#, kde-format
 msgid "Frame Rate"
-msgstr "Fréquence de trames"
+msgstr "Fréquence d’images"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
-#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
-#: src/dialogs/Splash.qml:1012
-#: src/mltcontroller/clippropertiescontroller.cpp:690
-#: src/mltcontroller/clippropertiescontroller.cpp:1380
-#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
-#: src/ui/profiledialog_ui.ui:103
-#, kde-format
 msgid "Interlaced"
 msgstr "Entrelacé"
 
-#: src/dialogs/Splash.qml:1028
-#, kde-format
 msgid "Video Tracks"
 msgstr "Pistes vidéo"
 
-#: src/dialogs/Splash.qml:1037
-#, kde-format
 msgid "Audio Tracks"
 msgstr "Pistes audio"
 
-#: src/dialogs/Splash.qml:1049
-#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "Ceci peut toujours être modifié ultérieurement dans la configuration."
 
-#: src/dialogs/Splash.qml:1089
-#, kde-format
 msgid "Check Online Documentation"
-msgstr "Vérifier la documentation en ligne"
+msgstr "Consulter la documentation en ligne"
 
-#: src/dialogs/Splash.qml:1098
-#, kde-format
 msgid "Start Editing"
-msgstr "Démarrage de l'édition"
+msgstr "Commencer le montage"
 
 #: src/dialogs/subtitleedit.cpp:251
 #, kde-format
@@ -29541,10 +29451,8 @@ msgstr "Basculement vertical"
 msgid "Remove background using AI model"
 msgstr "Supprimer l'arrière-plan en utilisant un modèle d'IA."
 
-#: src/effects/effectstack/view/effectstackview.cpp:1066
-#, kde-format
 msgid "Flip"
-msgstr "Bascule"
+msgstr "Miroir"
 
 #: src/effects/effectstack/view/maskmanager.cpp:75
 #: src/effects/effectstack/view/maskmanager.cpp:196
@@ -29934,10 +29842,8 @@ msgctxt "@title:window"
 msgid "Clip Speed"
 msgstr "Vitesse de la vidéo"
 
-#: src/jobs/speedtask.cpp:53 src/jobs/speedtask.cpp:54
-#, kde-format
 msgid "Speed Change"
-msgstr "Changement de vitesse"
+msgstr "Vitesse"
 
 #: src/jobs/speedtask.cpp:56
 #, kde-format
@@ -30982,9 +30888,6 @@ msgstr "Ajouter un effet"
 msgid "Add Transition"
 msgstr "Ajouter une transition"
 
-#: src/mainwindow.cpp:506 src/mainwindow_actions.cpp:1231
-#: src/transitions/transitionlist/model/transitiontreemodel.cpp:37
-#, kde-format
 msgid "Transitions"
 msgstr "Transitions"
 
@@ -31174,8 +31077,6 @@ msgstr ""
 "Ceci va supprimer le fichier de configuration de Favor Cut redémarrer "
 "l'application. Voulez-vous continuer ?"
 
-#: src/mainwindow.cpp:1652
-#, kde-format
 msgctxt "@title:window"
 msgid "Reset Configuration"
 msgstr "Réinitialiser la configuration"
@@ -43656,9 +43557,6 @@ msgstr "75 %"
 msgid "High"
 msgstr "Haut"
 
-#. i18n: ectx: property (title), widget (QGroupBox, encoder_box)
-#: src/ui/renderwidget_ui.ui:727
-#, kde-format
 msgid "Encoder"
 msgstr "Encodeur"
 
@@ -43766,11 +43664,8 @@ msgstr "Tâches en attente d'exécution"
 msgid "Start Job"
 msgstr "Démarre le Job"
 
-#. i18n: ectx: property (text), widget (QPushButton, clean_up)
-#: src/ui/renderwidget_ui.ui:953
-#, kde-format
 msgid "Clean Up"
-msgstr "Nettoyer"
+msgstr "Nettoyage"
 
 #. i18n: ectx: property (text), widget (QLabel, errorLabel_2)
 #: src/ui/renderwidget_ui.ui:1042
@@ -44701,16 +44596,84 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+msgid "Made from Kdenlive"
+msgstr "Créé à partir de Kdenlive"
+
+msgctxt "settings"
+msgid "Hardware"
+msgstr "Matériel"
+
+msgid "Show in Folder"
+msgstr "Afficher dans le dossier"
+
+msgid "What went wrong"
+msgstr "Ce qui n’a pas fonctionné"
+
+msgid "Remove from the list"
+msgstr "Retirer de la liste"
+
+msgid "Render Queue"
+msgstr "File de rendu"
+
+msgid "Finished films will be here"
+msgstr "Les films terminés apparaîtront ici"
+
+msgid "Start Export"
+msgstr "Lancer l’export"
+
+msgid "Plays everywhere"
+msgstr "Lisible partout"
+
+msgid "Smaller file"
+msgstr "Fichier plus petit"
+
+msgid "For the web"
+msgstr "Pour le web"
+
+msgid "For further work"
+msgstr "Pour le montage"
+
+msgid "Short loop"
+msgstr "Boucle courte"
+
+msgid "Sound only"
+msgstr "Son seul"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatique"
 
+msgid "Graphics Card"
+msgstr "Carte graphique"
+
 msgid "Processor"
 msgstr "Processeur"
 
+msgid "Whole Film"
+msgstr "Film entier"
+
+msgid "Marked Part"
+msgstr "Partie marquée"
+
+msgid "File Name"
+msgstr "Nom du fichier"
+
+msgid "What to Export"
+msgstr "Contenu à exporter"
+
+msgid "All Settings…"
+msgstr "Tous les réglages…"
+
+msgid "This kind of file cannot be made here: the encoder is missing"
+msgstr "Ce type de fichier ne peut pas être créé ici : l’encodeur est absent"
+
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Fixe"
+msgstr "Constante"
+
+msgctxt "quality"
+msgid "Best"
+msgstr "Optimale"
 
 msgctxt "quality"
 msgid "High"
@@ -44720,9 +44683,105 @@ msgctxt "quality"
 msgid "Medium"
 msgstr "Moyen"
 
+msgctxt "quality"
+msgid "Small File"
+msgstr "Petit fichier"
+
+msgctxt "settings"
+msgid "Processor"
+msgstr "Processeur"
+
+msgctxt "processor cores"
+msgid "All Cores"
+msgstr "Tous les cœurs"
+
+msgctxt "processor cores"
+msgid "Fast"
+msgstr "Rapides"
+
+msgctxt "processor cores"
+msgid "Economical"
+msgstr "Économes"
+
+msgctxt "processor cores"
+msgid "Half"
+msgstr "Moitié"
+
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Personnalisé"
+
+msgctxt "processor cores"
+msgid "Fast cores"
+msgstr "Cœurs rapides"
+
+msgctxt "processor cores"
+msgid "Economical cores"
+msgstr "Cœurs économes"
+
+msgctxt "settings"
+msgid "Graphics Cards"
+msgstr "Cartes graphiques"
+
+msgctxt "@action:button"
+msgid "Measure Speed"
+msgstr "Mesurer la vitesse"
+
+msgid "Looking for graphics cards…"
+msgstr "Recherche de cartes graphiques…"
+
+msgctxt "settings"
+msgid "Neural Module"
+msgstr "Module neuronal"
+
+msgid "NPU"
+msgstr "NPU"
+
+msgid "Not found in this device: neural effects run on the graphics cards."
+msgstr "Introuvable sur cet appareil : les effets neuronaux s’exécutent sur les cartes graphiques."
+
+msgctxt "@action:button"
+msgid "Measuring…"
+msgstr "Mesure en cours…"
+
+msgctxt "graphics card"
+msgid "Separate card · %1 GB of its own memory"
+msgstr "Carte dédiée · %1 Go de mémoire propre"
+
+msgctxt "graphics card"
+msgid "Built into the processor"
+msgstr "Intégrée au processeur"
+
+msgid "%1 · takes neural effects, the graphics cards stay free"
+msgstr "%1 · prend en charge les effets neuronaux, les cartes graphiques restent libres"
+
+msgctxt "speed of a graphics card; %2 is a percentage"
+msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
+msgstr "Super-résolution de 360p à 1440p : %1 images par seconde · prend %2 % du travail"
+
+msgctxt "chosen processor cores"
+msgid "%1 of %2"
+msgstr "%1 sur %2"
+
+msgid "No graphics card that can compute was found: neural effects will only be drawn when the film is exported."
+msgstr "Aucune carte graphique capable de calculer n’a été trouvée : les effets neuronaux ne seront calculés qu’à l’exportation du film."
+
+msgid "All cards are switched off: neural effects will only be drawn when the film is exported."
+msgstr "Toutes les cartes sont désactivées : les effets neuronaux ne seront calculés qu’à l’exportation du film."
+
+msgid "The work is shared by itself: every card gets as many frames as it can finish in time."
+msgstr "Le travail se répartit tout seul : chaque carte prend autant d’images qu’elle peut en traiter à temps."
+
+msgid "Neural effects run on this card."
+msgstr "Les effets neuronaux s’exécutent sur cette carte."
+
+msgctxt "pixels, a unit"
+msgid "px"
+msgstr "px"
+
 msgctxt "inspector"
 msgid "Transform"
-msgstr "Transformer"
+msgstr "Transformation"
 
 msgctxt "inspector"
 msgid "Position"
@@ -44740,21 +44799,30 @@ msgctxt "inspector"
 msgid "Vertical"
 msgstr "Vertical"
 
+msgid "Cropping"
+msgstr "Rognage"
+
 msgctxt "inspector"
 msgid "Crop Left"
-msgstr "Rogner à gauche"
+msgstr "Gauche"
 
 msgctxt "inspector"
 msgid "Crop Right"
-msgstr "Rogner à droite"
+msgstr "Droite"
 
 msgctxt "inspector"
 msgid "Crop Top"
-msgstr "Rogner en haut"
+msgstr "Haut"
 
 msgctxt "inspector"
 msgid "Crop Bottom"
-msgstr "Rogner en bas"
+msgstr "Bas"
+
+msgid "Corner Radius"
+msgstr "Coins arrondis"
+
+msgid "Composite"
+msgstr "Composition"
 
 msgctxt "inspector"
 msgid "Opacity"
@@ -44762,11 +44830,44 @@ msgstr "Opacité"
 
 msgctxt "inspector"
 msgid "Reverse"
-msgstr "À l'envers"
+msgstr "Lecture inversée"
+
+msgid "Keep Pitch"
+msgstr "Conserver le ton"
+
+msgctxt "inspector"
+msgid "Smooth Motion"
+msgstr "Mouvement fluide"
+
+msgctxt "inspector"
+msgid "Draw Missing Frames"
+msgstr "Images interpolées"
+
+msgctxt "inspector"
+msgid "Super Scale"
+msgstr "Super-résolution"
+
+msgctxt "inspector"
+msgid "Detail"
+msgstr "Détail"
+
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Nettoyage"
 
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "inspector"
+msgid "Pan"
+msgstr "Panoramique"
+
+msgid "Left / Right"
+msgstr "Gauche / droite"
+
+msgid "Select a clip to change it"
+msgstr "Sélectionnez un clip pour le modifier"
 
 msgctxt "page"
 msgid "Media"
@@ -44774,11 +44875,20 @@ msgstr "Média"
 
 msgctxt "panel"
 msgid "Scopes"
-msgstr "Portées"
+msgstr "Scopes"
+
+msgid "Mixer"
+msgstr "Mixage"
+
+msgid "Inspector"
+msgstr "Inspecteur"
+
+msgid "Export"
+msgstr "Exporter"
 
 msgctxt "color wheel"
 msgid "Lift"
-msgstr "Remonter"
+msgstr "Lift"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -44792,18 +44902,50 @@ msgctxt "page"
 msgid "Edit"
 msgstr "Modifier"
 
+msgctxt "page"
+msgid "Export"
+msgstr "Exporter"
+
+msgid "The video editor of FavorOS, made from Kdenlive."
+msgstr "L’éditeur vidéo de FavorOS, créé à partir de Kdenlive."
+
+msgid "Color Wheels"
+msgstr "Roues de couleur"
+
+msgctxt "Timeline Tool"
+msgid "Slide"
+msgstr "Coulisser"
+
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "Roulis"
+msgstr "Modif. compensée"
 
-msgctxt "settings"
-msgid "Processor"
-msgstr "Processeur"
+msgid "Roll Tool"
+msgstr "Outil Modification compensée"
 
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Personnalisé"
+msgid "Slide Tool"
+msgstr "Outil Coulisser"
 
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Nettoyer"
+msgid "Save zone"
+msgstr "Enregistrer la zone"
+
+msgid "Neural"
+msgstr "Neuronal"
+
+msgid "Smooth Motion"
+msgstr "Mouvement fluide"
+
+msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
+msgstr "Un réseau de neurones dessine les images manquantes d’un clip ralenti ou à faible fréquence d’images."
+
+msgid "Super Scale"
+msgstr "Super-résolution"
+
+msgid "Redraws a small or soft clip in a high resolution and adds the missing detail with a neural network."
+msgstr "Un réseau de neurones redessine un clip petit ou flou en haute résolution et ajoute les détails manquants."
+
+msgid "Detail"
+msgstr "Détail"
+
+msgid "Automatic,Light,Fast,Fine"
+msgstr "Automatique,Légère,Rapide,Optimale"

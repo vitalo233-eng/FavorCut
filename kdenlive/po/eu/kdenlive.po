@@ -44725,6 +44725,10 @@ msgctxt "quality"
 msgid "High"
 msgstr "Altua"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Pertsonalizatua"
+
 msgctxt "inspector"
 msgid "Transform"
 msgstr "Eraldatu"
@@ -44753,6 +44757,10 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "Atzekoz-aurrera"
 
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Txukundu"
+
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
@@ -44776,11 +44784,3 @@ msgstr "Irabazia"
 msgctxt "page"
 msgid "Edit"
 msgstr "Editatu"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Pertsonalizatua"
-
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Txukundu"

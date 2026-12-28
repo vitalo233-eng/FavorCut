@@ -44436,6 +44436,10 @@ msgctxt "quality"
 msgid "High"
 msgstr "Alta"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "A mida"
+
 msgctxt "inspector"
 msgid "Transform"
 msgstr "Transforma"
@@ -44480,6 +44484,10 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "Revers"
 
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Neteja"
+
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
@@ -44511,11 +44519,3 @@ msgstr "Edita"
 msgctxt "Timeline Tool"
 msgid "Roll"
 msgstr "Balanceig"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "A mida"
-
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Neteja"

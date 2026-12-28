@@ -44524,6 +44524,10 @@ msgctxt "quality"
 msgid "High"
 msgstr "Ard"
 
+msgctxt "processor cores"
+msgid "Custom"
+msgstr "Saincheaptha"
+
 msgctxt "inspector"
 msgid "Transform"
 msgstr "Claochlú"
@@ -44568,6 +44572,10 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "Aisiompaithe"
 
+msgctxt "inspector"
+msgid "Clean Up"
+msgstr "Glanadh Suas"
+
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
@@ -44599,11 +44607,3 @@ msgstr "Eagar"
 msgctxt "Timeline Tool"
 msgid "Roll"
 msgstr "Rolla"
-
-msgctxt "processor cores"
-msgid "Custom"
-msgstr "Saincheaptha"
-
-msgctxt "inspector"
-msgid "Clean Up"
-msgstr "Glanadh Suas"
