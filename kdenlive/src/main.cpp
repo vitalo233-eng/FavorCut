@@ -19,6 +19,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 // Required for MacOS definition of MLT_LC_NAME
 #include "lib/localeHandling.h"
 #include "render/renderrequest.h"
+#include <clocale>
 #include <config-kdenlive.h>
 #include <project/projectmanager.h>
 
@@ -266,6 +267,15 @@ int main(int argc, char *argv[])
     KIconTheme::initTheme();
 
     Application app(argc, argv);
+
+    // The C library may not have the locale of the chosen language, and in "C" and "C.UTF-8" gettext translates nothing.
+    // The language itself comes from LANGUAGE and LANG, any real locale will do: of the system or the one that lies with us.
+    if (const QByteArray now = setlocale(LC_MESSAGES, nullptr); (now == "C" || now.startsWith("C.")) && !setlocale(LC_MESSAGES, "en_US.UTF-8")) {
+        const QByteArray before = qgetenv("LOCPATH");
+        qputenv("LOCPATH", QFile::encodeName(QCoreApplication::applicationDirPath() + QStringLiteral("/../lib/locale")));
+        setlocale(LC_MESSAGES, "en_US.UTF-8");
+        before.isNull() ? qunsetenv("LOCPATH") : qputenv("LOCPATH", before);
+    }
 
     // Default to org.kde.desktop style unless the user forces another style
     if (qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {

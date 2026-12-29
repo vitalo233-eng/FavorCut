@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_smooth" id="favor_smooth" type="videotransition">
+    <name>Smooth Cut</name>
+    <description>Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut.</description>
+    <author>FavorOS</author>
+    <parameter type="constant" name="ease" max="100" min="0" default="100" suffix="%">
+        <name>Soft start and end</name>
+    </parameter>
+    <parameter type="list" name="detail" default="640" paramlist="320;640;1280">
+        <paramlistdisplay>Large,Usual,Small</paramlistdisplay>
+        <name>Movements</name>
+    </parameter>
+</transition>

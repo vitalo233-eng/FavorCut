@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_colour" id="favor_colour" type="video">
+    <name>Bring Back Color</name>
+    <description>Colors a black and white film: a neural network knows what color skin, sky, grass and wood have.</description>
+    <author>FavorOS</author>
+    <parameter type="animated" name="amount" default="100" min="0" max="100" decimals="0" suffix="%">
+        <name>Strength</name>
+    </parameter>
+    <parameter type="animated" name="rich" default="100" min="0" max="200" decimals="0" suffix="%">
+        <name>Saturation</name>
+    </parameter>
+    <parameter type="animated" name="warm" default="0" min="-100" max="100" decimals="0" suffix="%">
+        <name>Warmth</name>
+    </parameter>
+    <parameter type="animated" name="steady" default="75" min="0" max="100" decimals="0" suffix="%">
+        <name>Steadiness</name>
+    </parameter>
+</effect>

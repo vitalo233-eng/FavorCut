@@ -12104,13 +12104,6 @@ msgstr "Doğrusal olmayan karartma"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr "Eğer normal karartma yeterince doğal görünmüyorsa bunu deneyin."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "Sıfırla"
 
@@ -22003,12 +21996,8 @@ msgstr "Ka"
 msgid "No audio"
 msgstr "Ses yok"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
-msgstr " dB"
+msgstr "dB"
 
 #: src/audiomixer/mixermanager.cpp:343
 #, kde-format
@@ -23633,10 +23622,8 @@ msgstr "Ortamı oynat"
 msgid "Unmute"
 msgstr "Sesini aç"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "Sesi kapat"
+msgstr "Sessize al"
 
 #: src/bin/previewpanel.cpp:72
 #, kde-format
@@ -26934,24 +26921,36 @@ msgstr "60 FPS"
 msgid "Open Project…"
 msgstr "Proje Aç…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
 msgstr "Son Kullanılanı Aç"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "Son kullanılan projeler geçmişini temizle"
 
 msgid "Remove file from list"
 msgstr "Dosyayı listeden kaldır"
 
+#: src/dialogs/Splash.qml:477
+#, kde-format
 msgid "New Project…"
 msgstr "Yeni Proje…"
 
+#: src/dialogs/Splash.qml:505
+#, kde-format
 msgid "New From Profile"
 msgstr "Profilden Yeni"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "Son kullanılan profiller geçmişini temizle"
 
+#: src/dialogs/Splash.qml:607
+#, kde-format
 msgid "Remove profile from list"
 msgstr "Profili listeden kaldır"
 
@@ -26961,21 +26960,33 @@ msgstr "Başlangıçta göster"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut son başlangıçta çöktü. Yapılandırma sıfırlanıp yeniden başlatılsın mı?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Favor Cut’ı daha da iyi yapmamıza yardım edin"
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
 msgstr "Katkıda Bulun…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
 msgstr "Bağış Yap…"
 
+#: src/dialogs/Splash.qml:824
+#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
 msgstr "<h3>Favor Cut’ın temel ayarlarını yapalım</h3>"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Her zaman koyu renk temasını kullan"
 
+#: src/dialogs/Splash.qml:842
+#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Öntanımlı proje profili</b>"
 
@@ -26988,18 +26999,34 @@ msgstr "Çözünürlük"
 msgid "Frame Rate"
 msgstr "Kare hızı"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Geçmeli"
 
+#: src/dialogs/Splash.qml:1028
+#, kde-format
 msgid "Video Tracks"
 msgstr "Video izleri"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
 msgstr "Ses izleri"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "Bu, daha sonra ayarlardan değiştirilebilir."
 
+#: src/dialogs/Splash.qml:1089
+#, kde-format
 msgid "Check Online Documentation"
 msgstr "Çevrim İçi Belgelendirmeye Bak"
 
@@ -43821,9 +43848,26 @@ msgstr "%1 sa"
 msgid "Made from Kdenlive"
 msgstr "Kdenlive temel alınarak yapıldı"
 
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "All Settings…"
+msgstr "Tüm ayarlar…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Donanım"
+
+msgid "Neural"
+msgstr "Yapay sinir ağı"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Tüm Projeler"
 
 msgid "Show in Folder"
 msgstr "Klasörde göster"
@@ -43883,9 +43927,6 @@ msgstr "Dosya adı"
 msgid "What to Export"
 msgstr "Dışa aktarılacak bölüm"
 
-msgid "All Settings…"
-msgstr "Tüm ayarlar…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Bu tür bir dosya burada oluşturulamaz: gerekli kodlayıcı yok"
 
@@ -43895,7 +43936,7 @@ msgstr "Sabit"
 
 msgctxt "quality"
 msgid "Best"
-msgstr "En iyi"
+msgstr "En İyi"
 
 msgctxt "quality"
 msgid "High"
@@ -43907,7 +43948,131 @@ msgstr "Orta"
 
 msgctxt "quality"
 msgid "Small File"
-msgstr "Küçük dosya"
+msgstr "Küçük Dosya"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Yerleştir"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Üzerine Yaz"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Değiştir"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Çözünürlük"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Süre"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Renk Uzayı"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanallar"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Dosya Boyutu"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Dosya"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Ev Klasörü"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Videolar"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Resimler"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Müzik"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "İndirilenler"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Masaüstü"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Diskler"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Geri"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Yukarı"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Özel"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Tersine çevir"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Ton"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Doygunluk"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Genişlik"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Yükseklik"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Yatay"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Dikey"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Yumuşaklık"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Eğriler"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Pencere"
 
 msgctxt "settings"
 msgid "Processor"
@@ -43947,7 +44112,7 @@ msgstr "Ekran kartları"
 
 msgctxt "@action:button"
 msgid "Measure Speed"
-msgstr "Hızı ölç"
+msgstr "Hızı Ölç"
 
 msgid "Looking for graphics cards…"
 msgstr "Ekran kartları aranıyor…"
@@ -43968,7 +44133,7 @@ msgstr "Ölçülüyor…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "Ayrı ekran kartı · %1 GB kendi belleği"
+msgstr "Ayrı kart · kendi belleği %1 GB"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
@@ -43979,7 +44144,7 @@ msgstr "%1 · yapay sinir ağı efektlerini üstlenir, ekran kartları boşta ka
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "360p’den 1440p’ye akıllı büyütme: saniyede %1 kare · işin yüzde %2 kadarını üstlenir"
+msgstr "360p'den 1440p'ye Süper Ölçekleme: saniyede %1 kare · işin %%2 kadarını alır"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -43999,7 +44164,7 @@ msgstr "Yapay sinir ağı efektleri bu kartta çalışır."
 
 msgctxt "pixels, a unit"
 msgid "px"
-msgstr "px"
+msgstr "pk"
 
 msgctxt "inspector"
 msgid "Transform"
@@ -44051,6 +44216,10 @@ msgid "Opacity"
 msgstr "Opaklık"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Harmanlama Kipi"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Tersten oynat"
 
@@ -44081,6 +44250,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Ses dengesi"
@@ -44088,8 +44261,152 @@ msgstr "Ses dengesi"
 msgid "Left / Right"
 msgstr "Sol / Sağ"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ekolayzır"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Ön ayarlar"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Ses"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Sıcak"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Telefon"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Oran"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Saldır"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Sürüm"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Sınırlayıcı"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Başlık"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Ağırlık"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Boyut"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Hizala"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Sol"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Orta"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Sağ"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Renk"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Gölge"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Katman"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Karart"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Çarp"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Açıklaştır"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Ekran"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Ekle"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Oyunun üzerinde"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Fark"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Diğer"
+
 msgid "Select a clip to change it"
 msgstr "Değiştirmek için bir klip seçin"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Dalga Biçimi"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektörskop"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Yeniden Adlandır…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Sil"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Canlı"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Klasörde göster"
 
 msgctxt "page"
 msgid "Media"
@@ -44108,6 +44425,42 @@ msgstr "Denetçi"
 msgid "Export"
 msgstr "Dışa aktar"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Sessize al"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Yumuşak"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Yazma"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Kenar"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Başlık"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Geçiş Ekle"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Karşıtlık"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Gölgeler"
@@ -44119,6 +44472,10 @@ msgstr "Gama"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Kazanç"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Ofset"
 
 msgctxt "page"
 msgid "Edit"
@@ -44134,9 +44491,17 @@ msgstr "FavorOS’un video düzenleyicisi, Kdenlive temel alınarak yapıldı."
 msgid "Color Wheels"
 msgstr "Renk tekerlekleri"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Klipler"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Klipler"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Kaydırma"
+msgstr "Kaydır"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -44151,14 +44516,17 @@ msgstr "Kaydırma aracı"
 msgid "Save zone"
 msgstr "Bölgeyi kaydet"
 
-msgid "Neural"
-msgstr "Yapay sinir ağı"
+msgid "Warmth"
+msgstr "Sıcaklık"
 
 msgid "Smooth Motion"
 msgstr "Akıcı hareket"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Yavaşlatılmış veya kare hızı düşük bir klibin eksik karelerini yapay sinir ağıyla çizer."
+
+msgid "Light"
+msgstr "Açık"
 
 msgid "Super Scale"
 msgstr "Akıllı büyütme"
@@ -44171,3 +44539,888 @@ msgstr "Ayrıntı"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Otomatik,Hafif,Hızlı,En iyi"
+
+msgid "Glow"
+msgstr "Işıltı"
+
+msgid "Flash"
+msgstr "Flaş"
+
+msgid "Prism"
+msgstr "Prizma"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut güncellendi"
+
+msgid "New Project"
+msgstr "Yeni Proje"
+
+msgid "Projects"
+msgstr "Projeler"
+
+msgid "The file is not there"
+msgstr "Dosya yerinde yok"
+
+msgid "No project with such a name"
+msgstr "Bu adda bir proje yok"
+
+msgid "Welcome! What is your first film?"
+msgstr "Hoş geldiniz! İlk filminiz ne olacak?"
+
+msgid "Wide"
+msgstr "Geniş"
+
+msgid "Computer and TV"
+msgstr "Bilgisayar ve TV"
+
+msgid "Posts"
+msgstr "Gönderiler"
+
+msgid "Cinema"
+msgstr "Sinema"
+
+msgid "Extra wide"
+msgstr "Ekstra geniş"
+
+msgid "OSS with DMA access"
+msgstr "DMA erişimli OSS"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Üste Yerleştir"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Sona Ekle"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Oynatma kafasının altında değiştirilecek klip yok"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Yeni klip, değiştirilecek klipten kısa"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Klip zaman çizelgesine konamadı"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Önce medya havuzundan bir klip seçin"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Sayfa: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Düğüm Ekle"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Düğümü kapat veya aç"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Tüm düğümleri kapat veya aç"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Saniyedeki Kare"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Video Codec'i"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bit"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Ses Codec'i"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Zaman Çizelgesinde"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Sabitlenen Klasörler"
+
+msgid "Do Not Keep at Hand"
+msgstr "Sabitlemeyi Kaldır"
+
+msgid "Add to Media Pool"
+msgstr "Medya Havuzuna Ekle"
+
+msgid "Keep Folder at Hand"
+msgstr "Klasörü El Altında Tut"
+
+msgid "No films, sounds or pictures here"
+msgstr "Burada film, ses veya resim yok"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Renk düğümünü değiştir"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Renk düğümü ekle"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Renk düğümünü değiştir"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Tüm renk düğümlerini sıfırla"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Pencere yalnızca ileri oynayan bir filmde takip edebilir"
+
+msgid "The film could not be read"
+msgstr "Film okunamadı"
+
+msgid "What the window follows was lost"
+msgstr "Pencere takip ettiği şeyi kaybetti"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Renk düzenlemesini uygula"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Tona Karşı Ton"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Tona Karşı Doygunluk"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Tona Karşı Parlaklık"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Parlaklığa Karşı Doygunluk"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Doygunluğa Karşı Doygunluk"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Renk Seç"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Seçimi Göster"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Parlaklık"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Renk Seçici"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Akıllı Kadraj"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Yüzü Takip Et"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Temiz Ses"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Gürültüsüz"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Eşit Ses Yüksekliği"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Parlak"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dinamik"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Kompresör"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Telafi Kazancı"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Gürültü Kapısı"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Hareket"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Tempo"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "İkinci Renk"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Kişinin Arkasında"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Başlığın metni"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Başlığı değiştir"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Kadraj yalnızca ileri oynayan bir filmde yüzü takip edebilir"
+
+msgid "Follow the face"
+msgstr "Kadraj yüzü izlesin"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Sesi değiştir"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Yüzler aranıyor: %%1"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Karışım modunu değiştir"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Renk Yakma"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Renk Soldurma"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Yumuşak Işık"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Sert Işık"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Dışlama"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB Parade"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT dosyası bulunamadı: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Kapat"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Aç"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "LUT'u Kaldır"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Tümünü Sıfırla"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Düğümler"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Renk vermek için oynatma kafasını bir klibin üzerine getirin"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Bir tekerleği veya eğriyi oynatın: ilk düğüm kendiliğinden belirir"
+
+msgid "Remove Keyframe"
+msgstr "Anahtar Kareyi Kaldır"
+
+msgid "Add Keyframe"
+msgstr "Anahtar Kare Ekle"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Geriye Doğru İzle"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "İzlemeyi Durdur"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "İleriye Doğru İzle"
+
+msgid "First put a window on what is to be followed"
+msgstr "Önce takip edilecek şeyin üzerine bir pencere koyun"
+
+msgid "Remove All Keyframes"
+msgstr "Tüm Anahtar Kareleri Kaldır"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "İzlemeyi Temizle"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Bu Klibin Rengini Uygula"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Sinema"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Sıcak Akşam"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Soğuk Gece"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Solmuş Film"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Gümüş"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Siyah Beyaz"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Gül"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Orman"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Eski Fotoğraf"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Temiz Cilt"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Bu bir renk tablosu değil: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "LUT Dosyaları Ekle"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Renk tabloları"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Bu görüntüyü rengiyle birlikte sakla"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Çift tıklama rengi uygular"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Rengi Uygula"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Düğümlere Ekle"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Sabit Kareyi Sil"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Görünümler"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Sabit Kareler"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr ".cube dosyalarını buraya bırakın veya yukarıdaki artıya basın"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Yukarıdaki kamera görüntüyü rengiyle birlikte saklar"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Başlıklar"
+
+msgid "No face was found in the clip"
+msgstr "Klipte hiç yüz bulunamadı"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Yükseliş"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Ferah"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Çubuk"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Levhalar"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Zıplayan"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Yarımlar"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Glitch"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Işıltı"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Dolgu"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Dalga"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Darbe"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Kapanış Jeneriği"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Cam"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Başlık ekle"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Başlıklar"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Alt Bantlar"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Parlak"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Filmin Sonu"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Başlığınız"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "İkinci satır"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Yöneten\nAdınız\n\nMüzik\nAdınız\n\nİzlediğiniz için teşekkürler"
+
+msgid "Timeline View Options"
+msgstr "Zaman Çizelgesi Görünüm Seçenekleri"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Kırpma"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Jilet"
+
+msgid "Jump to Start"
+msgstr "Başa Git"
+
+msgid "Play Reverse"
+msgstr "Tersten Oynat"
+
+msgid "Jump to End"
+msgstr "Sona Git"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Sıcaklık"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Renk Tonu"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Pivot"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Orta Ayrıntı"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Renk Artırma"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Gölgeler"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Parlak Alanlar"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Parlaklık Karışımı"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Eğriler, Anahtar, Pencere"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galeri"
+
+msgid "Audio Waveforms"
+msgstr "Ses Dalga Biçimleri"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Ses %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Görüntünün alttaki izlerin üzerine nasıl bindiği. Denetçide değiştirilir."
+
+msgid "Bring Back Color"
+msgstr "Rengi Geri Getir"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Siyah beyaz filmi renklendirir: sinir ağı cildin, gökyüzünün, çimenin ve ahşabın rengini bilir."
+
+msgid "Steadiness"
+msgstr "Renk Kararlılığı"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Yalnızca belli bir mesafeden yakın olanı tutar veya mesafe haritasını gösterir."
+
+msgid "Only what is near,Map of distances"
+msgstr "Yalnızca yakın olan,Mesafe haritası"
+
+msgid "Result"
+msgstr "Sonuç"
+
+msgid "Nearness"
+msgstr "Yakınlık"
+
+msgid "Hide Faces"
+msgstr "Yüzleri Gizle"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Yüzleri bulur ve hareket ederken onları kapatır."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Bulanık,Mozaik,Siyah"
+
+msgid "Cover"
+msgstr "Neyle kapatılsın"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Herkes,Ana kişi dışında herkes,Yalnızca ana kişi"
+
+msgid "Whose"
+msgstr "Kimin yüzü"
+
+msgid "Color in Focus"
+msgstr "Odakta Renk"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Yalnızca odakta olan rengini ve ışığını korur."
+
+msgid "What stands at the point,A distance"
+msgstr "Noktada duran şey,Bir mesafe"
+
+msgid "Focus On"
+msgstr "Odaklanılan"
+
+msgid "Point X"
+msgstr "X Noktası"
+
+msgid "Point Y"
+msgstr "Y Noktası"
+
+msgid "Depth in Focus"
+msgstr "Alan Derinliği"
+
+msgid "Fog"
+msgstr "Sis"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Görüntüye sis ekler: bir şey ne kadar uzaksa o kadar az görünür."
+
+msgid "Density"
+msgstr "Yoğunluk"
+
+msgid "Clear Near the Camera"
+msgstr "Kameraya Yakın Yer Net"
+
+msgid "Color Node"
+msgstr "Renk Düğümü"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Renk sayfasının bir düğümü: tekerlekler, eğriler, renk seçici ve pencere. O sayfada değiştirilir."
+
+msgid "Grade"
+msgstr "Renk Düzeltme"
+
+msgid "Lens Blur"
+msgstr "Mercek Bulanıklığı"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Odaktan yakın veya uzak olanı pahalı bir mercek gibi bulanıklaştırır. Mesafeleri bir sinir ağı bulur."
+
+msgid "Light in the Dark"
+msgstr "Karanlıkta Işık"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Karanlık bir filmin gölgelerini açar. Gökyüzü ve lambalar patlamaz, parazit artmaz."
+
+msgid "Deep Black"
+msgstr "Siyah Derinliği"
+
+msgid "Against Noise"
+msgstr "Parazite Karşı"
+
+msgid "Person and Background"
+msgstr "Kişi ve Arka Plan"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "İnsanları yeşil perde olmadan arka plandan ayırır. Arka plan kaldırılır, bulanıklaştırılır, renklendirilir veya değiştirilir."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Kaldır,Değiştir,Renk,Yalnızca arka planı tut"
+
+msgid "Blur of the Background"
+msgstr "Arka Plan Bulanıklığı"
+
+msgid "Light of the Background"
+msgstr "Arka Planın Işığı"
+
+msgid "Background without Color"
+msgstr "Renksiz Arka Plan"
+
+msgid "Hardness of the Edge"
+msgstr "Kenar Sertliği"
+
+msgid "Skin Retouch"
+msgstr "Cilt Rötuşu"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Yüz cildini pürüzsüz ve eşit, gözleri daha berrak yapar. Saç, dudak ve kaşlar keskin kalır."
+
+msgid "Pores"
+msgstr "Gözenekler"
+
+msgid "Even Tone"
+msgstr "Eşit Ton"
+
+msgid "Eyes"
+msgstr "Gözler"
+
+msgid "Equalizer and Dynamics"
+msgstr "Ekolayzır ve Dinamik"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Altı bantlı ekolayzır, kapı, kompresör ve sınırlayıcı. Denetçide değiştirilir."
+
+msgid "Moving Title"
+msgstr "Hareketli Başlık"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Gelen, hareket eden ve giden metin. Denetçide değiştirilir."
+
+msgid "Alone"
+msgstr "Görüntüsüz"
+
+msgid "Clear Voice"
+msgstr "Temiz Ses"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Konuşma sesini bırakır, çevresindeki gürültüyü alır: rüzgâr, trafik, vantilatör, kalabalık. Bunu bir sinir ağı yapar, film oynarken de."
+
+msgid "Without Noise"
+msgstr "Gürültüsüz"
+
+msgid "Even Loudness"
+msgstr "Eşit Ses Yüksekliği"
+
+msgid "Burn Away"
+msgstr "Yanarak Geçiş"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Görüntü yanıp gider ve sonrakini gösterir."
+
+msgid "Size of the Pieces"
+msgstr "Parçaların İnceliği"
+
+msgid "Depth Reveal"
+msgstr "Derinlikle Açılma"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Sonraki çekim en uzaktaki şeyden en yakındakine doğru parlayan bir kenarla gelir. Mesafeleri bir sinir ağı bulur."
+
+msgid "A flash of a camera."
+msgstr "Fotoğraf makinesi flaşı."
+
+msgid "Rack Focus"
+msgstr "Odak Kaydırma"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Odak, mercekte olduğu gibi bir çekimden sonrakine kaydırılır. Mesafeleri bir sinir ağı bulur."
+
+msgid "Light Leak"
+msgstr "Işık Sızması"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Kameraya sıcak bir ışık düşer ve ardında sonraki çekimi bırakır."
+
+msgid "Right,Left"
+msgstr "Sağa,Sola"
+
+msgid "Person Stays"
+msgstr "Kişi Kalır"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Önce kişinin çevresindeki mekân değişir; kişi en son gider. İnsanları bir sinir ağı bulur."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Renkler ayrışır ve sonraki çekimde yeniden birleşir."
+
+msgid "Glitch"
+msgstr "Parazit"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Sinyal bozulur ve sonraki çekimle geri gelir."
+
+msgid "Smooth Cut"
+msgstr "Yumuşak Kesme"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Birbirine benzeyen iki çekimi birleştirir: bir sinir ağı aralarında neyin hareket ettiğini bulur ve kesme yokmuş gibi birinden diğerine geçirir."
+
+msgid "Soft start and end"
+msgstr "Yumuşak başlangıç ve bitiş"
+
+msgid "Large,Usual,Small"
+msgstr "Büyük,Olağan,Küçük"
+
+msgid "Movements"
+msgstr "Hareketler"
+
+msgid "Fly Through"
+msgstr "İçinden Uçuş"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Kamera görüntünün içinden, yakındakilerin yanından geçerek sonraki çekime uçar. Mesafeleri bir sinir ağı bulur."
+
+msgid "Spin"
+msgstr "Dönüş"
+
+msgid "The camera turns over into the next shot."
+msgstr "Kamera dönerek sonraki çekime geçer."
+
+msgid "Whip Pan"
+msgstr "Kırbaç Pan"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Kamera yana savrulur ve sonraki çekime iner."
+
+msgid "Right,Left,Up,Down"
+msgstr "Sağa,Sola,Yukarı,Aşağı"
+
+msgid "Zoom Through"
+msgstr "İçinden Zoom"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Bir çekimden sonrakine hızlı zoom."
+
+msgid "In,Out"
+msgstr "İçeri,Dışarı"

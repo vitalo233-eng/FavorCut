@@ -9,6 +9,7 @@ pragma ComponentBehavior: Bound
 
 import QtQuick 2.15
 import QtQuick.Controls 2.15
+import QtQuick.Shapes
 
 import org.kde.ki18n
 
@@ -82,6 +83,90 @@ Rectangle {
             }
         }
     ]
+
+    readonly property var theme: K.UiUtils.theme
+
+    /// A sign drawn in one line, with a plate that comes under the pointer.
+    component HeadButton: Item {
+        id: head
+        property string path
+        property bool on: false
+        property color lit: trackHeadRoot.theme.accent
+        property color ink: on ? lit : headMouse.containsMouse ? trackHeadRoot.theme.text : trackHeadRoot.theme.dim
+        property real turn: 0
+        readonly property alias hovered: headMouse.containsMouse
+        signal clicked()
+        width: trackHeadRoot.collapsedHeight
+        height: trackHeadRoot.collapsedHeight
+        Behavior on ink { enabled: K.UiUtils.animations; ColorAnimation { duration: 140 } }
+        Rectangle {
+            anchors.fill: parent
+            anchors.margins: 2
+            radius: 6
+            color: head.on ? Qt.rgba(head.lit.r, head.lit.g, head.lit.b, 0.16) : trackHeadRoot.theme.hover
+            opacity: head.on || headMouse.containsMouse ? 1 : 0
+            Behavior on opacity { enabled: K.UiUtils.animations; NumberAnimation { duration: 140 } }
+        }
+        Shape {
+            width: 16
+            height: 16
+            anchors.centerIn: parent
+            rotation: head.turn
+            scale: (headMouse.pressed ? 0.84 : 1) * Math.min(1.15, head.width / 22)
+            preferredRendererType: Shape.CurveRenderer
+            Behavior on rotation { enabled: K.UiUtils.animations; NumberAnimation { duration: 180; easing.type: Easing.OutCubic } }
+            Behavior on scale { enabled: K.UiUtils.animations; NumberAnimation { duration: 90 } }
+            ShapePath {
+                strokeColor: head.ink
+                strokeWidth: 1.4
+                fillColor: "transparent"
+                capStyle: ShapePath.RoundCap
+                joinStyle: ShapePath.RoundJoin
+                PathSvg { path: head.path }
+            }
+        }
+        MouseArea {
+            id: headMouse
+            anchors.fill: parent
+            hoverEnabled: true
+            onClicked: head.clicked()
+        }
+    }
+
+    Rectangle {
+        // The light at the edge of the track that is worked on
+        id: edge
+        width: 2.5
+        radius: 1.25
+        height: trackHeadRoot.current ? parent.height - 8 : 0
+        anchors.right: parent.right
+        anchors.rightMargin: 1
+        anchors.verticalCenter: parent.verticalCenter
+        color: trackHeadRoot.theme.accent
+        Behavior on height { enabled: K.UiUtils.animations; NumberAnimation { duration: 200; easing.type: Easing.OutCubic } }
+        Rectangle {
+            anchors.right: parent.left
+            height: parent.height
+            width: 26
+            gradient: Gradient {
+                orientation: Gradient.Horizontal
+                GradientStop { position: 0; color: "transparent" }
+                GradientStop { position: 1; color: Qt.rgba(edge.color.r, edge.color.g, edge.color.b, 0.22) }
+            }
+        }
+    }
+
+    K.TrackLevel {
+        // Seen when the head is wide and tall enough to keep it apart from the buttons
+        z: 2
+        trackId: trackHeadRoot.trackId
+        visible: trackHeadRoot.isAudio && !trackHeadRoot.isDisabled && !trackHeadRoot.showAudioRecord && trackHeadRoot.width > 100
+        width: 7
+        height: parent.height - 8
+        anchors.verticalCenter: parent.verticalCenter
+        anchors.right: parent.right
+        anchors.rightMargin: 6
+    }
 
     MouseArea {
         id: headerMouseArea
@@ -217,11 +302,11 @@ Rectangle {
         anchors.leftMargin: trackTarget.width
         anchors.topMargin: 0
 
-        ToolButton {
+        HeadButton {
             id: expandButton
-            focusPolicy: Qt.NoFocus
             property int modifier: 0
-            icon.name: trackHeadRoot.collapsed ? "go-next" : "go-down"
+            path: "M4.5 6.2 L8 9.8 L11.5 6.2"
+            turn: trackHeadRoot.collapsed ? -90 : 0
             onClicked: {
                 if (modifier & Qt.ShiftModifier) {
                     // Collapse / expand all tracks
@@ -256,8 +341,6 @@ Rectangle {
                 }
             }
             anchors.left: parent.left
-            width: trackHeadRoot.collapsedHeight
-            height: trackHeadRoot.collapsedHeight
             ToolTip {
                 visible: expandButton.hovered
                 font: K.UiUtils.smallestReadableFont
@@ -273,7 +356,11 @@ Rectangle {
             color: activePalette.text
             background: Rectangle {
                 color: trackLed.bgColor
-                radius: 4
+                radius: 6
+                gradient: Gradient {
+                    GradientStop { position: 0; color: Qt.lighter(trackLed.bgColor, 1.18) }
+                    GradientStop { position: 1; color: trackLed.bgColor }
+                }
             }
             width: trackHeadRoot.trackTagWidth
             height: trackHeadRoot.collapsedHeight - 2
@@ -300,7 +387,7 @@ Rectangle {
                     name: 'locked'
                     when: trackHeadRoot.isLocked
                     PropertyChanges {
-                        trackLed.bgColor: 'red'
+                        trackLed.bgColor: "#8C3A40"
                     }
                 },
                 State {
@@ -361,36 +448,36 @@ Rectangle {
         Row {
             id: buttonsRow
             width: childrenRect.width
-            x: Math.max(2 * trackHeadRoot.collapsedHeight + 2, parent.width - width - 4)
+            x: Math.max(2 * trackHeadRoot.collapsedHeight + 2, parent.width - width - 15)
             spacing: 0
-            ToolButton {
+            HeadButton {
                 id: effectButton
-                focusPolicy: Qt.NoFocus
-                icon.name: "tools-wizard"
-                enabled: trackHeadRoot.effectNames != ''
-                checkable: true
-                checked: enabled && trackHeadRoot.isStackEnabled
+                visible: trackHeadRoot.effectNames != ''
+                path: "M3 13 L9.5 6.5 M11.5 2.5 V5.5 M10 4 H13 M13 8 V10 M12 9 H14 M6 3 V5 M5 4 H7"
+                on: trackHeadRoot.isStackEnabled
+                lit: trackHeadRoot.theme.accent
                 onClicked: {
                     trackHeadRoot.timeline.showTrackAsset(trackHeadRoot.trackId)
                     trackHeadRoot.controller.setTrackStackEnabled(trackHeadRoot.trackId, !trackHeadRoot.isStackEnabled)
                 }
-                width: trackHeadRoot.collapsedHeight
-                height: trackHeadRoot.collapsedHeight
                 ToolTip {
                     visible: effectButton.hovered
                     font: K.UiUtils.smallestReadableFont
-                    text: enabled ? (trackHeadRoot.isStackEnabled ? KI18n.i18n("Disable track effects"): KI18n.i18n("Enable track effects"))
+                    text: effectButton.enabled ? (trackHeadRoot.isStackEnabled ? KI18n.i18n("Disable track effects"): KI18n.i18n("Enable track effects"))
                                   : KI18n.i18n("Toggle track effects");
                 }
             }
-            ToolButton {
+            HeadButton {
                 id: muteButton
                 property int modifier: 0
-                focusPolicy: Qt.NoFocus
-                icon.name: trackHeadRoot.isAudio ? (trackHeadRoot.isDisabled ? "audio-off" : "audio-volume-high")
-                                   : (trackHeadRoot.isDisabled ? "kdenlive-hide-video" : "kdenlive-show-video")
-                width: trackHeadRoot.collapsedHeight
-                height: trackHeadRoot.collapsedHeight
+                // An eye, or a loudspeaker; crossed out in red while the track is off
+                path: trackHeadRoot.isAudio
+                    ? (trackHeadRoot.isDisabled ? "M3 6.2 H5.2 L8.4 3.4 V12.6 L5.2 9.8 H3 Z M11 6.4 L14 9.6 M14 6.4 L11 9.6"
+                                                : "M3 6.2 H5.2 L8.4 3.4 V12.6 L5.2 9.8 H3 Z M10.6 6 Q12 8 10.6 10 M12.6 4.4 Q15 8 12.6 11.6")
+                    : (trackHeadRoot.isDisabled ? "M1.8 8 Q8 1.6 14.2 8 Q8 14.4 1.8 8 Z M3 13.4 L13 2.6"
+                                                : "M1.8 8 Q8 1.6 14.2 8 Q8 14.4 1.8 8 Z M6 8 A2 2 0 1 0 10 8 A2 2 0 1 0 6 8")
+                on: trackHeadRoot.isDisabled
+                lit: "#F87171"
                 onClicked: trackHeadRoot.timeline.hideTrack(trackHeadRoot.trackId, trackHeadRoot.isDisabled, modifier & Qt.ShiftModifier)
                 MouseArea {
                     // Used to pass modifier state to expand button
@@ -416,12 +503,12 @@ Rectangle {
                 }
             }
 
-            ToolButton {
+            HeadButton {
                 id: lockButton
-                width: trackHeadRoot.collapsedHeight
-                height: trackHeadRoot.collapsedHeight
-                focusPolicy: Qt.NoFocus
-                icon.name: trackHeadRoot.isLocked ? "lock" : "unlock"
+                path: trackHeadRoot.isLocked ? "M4 7.4 H12 V13 H4 Z M5.4 7.4 V5.4 A2.6 2.6 0 0 1 10.6 5.4 V7.4"
+                                             : "M4 7.4 H12 V13 H4 Z M5.4 7.4 V5 A2.6 2.6 0 0 1 10.4 4"
+                on: trackHeadRoot.isLocked
+                lit: "#FBBF24"
                 onClicked: trackHeadRoot.controller.setTrackLockedState(trackHeadRoot.trackId, !trackHeadRoot.isLocked)
                 ToolTip {
                     visible: lockButton.hovered
@@ -500,9 +587,13 @@ Rectangle {
                 }
                 Label {
                     id: placeHolder
-                    visible: trackHeadRoot.trackName == '' && (trackNameMouseArea.containsMouse || headerMouseArea.containsMouse)
+                    visible: trackHeadRoot.trackName == ''
                     enabled: false
-                    text: KI18n.i18n("Edit track name")
+                    opacity: trackNameMouseArea.containsMouse ? 1 : 0.55
+                    Behavior on opacity { enabled: K.UiUtils.animations; NumberAnimation { duration: 140 } }
+                    text: trackNameMouseArea.containsMouse ? KI18n.i18n("Edit track name")
+                        : trackHeadRoot.isAudio ? KI18n.i18nc("name of a track, %1 is its number", "Audio %1", trackHeadRoot.trackTag.substring(1))
+                                                : KI18n.i18nc("name of a track, %1 is its number", "Video %1", trackHeadRoot.trackTag.substring(1))
                     anchors.verticalCenter: parent.verticalCenter
                     anchors.left: parent.left
                     anchors.leftMargin: 4

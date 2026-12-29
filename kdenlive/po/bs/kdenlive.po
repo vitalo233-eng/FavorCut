@@ -21576,9 +21576,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr ":"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -44649,6 +44646,54 @@ msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatski"
 
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Rezolucija"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Trajanje"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Opseg boja"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanali"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Datoteka"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Podešen"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Invertuj"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Resetuj"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Širina"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Visina"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Mekoća"
+
 msgctxt "processor cores"
 msgid "Custom"
 msgstr "Podešen"
@@ -44668,6 +44713,70 @@ msgstr "Obrni"
 msgctxt "inspector"
 msgid "Clean Up"
 msgstr "Očisti"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Naslov"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Veličina"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Poravnanje"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Boja"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Sjenka"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Dodaj"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Valni oblik"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorskopija"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Resetuj"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Naslov"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Dodaj prelaz"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Pomak"
 
 msgctxt "page"
 msgid "Edit"

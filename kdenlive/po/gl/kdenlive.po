@@ -22722,11 +22722,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "E"
 
-# well-spelled: Vm
-# R significa Red
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "Vm"
@@ -45066,6 +45061,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "Todos os proxectos"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automático"
@@ -45077,6 +45076,94 @@ msgstr "Fixada"
 msgctxt "quality"
 msgid "High"
 msgstr "Alta"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Inserir"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Sobrescribir"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Resolución"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Duración"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Espazo de cores"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Canles"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Tamaño do ficheiro"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Ficheiro"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Subir"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Personalizado"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Inverter"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Reiniciar"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Ton"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Saturación"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Anchura"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Altura"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertical"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Suavidade"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Curvas"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Xanela"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -45118,9 +45205,117 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ecualizador"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Predefinicións"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Limitador"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Título"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Tamaño"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Aliñar"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Esquerda"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Central"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Dereita"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Cor"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Sombra"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Capa"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Engadir"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Outra"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Forma da onda"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vectorscopio"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histograma"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Reiniciar"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Eliminar"
+
 msgctxt "panel"
 msgid "Scopes"
 msgstr "Ámbitos"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "Vm"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Silenciar"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Bordo"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Título"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Engadir unha transición"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Contraste"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -45134,6 +45329,18 @@ msgctxt "color wheel"
 msgid "Gain"
 msgstr "Ganancia"
 
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Desprazamento"
+
 msgctxt "page"
 msgid "Edit"
 msgstr "Editar"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Fragmentos"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Fragmentos"

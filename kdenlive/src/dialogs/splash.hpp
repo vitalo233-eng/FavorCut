@@ -23,6 +23,7 @@ public:
     bool wasUpgraded() const;
     bool hasEventLoop() const;
     void setReady();
+    QObject *root() const { return m_rootObject; }
 
 private:
     QQmlApplicationEngine *m_engine;

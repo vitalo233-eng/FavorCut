@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_way" id="favor_personlast" type="videotransition">
+    <name>Person Stays</name>
+    <description>The place changes around the person first; the person goes last. People are found by a neural network.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="kind" min="6" max="6" default="6"/>
+    <parameter type="list" name="angle" default="0" paramlist="0;180">
+        <paramlistdisplay>Right,Left</paramlistdisplay>
+        <name>Direction</name>
+    </parameter>
+    <parameter type="constant" name="amount" max="100" min="0" default="60" suffix="%">
+        <name>Strength</name>
+    </parameter>
+</transition>

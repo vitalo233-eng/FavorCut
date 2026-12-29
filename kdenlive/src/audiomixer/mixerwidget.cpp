@@ -4,6 +4,14 @@
 */
 
 #include "mixerwidget.hpp"
+#include "effects/effectsrepository.hpp"
+#include "effects/effectstack/model/effectitemmodel.hpp"
+#include "effects/effectstack/model/effectstackmodel.hpp"
+#include "favor/inspector.h"
+#include "favor/strip.h"
+#include "mainwindow.h"
+#include "timeline2/model/timelineitemmodel.hpp"
+#include "timeline2/view/timelinewidget.h"
 
 #include "audiomixer/audiolevels/audiolevelwidget.hpp"
 #include "audioslider.hpp"
@@ -90,8 +98,7 @@ void MixerWidget::buildUI(Mlt::Tractor *service, const QString &trackName)
     setupConnections();
 
     setSizePolicy(QSizePolicy::MinimumExpanding, QSizePolicy::Preferred);
-    setMinimumWidth(3 * m_muteButton->sizeHint().width());
-    setMaximumWidth(qMax(minimumWidth(), m_audioMeterWidget->maximumWidth() + m_volumeSlider->width() + 1));
+    setFixedWidth(m_strip->sizeHint().width());
     updateGeometry();
 
     QPalette pal = palette();
@@ -313,53 +320,62 @@ void MixerWidget::setupFilters(Mlt::Tractor *service)
 
 void MixerWidget::setupLayouts()
 {
-    auto *lay = new QVBoxLayout;
-    setContentsMargins(0, 0, 0, 0);
+    auto *lay = new QVBoxLayout(this);
     lay->setContentsMargins(0, 0, 0, 0);
-    lay->addWidget(m_trackLabel);
-
-    auto *buttonslay = new QHBoxLayout;
-    buttonslay->setSpacing(0);
-    buttonslay->setContentsMargins(0, 0, 0, 0);
-    if (m_collapse) {
-        buttonslay->addWidget(m_collapse);
+    // Values, their limits and what they do to the sound stay in the widgets made above.
+    for (QWidget *w : findChildren<QWidget *>(Qt::FindDirectChildrenOnly)) {
+        w->hide();
     }
-    buttonslay->addWidget(m_muteButton);
+    MixStrip::Hands h;
+    h.gain = [this]() { return m_volumeSpin->value(); };
+    h.setGain = [this](double v) { m_volumeSpin->setValue(v); };
+    if (m_balanceSpin) {
+        h.pan = [this]() { return double(m_balanceSpin->value()); };
+        h.setPan = [this](double v) { m_balanceSpin->setValue(int(v)); };
+    }
+    h.muted = [this]() { return m_muteAction->isActive(); };
+    h.mute = [this]() { m_muteAction->trigger(); };
     if (m_solo) {
-        buttonslay->addWidget(m_solo);
+        h.solo = [this]() { return m_solo->isChecked(); };
+        h.listen = [this]() { m_solo->toggle(); };
+        h.armed = [this]() { return m_monitor->isChecked(); };
+        h.arm = [this]() { m_monitor->toggle(); };
     }
-    if (m_monitor) {
-        buttonslay->addWidget(m_monitor);
-    }
-    buttonslay->addWidget(m_showEffects);
-    lay->addLayout(buttonslay);
-
-    if (m_balanceSlider) {
-        auto *balancelay = new QGridLayout;
-        balancelay->addWidget(m_balanceSlider, 0, 0, 1, 3);
-        balancelay->addWidget(m_balanceLabelLeft, 1, 0, 1, 1);
-        balancelay->addWidget(m_balanceSpin, 1, 1, 1, 1);
-        balancelay->addWidget(m_balanceLabelRight, 1, 2, 1, 1);
-        lay->addLayout(balancelay);
-    }
-
-    auto *hlay = new QHBoxLayout;
-    hlay->setContentsMargins(0, 0, 0, 0);
-    hlay->addWidget(m_audioMeterWidget.get(), 1);
-    hlay->addWidget(m_volumeSlider, 0);
-    hlay->setSpacing(1);
-    lay->addLayout(hlay, 1);
-
-    // Add a horizontal layout for label + spinner, centered
-    auto *volSpinLay = new QHBoxLayout;
-    volSpinLay->setContentsMargins(0, 0, 0, 0);
-    volSpinLay->setSpacing(4);
-    volSpinLay->addStretch();
-    volSpinLay->addWidget(m_volumeSpin);
-    volSpinLay->addWidget(m_dbLabel);
-    volSpinLay->addStretch();
-    lay->addLayout(volSpinLay, 0);
-    setLayout(lay);
+    h.effects = [this]() { m_showEffects->click(); };
+    h.sound = [this]() {
+        TimelineWidget *t = pCore->window() ? pCore->window()->getCurrentTimeline() : nullptr;
+        const auto model = t ? t->model() : nullptr;
+        if (!model || (m_tid > -1 && !model->isTrack(m_tid))) {
+            return favor::sound::Sound();
+        }
+        return Inspector::soundOf(m_tid > -1 ? model->getTrackEffectStackModel(m_tid) : model->getMasterEffectStackModel());
+    };
+    h.tune = [this]() {
+        m_showEffects->click();
+        if (auto *in = pCore->window()->findChild<Inspector *>()) {
+            // The panel opens the track by a message of its own.
+            QTimer::singleShot(60, in, [in]() { in->setTab(Inspector::Audio); });
+        }
+    };
+    h.chain = [this]() {
+        QStringList names;
+        TimelineWidget *t = pCore->window() ? pCore->window()->getCurrentTimeline() : nullptr;
+        const auto model = t ? t->model() : nullptr;
+        if (!model || (m_tid > -1 && !model->isTrack(m_tid))) {
+            return names;
+        }
+        const auto stack = m_tid > -1 ? model->getTrackEffectStackModel(m_tid) : model->getMasterEffectStackModel();
+        for (int i = 0; stack && i < stack->rowCount(); ++i) {
+            const auto one = std::dynamic_pointer_cast<EffectItemModel>(stack->getEffectStackRow(i));
+            if (one && !one->isBuiltIn()) {
+                names << EffectsRepository::get()->getName(one->getAssetId());
+            }
+        }
+        return names;
+    };
+    m_strip = new MixStrip(m_trackTag, m_tid == -1, h, this);
+    m_strip->setName(m_name);
+    lay->addWidget(m_strip);
 }
 
 void MixerWidget::setupConnections()
@@ -481,6 +497,10 @@ void MixerWidget::setupConnections()
 
 void MixerWidget::setTrackName(const QString &name)
 {
+    m_name = name;
+    if (m_strip) {
+        m_strip->setName(name);
+    }
     // Show only tag on master or if name is empty
     if (name.isEmpty() || m_tid == -1) {
         m_trackLabel->setText(m_trackTag);
@@ -517,6 +537,9 @@ void MixerWidget::setMute(bool mute)
 
 void MixerWidget::updateTrackLabelStyle()
 {
+    if (m_strip) {
+        m_strip->setPercent(m_monitor && m_monitor->isChecked());
+    }
     QString style;
     bool isDarkTheme = palette().color(QPalette::Window).lightness() < palette().color(QPalette::WindowText).lightness();
     QColor borderColor = isDarkTheme ? palette().color(QPalette::Light).lighter(120) : palette().color(QPalette::Dark).darker(120);
@@ -549,6 +572,7 @@ void MixerWidget::updateTrackLabelStyle()
 void MixerWidget::reset()
 {
     m_audioMeterWidget->reset();
+    m_strip->setLevels({-100, -100});
 }
 
 bool MixerWidget::isMute() const
@@ -569,13 +593,13 @@ void MixerWidget::gotRecLevels(QVector<qreal> levels)
 {
     switch (levels.size()) {
     case 0:
-        m_audioMeterWidget->setAudioValues({-100, -100});
+        m_strip->setLevels({-100, -100});
         break;
     case 1:
-        m_audioMeterWidget->setAudioValues({levels[0]});
+        m_strip->setLevels({levels[0]});
         break;
     default:
-        m_audioMeterWidget->setAudioValues({levels[0], levels[1]});
+        m_strip->setLevels({levels[0], levels[1]});
         break;
     }
 }
@@ -655,13 +679,13 @@ void MixerWidget::connectMixer(bool doConnect)
     } else {
         disconnect(pCore.get(), &Core::audioLevelsAvailable, this, &MixerWidget::checkAudioValues);
     }
-    pauseMonitoring(!doConnect);
+    pauseMonitoring(false); // the heads of the tracks show it too
 }
 
 void MixerWidget::checkAudioValues(QMap<int, QVector<double>> levels)
 {
     if (levels.contains(m_tid)) {
-        m_audioMeterWidget->setAudioValues(levels.value(m_tid));
+        m_strip->setLevels(levels.value(m_tid));
     }
 }
 

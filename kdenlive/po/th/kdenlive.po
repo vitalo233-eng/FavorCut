@@ -5,11 +5,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Made from Kdenlive"
-msgstr "สร้างจาก Kdenlive"
-
 msgid "Favor Cut"
 msgstr "Favor Cut"
+
+msgid "Starting…"
+msgstr "กำลังเริ่ม…"
 
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut ขัดข้องเมื่อเริ่มครั้งล่าสุด"
@@ -17,74 +17,35 @@ msgstr "Favor Cut ขัดข้องเมื่อเริ่มครั�
 msgid "Reset Configuration"
 msgstr "รีเซ็ตการกำหนดค่า"
 
-msgid "Starting…"
-msgstr "กำลังเริ่ม…"
+msgid "What's New"
+msgstr "มีอะไรใหม่"
 
 msgid "Start Normally"
 msgstr "เริ่มตามปกติ"
 
-msgid "What's New"
-msgstr "มีอะไรใหม่"
-
 msgid "Continue"
 msgstr "ดำเนินการต่อ"
+
+msgid "Made from Kdenlive"
+msgstr "สร้างจาก Kdenlive"
 
 msgid "Open Project…"
 msgstr "เปิดโปรเจกต์…"
 
-msgid "Open Recent"
-msgstr "เปิดล่าสุด"
+msgid "Show on Startup"
+msgstr "แสดงเมื่อเริ่มโปรแกรม"
 
-msgid "Clear History of Recent Projects"
-msgstr "ล้างประวัติโปรเจกต์ล่าสุด"
+msgid "Search"
+msgstr "ค้นหา"
 
 msgid "Remove file from list"
 msgstr "นำไฟล์ออกจากรายการ"
 
-msgid "New Project…"
-msgstr "โปรเจกต์ใหม่…"
-
-msgid "New From Profile"
-msgstr "สร้างใหม่จากโปรไฟล์"
-
-msgid "Clear History of Recent Profiles"
-msgstr "ล้างประวัติโปรไฟล์ล่าสุด"
-
-msgid "Remove profile from list"
-msgstr "นำโปรไฟล์ออกจากรายการ"
-
-msgid "Show on Startup"
-msgstr "แสดงเมื่อเริ่มโปรแกรม"
-
-msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr "Favor Cut ขัดข้องเมื่อเริ่มครั้งล่าสุด ต้องการรีเซ็ตการกำหนดค่าแล้วเริ่มใหม่หรือไม่?"
-
-msgid "Reset"
-msgstr "รีเซ็ต"
-
-msgid "Help us make Favor Cut even better"
-msgstr "ช่วยเราทำให้ Favor Cut ดียิ่งขึ้น"
-
-msgid "Contribute…"
-msgstr "มีส่วนร่วม…"
-
-msgid "Donate…"
-msgstr "บริจาค…"
-
-msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>ยินดีต้อนรับสู่การตั้งค่าด่วนของ Favor Cut</h3>"
-
-msgid "Always Use Dark Color Theme"
-msgstr "ใช้ธีมสีเข้มเสมอ"
-
-msgid "<b>Default Project Profile</b>"
-msgstr "<b>โปรไฟล์โปรเจกต์เริ่มต้น</b>"
-
-msgid "Horizontal"
-msgstr "แนวนอน"
-
 msgid "Vertical"
 msgstr "แนวตั้ง"
+
+msgid "Phone"
+msgstr "โทรศัพท์"
 
 msgid "Resolution"
 msgstr "ความละเอียด"
@@ -92,23 +53,20 @@ msgstr "ความละเอียด"
 msgid "Frame Rate"
 msgstr "อัตราเฟรม"
 
-msgid "Interlaced"
-msgstr "อินเทอร์เลซ"
-
-msgid "Video Tracks"
-msgstr "แทร็กวิดีโอ"
-
-msgid "Audio Tracks"
-msgstr "แทร็กเสียง"
-
-msgid "This can always be changed later in the Settings."
-msgstr "เปลี่ยนได้ทุกเมื่อในการตั้งค่าภายหลัง"
-
-msgid "Check Online Documentation"
-msgstr "ดูเอกสารออนไลน์"
+msgid "All Settings…"
+msgstr "การตั้งค่าทั้งหมด…"
 
 msgid "Start Editing"
 msgstr "เริ่มตัดต่อ"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut ขัดข้องเมื่อเริ่มครั้งล่าสุด ต้องการรีเซ็ตการกำหนดค่าแล้วเริ่มใหม่หรือไม่?"
+
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgid "Close"
+msgstr "ปิด"
 
 msgctxt "settings"
 msgid "Hardware"
@@ -122,6 +80,16 @@ msgstr "อัตโนมัติ"
 
 msgid "Default"
 msgstr "ค่าเริ่มต้น"
+
+msgid "Neural"
+msgstr "นิวรัล"
+
+msgid "Utilities"
+msgstr "ยูทิลิตี"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "ไม่พบสิ่งใด"
 
 msgid "Play"
 msgstr "เล่น"
@@ -199,9 +167,6 @@ msgstr "ตัวเข้ารหัส"
 msgid "What to Export"
 msgstr "สิ่งที่จะส่งออก"
 
-msgid "All Settings…"
-msgstr "การตั้งค่าทั้งหมด…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "สร้างไฟล์ชนิดนี้ที่นี่ไม่ได้: ไม่มีตัวเข้ารหัส"
 
@@ -224,6 +189,87 @@ msgstr "ปานกลาง"
 msgctxt "quality"
 msgid "Small File"
 msgstr "ไฟล์ขนาดเล็ก"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "แทนที่"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "ความละเอียด"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "ระยะเวลา"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "ไฟล์"
+
+msgid "Effects"
+msgstr "เอฟเฟกต์"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "โฟลเดอร์หลัก"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "วิดีโอ"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "รูปภาพ"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "เพลง"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "เดสก์ท็อป"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "ดิสก์"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "กลับ"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "กำหนดเอง"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "ความกว้าง"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "แนวนอน"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "แนวตั้ง"
+
+msgid "Rotation"
+msgstr "การหมุน"
+
+msgid "Opacity"
+msgstr "ความทึบ"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "หน้าต่าง"
 
 msgctxt "settings"
 msgid "Processor"
@@ -288,14 +334,14 @@ msgstr "การ์ดแยก · หน่วยความจำของ�
 
 msgctxt "graphics card"
 msgid "Built into the processor"
-msgstr "อยู่ในตัวประมวลผล"
+msgstr "ในตัวโปรเซสเซอร์"
 
 msgid "%1 · takes neural effects, the graphics cards stay free"
 msgstr "%1 · รับงานเอฟเฟกต์นิวรัล การ์ดจอจึงยังว่าง"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "ซูเปอร์สเกลจาก 360p เป็น 1440p: %1 เฟรมต่อวินาที · รับงาน %2%"
+msgstr "Super Scale จาก 360p เป็น 1440p: %1 เฟรมต่อวินาที · ใช้กำลังงาน %2%"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -408,12 +454,16 @@ msgctxt "inspector"
 msgid "Clean Up"
 msgstr "ลดนอยส์และปรับแต่ง"
 
-msgid "Volume"
-msgstr "ระดับเสียง"
-
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "มิลลิวินาที"
+
+msgid "Volume"
+msgstr "ระดับเสียง"
 
 msgctxt "inspector"
 msgid "Pan"
@@ -421,6 +471,77 @@ msgstr "แพน"
 
 msgid "Left / Right"
 msgstr "ซ้าย / ขวา"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "อีควอไลเซอร์"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "พรีเซ็ต"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "เสียงพูด"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "โทนอุ่น"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "โทรศัพท์"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "รุ่นที่วางจำหน่าย"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "ชื่อเรื่อง"
+
+msgid "Font"
+msgstr "แบบอักษร"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "ขนาด"
+
+msgctxt "align"
+msgid "Left"
+msgstr "ซ้าย"
+
+msgctxt "align"
+msgid "Center"
+msgstr "ตรงกลาง"
+
+msgctxt "align"
+msgid "Right"
+msgstr "ขวา"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "สี"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "ปกติ"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "หน้าจอ"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "เพิ่ม"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "โอเวอร์เลย์"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "อื่นๆ"
 
 msgid "Select a clip to change it"
 msgstr "เลือกคลิปเพื่อปรับแต่ง"
@@ -431,8 +552,29 @@ msgstr "วิดีโอ"
 msgid "Audio"
 msgstr "เสียง"
 
-msgid "Effects"
-msgstr "เอฟเฟกต์"
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "ฮิสโตแกรม"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "เปลี่ยนชื่อ…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "รีเซ็ต"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "ลบ"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "สีสด"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "แสดงในโฟลเดอร์"
 
 msgctxt "page"
 msgid "Media"
@@ -459,6 +601,31 @@ msgstr "ส่งออก"
 
 msgid "Untitled"
 msgstr "ไม่มีชื่อ"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "ปิดเสียง"
+
+msgid "dB"
+msgstr "dB"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "นุ่ม"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "การพิมพ์"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "ชื่อเรื่อง"
+
+msgid "Stop"
+msgstr "หยุด"
+
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -539,14 +706,47 @@ msgstr "ต้นทาง"
 msgid "Save zone"
 msgstr "บันทึกโซน"
 
-msgid "Neural"
-msgstr "นิวรัล"
+msgid "Minimize"
+msgstr "ย่อ"
+
+msgid "Unmute"
+msgstr "เปิดเสียง"
+
+msgid "Mute"
+msgstr "ปิดเสียง"
+
+msgid "Show"
+msgstr "แสดง"
+
+msgid "Hide"
+msgstr "ซ่อน"
+
+msgid "Strength"
+msgstr "ความแรง"
+
+msgid "Warmth"
+msgstr "ความอบอุ่น"
+
+msgid "Size"
+msgstr "ขนาด"
 
 msgid "Smooth Motion"
 msgstr "เคลื่อนไหวลื่นไหล"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "ใช้โครงข่ายประสาทเทียมวาดเฟรมที่ขาดหายไปของคลิปที่ทำให้ช้าลงหรือคลิปที่มีอัตราเฟรมต่ำ"
+
+msgid "Background"
+msgstr "พื้นหลัง"
+
+msgid "Light"
+msgstr "สว่าง"
+
+msgid "Sound"
+msgstr "เสียง"
+
+msgid "Title"
+msgstr "ชื่อเรื่อง"
 
 msgid "Super Scale"
 msgstr "ซูเปอร์สเกล"
@@ -562,3 +762,1039 @@ msgstr "ลดนอยส์และปรับแต่ง"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "อัตโนมัติ,เบา,เร็ว,ละเอียด"
+
+msgid "Glow"
+msgstr "แสงเรือง"
+
+msgid "Flash"
+msgstr "แฟลช"
+
+msgid "Prism"
+msgstr "ปริซึม"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut ได้รับการอัปเดตแล้ว"
+
+msgid "New Project"
+msgstr "โปรเจกต์ใหม่"
+
+msgid "Projects"
+msgstr "โปรเจกต์"
+
+msgid "The file is not there"
+msgstr "ไม่มีไฟล์อยู่ที่นั่น"
+
+msgid "No project with such a name"
+msgstr "ไม่มีโปรเจกต์ชื่อนี้"
+
+msgid "Welcome! What is your first film?"
+msgstr "ยินดีต้อนรับ! หนังเรื่องแรกของคุณคืออะไร?"
+
+msgid "Wide"
+msgstr "กว้าง"
+
+msgid "Computer and TV"
+msgstr "คอมพิวเตอร์และทีวี"
+
+msgid "Posts"
+msgstr "โพสต์"
+
+msgid "Cinema"
+msgstr "ภาพยนตร์"
+
+msgid "Extra wide"
+msgstr "กว้างพิเศษ"
+
+msgid "OSS with DMA access"
+msgstr "OSS แบบเข้าถึง DMA"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "โปรเจกต์ทั้งหมด"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "แทรก"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "เขียนทับ"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "วางไว้ด้านบน"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "ต่อท้าย"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "ไม่มีคลิปใต้หัวเล่นให้แทนที่"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "คลิปใหม่สั้นกว่าคลิปที่จะแทนที่"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "วางคลิปบนไทม์ไลน์ไม่ได้"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "เลือกคลิปในคลังสื่อก่อน"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "หน้า: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "เพิ่มโหนด"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "ปิดหรือเปิดโหนด"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "ปิดหรือเปิดโหนดทั้งหมด"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "เฟรมต่อวินาที"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "ตัวแปลงสัญญาณวิดีโอ"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 บิต"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "ปริภูมิสี"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "ตัวแปลงสัญญาณเสียง"
+
+msgid "Mono"
+msgstr "โมโน"
+
+msgid "Stereo"
+msgstr "สเตอริโอ"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "ช่องเสียง"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "ขนาดไฟล์"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "บนไทม์ไลน์"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "โฟลเดอร์ที่ปักไว้"
+
+msgid "Do Not Keep at Hand"
+msgstr "เลิกปักโฟลเดอร์"
+
+msgid "Add to Media Pool"
+msgstr "เพิ่มลงคลังสื่อ"
+
+msgid "Keep Folder at Hand"
+msgstr "ปักโฟลเดอร์ไว้ใกล้มือ"
+
+msgid "No films, sounds or pictures here"
+msgstr "ที่นี่ไม่มีวิดีโอ เสียง หรือรูปภาพ"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "ขึ้นหนึ่งระดับ"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "เปลี่ยนโหนดสี"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "เพิ่มโหนดสี"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "สลับโหนดสี"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "รีเซ็ตโหนดสีทั้งหมด"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "หน้าต่างจะติดตามได้เฉพาะในวิดีโอที่เล่นไปข้างหน้า"
+
+msgid "The film could not be read"
+msgstr "อ่านวิดีโอไม่ได้"
+
+msgid "What the window follows was lost"
+msgstr "หน้าต่างหลุดจากสิ่งที่ติดตาม"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "ใช้การเกรดสี"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Hue เทียบ Hue"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Hue เทียบ Sat"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Hue เทียบ Lum"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Lum เทียบ Sat"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Sat เทียบ Sat"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "ดูดสี"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "แสดงส่วนที่เลือก"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "กลับค่า"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "เฉดสี"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "ความอิ่มสี"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "ความสว่าง"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "ความสูง"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "ความนุ่ม"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "เส้นโค้ง"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "ตัวเลือกสี"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "เฟรมอัจฉริยะ"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "ติดตามใบหน้า"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "โหมดผสม"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "เสียงพูดชัด"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "ไร้เสียงรบกวน"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "ความดังสม่ำเสมอ"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "สดใส"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "ไดนามิก"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "คอมเพรสเซอร์"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "อัตราส่วน"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "แอตแทก"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "เกนชดเชย"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "นอยส์เกต"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "ลิมิตเตอร์"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "การเคลื่อนไหว"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "จังหวะ"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "ความหนา"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "จัดแนว"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "สีที่สอง"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "เงา"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "เลเยอร์"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "หลังบุคคล"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "ข้อความของไตเติล"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "เปลี่ยนไตเติล"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "เฟรมจะติดตามใบหน้าได้เฉพาะในวิดีโอที่เล่นไปข้างหน้า"
+
+msgid "Follow the face"
+msgstr "เฟรมตามใบหน้า"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "เปลี่ยนเสียง"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "กำลังค้นหาใบหน้า: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "เปลี่ยนโหมดผสม"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "ทำให้มืดลง"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "คูณ"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "เบิร์นสี"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "ทำให้สว่างขึ้น"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "ดอดจ์สี"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "แสงนุ่ม"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "แสงจ้า"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "ผลต่าง"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "หักล้าง"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB พาเหรด"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "เวฟฟอร์ม"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "เวกเตอร์สโคป"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "ไม่พบไฟล์ LUT: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "ปิด"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "เปิด"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "เอา LUT ออก"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "รีเซ็ตทั้งหมด"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "โหนด"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "เลื่อนหัวเล่นไปที่คลิปเพื่อเกรดสี"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "ขยับวงล้อหรือเส้นโค้ง: โหนดแรกจะปรากฏเอง"
+
+msgid "Remove Keyframe"
+msgstr "ลบคีย์เฟรม"
+
+msgid "Add Keyframe"
+msgstr "เพิ่มคีย์เฟรม"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "ติดตามย้อนหลัง"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "หยุดติดตาม"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "ติดตามไปข้างหน้า"
+
+msgid "First put a window on what is to be followed"
+msgstr "วางหน้าต่างบนสิ่งที่ต้องการติดตามก่อน"
+
+msgid "Remove All Keyframes"
+msgstr "ลบคีย์เฟรมทั้งหมด"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "ล้างการติดตาม"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "ใช้เกรดสีของคลิปนี้"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "ภาพยนตร์"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "เย็นอันอบอุ่น"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "คืนหนาว"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "ฟิล์มซีดจาง"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "สีเงิน"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "ขาวดำ"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "กุหลาบ"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "ป่า"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "นีออน"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "ภาพเก่า"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "ผิวใส"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "ไม่ใช่ตารางสี: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "เพิ่มไฟล์ LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "ตารางสี"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "เก็บภาพนี้พร้อมเกรดสี"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "ดับเบิลคลิกเพื่อใช้เกรดสี"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "ใช้เกรดสี"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "เพิ่มเข้าในโหนด"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "ลบภาพนิ่ง"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "ลุค"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "ภาพนิ่ง"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "วางไฟล์ .cube ที่นี่ หรือกดเครื่องหมายบวกด้านบน"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "ปุ่มกล้องด้านบนจะเก็บภาพพร้อมเกรดสี"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "ไตเติล"
+
+msgid "No face was found in the clip"
+msgstr "ไม่พบใบหน้าในคลิป"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "ลอยขึ้น"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "โปร่งกว้าง"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "แถบ"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "แผ่นป้าย"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "นีออน"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "กระโดด"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "สองซีก"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "กลิตช์"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "ประกาย"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "กรอบ"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "เติมสี"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "คลื่น"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "กระแทก"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "เครดิตท้ายเรื่อง"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "กระจก"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "เพิ่มไตเติล"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "ไตเติล"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "ไตเติลช่วงล่าง"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "สดใส"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "ตอนจบของหนัง"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "ชื่อเรื่องของคุณ"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "บรรทัดที่สอง"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "กำกับโดย\nชื่อของคุณ\n\nดนตรี\nชื่อของคุณ\n\nขอบคุณที่รับชม"
+
+msgid "Timeline View Options"
+msgstr "ตัวเลือกมุมมองไทม์ไลน์"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "ทริม"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "ใบมีด"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "เพิ่มทรานสิชัน"
+
+msgid "Jump to Start"
+msgstr "ไปที่จุดเริ่มต้น"
+
+msgid "Play Reverse"
+msgstr "เล่นย้อนกลับ"
+
+msgid "Jump to End"
+msgstr "ไปที่จุดสิ้นสุด"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "อุณหภูมิสี"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "โทนสี"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "คอนทราสต์"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "จุดหมุน"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "รายละเอียดโทนกลาง"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "เร่งสี"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "เงา"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "ส่วนสว่าง"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "สัดส่วนความสว่าง"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "ออฟเซ็ต"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "เส้นโค้ง คีย์ หน้าต่าง"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "คลิป"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "แกลเลอรี"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "คลิป"
+
+msgid "Audio Waveforms"
+msgstr "รูปคลื่นเสียง"
+
+msgid "Insert"
+msgstr "แทรก"
+
+msgid "Overwrite"
+msgstr "เขียนทับ"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "เสียง %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "วิดีโอ %1"
+
+msgid "Blend Mode"
+msgstr "โหมดผสม"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "ลักษณะที่ภาพซ้อนบนแทร็กด้านล่าง แก้ไขได้ในตัวตรวจสอบ"
+
+msgid "Bring Back Color"
+msgstr "คืนสีให้ภาพ"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "เติมสีให้วิดีโอขาวดำ: โครงข่ายประสาทรู้ว่าผิว ท้องฟ้า หญ้า และไม้มีสีอย่างไร"
+
+msgid "Saturation"
+msgstr "ความอิ่มสี"
+
+msgid "Steadiness"
+msgstr "ความคงที่ของสี"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "เก็บเฉพาะสิ่งที่ใกล้กว่าระยะหนึ่ง หรือแสดงแผนที่ระยะ"
+
+msgid "Only what is near,Map of distances"
+msgstr "เฉพาะสิ่งที่ใกล้,แผนที่ระยะ"
+
+msgid "Result"
+msgstr "ผลลัพธ์"
+
+msgid "Nearness"
+msgstr "ความใกล้"
+
+msgid "Softness"
+msgstr "ความนุ่ม"
+
+msgid "Hide Faces"
+msgstr "ซ่อนใบหน้า"
+
+msgid "Finds faces and covers them while they move."
+msgstr "ค้นหาใบหน้าและปิดบังไว้ขณะเคลื่อนไหว"
+
+msgid "Blur,Mosaic,Black"
+msgstr "เบลอ,โมเสก,สีดำ"
+
+msgid "Cover"
+msgstr "ปิดด้วย"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "ทุกคน,ทุกคนยกเว้นคนหลัก,เฉพาะคนหลัก"
+
+msgid "Whose"
+msgstr "ใบหน้าของใคร"
+
+msgid "Color in Focus"
+msgstr "สีเฉพาะจุดโฟกัส"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "เฉพาะสิ่งที่อยู่ในโฟกัสจะคงสีและแสงไว้"
+
+msgid "What stands at the point,A distance"
+msgstr "สิ่งที่อยู่ตรงจุด,ระยะที่กำหนด"
+
+msgid "Focus On"
+msgstr "โฟกัสที่"
+
+msgid "Point X"
+msgstr "จุด X"
+
+msgid "Point Y"
+msgstr "จุด Y"
+
+msgid "Depth in Focus"
+msgstr "ระยะชัดลึก"
+
+msgid "Fog"
+msgstr "หมอก"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "ใส่หมอกลงในภาพ: ยิ่งสิ่งใดอยู่ไกลก็ยิ่งเห็นน้อยลง"
+
+msgid "Density"
+msgstr "ความหนาแน่น"
+
+msgid "Clear Near the Camera"
+msgstr "ใสบริเวณใกล้กล้อง"
+
+msgid "Color Node"
+msgstr "โหนดสี"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "หนึ่งโหนดของหน้าสี: วงล้อ เส้นโค้ง ตัวเลือกสี และหน้าต่าง แก้ไขได้ในหน้านั้น"
+
+msgid "Grade"
+msgstr "เกรดสี"
+
+msgid "Lens Blur"
+msgstr "เบลอแบบเลนส์"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "เบลอสิ่งที่ใกล้หรือไกลกว่าจุดโฟกัสเหมือนเลนส์ราคาแพง โครงข่ายประสาทเป็นผู้หาระยะ"
+
+msgid "Light in the Dark"
+msgstr "แสงในความมืด"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "เปิดส่วนเงาของวิดีโอที่มืด ท้องฟ้าและโคมไฟไม่สว่างจ้าเกิน และนอยส์ไม่เพิ่ม"
+
+msgid "Deep Black"
+msgstr "ความลึกของสีดำ"
+
+msgid "Against Noise"
+msgstr "ลดนอยส์"
+
+msgid "Person and Background"
+msgstr "บุคคลและพื้นหลัง"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "ตัดคนออกจากพื้นหลังโดยไม่ต้องใช้ฉากเขียว พื้นหลังจะถูกลบ เบลอ ใส่สี หรือเปลี่ยนใหม่"
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "ลบ,เปลี่ยน,ใส่สี,เก็บเฉพาะพื้นหลัง"
+
+msgid "Blur of the Background"
+msgstr "ความเบลอของพื้นหลัง"
+
+msgid "Light of the Background"
+msgstr "แสงของพื้นหลัง"
+
+msgid "Background without Color"
+msgstr "พื้นหลังไร้สี"
+
+msgid "Hardness of the Edge"
+msgstr "ความคมของขอบ"
+
+msgid "Skin Retouch"
+msgstr "รีทัชผิว"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "ทำให้ผิวหน้าเรียบเนียนสม่ำเสมอและดวงตาใสขึ้น ส่วนผม ริมฝีปาก และคิ้วยังคมชัด"
+
+msgid "Pores"
+msgstr "รูขุมขน"
+
+msgid "Even Tone"
+msgstr "สีผิวสม่ำเสมอ"
+
+msgid "Eyes"
+msgstr "ดวงตา"
+
+msgid "Equalizer and Dynamics"
+msgstr "อีควอไลเซอร์และไดนามิก"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "อีควอไลเซอร์หกย่าน เกต คอมเพรสเซอร์ และลิมิตเตอร์ แก้ไขได้ในตัวตรวจสอบ"
+
+msgid "Moving Title"
+msgstr "ไตเติลเคลื่อนไหว"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "ข้อความที่เข้ามา เคลื่อนไหว แล้วออกไป แก้ไขได้ในตัวตรวจสอบ"
+
+msgid "Alone"
+msgstr "ไม่มีภาพ"
+
+msgid "Clear Voice"
+msgstr "เสียงพูดชัด"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "เก็บเสียงพูดและตัดเสียงรบกวนรอบข้าง: ลม การจราจร พัดลม ฝูงชน โครงข่ายประสาททำงานนี้ได้แม้ขณะเล่นวิดีโอ"
+
+msgid "Without Noise"
+msgstr "ไร้เสียงรบกวน"
+
+msgid "Even Loudness"
+msgstr "ความดังสม่ำเสมอ"
+
+msgid "Burn Away"
+msgstr "เผาไหม้"
+
+msgid "The picture burns away and shows the next one."
+msgstr "ภาพไหม้หายไปและเผยภาพถัดไป"
+
+msgid "Size of the Pieces"
+msgstr "ความละเอียดของชิ้น"
+
+msgid "Depth Reveal"
+msgstr "เผยภาพตามความลึก"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "ช็อตถัดไปเข้ามาจากสิ่งที่ไกลที่สุดถึงใกล้ที่สุดพร้อมขอบเรืองแสง โครงข่ายประสาทเป็นผู้หาระยะ"
+
+msgid "A flash of a camera."
+msgstr "แสงแฟลชกล้อง"
+
+msgid "Rack Focus"
+msgstr "ย้ายโฟกัส"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "โฟกัสถูกดึงจากช็อตหนึ่งไปยังช็อตถัดไปเหมือนใช้เลนส์ โครงข่ายประสาทเป็นผู้หาระยะ"
+
+msgid "Light Leak"
+msgstr "แสงรั่ว"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "แสงอุ่นตกเข้าในกล้องและทิ้งช็อตถัดไปไว้"
+
+msgid "Right,Left"
+msgstr "ขวา,ซ้าย"
+
+msgid "Person Stays"
+msgstr "บุคคลคงอยู่"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "สถานที่รอบตัวบุคคลเปลี่ยนก่อน แล้วบุคคลจึงไปเป็นสิ่งสุดท้าย โครงข่ายประสาทเป็นผู้หาคน"
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "สีแยกออกจากกันและกลับมารวมกันในช็อตถัดไป"
+
+msgid "Glitch"
+msgstr "สัญญาณรบกวน"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "สัญญาณแตกแล้วกลับมาพร้อมช็อตถัดไป"
+
+msgid "Smooth Cut"
+msgstr "ตัดแบบนุ่มนวล"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "ต่อสองช็อตที่คล้ายกัน: โครงข่ายประสาทค้นหาสิ่งที่ขยับระหว่างสองช็อตแล้วพาช็อตหนึ่งไปสู่อีกช็อต เหมือนไม่มีการตัด"
+
+msgid "Soft start and end"
+msgstr "เริ่มและจบอย่างนุ่มนวล"
+
+msgid "Large,Usual,Small"
+msgstr "ใหญ่,ปกติ,เล็ก"
+
+msgid "Movements"
+msgstr "การเคลื่อนไหว"
+
+msgid "Fly Through"
+msgstr "บินทะลุภาพ"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "กล้องบินผ่านภาพ เลยสิ่งที่อยู่ใกล้ เข้าสู่ช็อตถัดไป โครงข่ายประสาทเป็นผู้หาระยะ"
+
+msgid "Spin"
+msgstr "หมุน"
+
+msgid "The camera turns over into the next shot."
+msgstr "กล้องพลิกหมุนเข้าสู่ช็อตถัดไป"
+
+msgid "Whip Pan"
+msgstr "แพนสะบัด"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "กล้องถูกเหวี่ยงไปด้านข้างและไปหยุดที่ช็อตถัดไป"
+
+msgid "Right,Left,Up,Down"
+msgstr "ขวา,ซ้าย,ขึ้น,ลง"
+
+msgid "Zoom Through"
+msgstr "ซูมทะลุ"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "ซูมเร็วจากช็อตหนึ่งสู่ช็อตถัดไป"
+
+msgid "In,Out"
+msgstr "เข้า,ออก"

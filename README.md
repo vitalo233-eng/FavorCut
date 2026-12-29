@@ -1,7 +1,7 @@
 # Favor Cut
 
 Video editor of [FavorOS](https://favoros.pp.ua): media, cutting, effects, colour, sound and export, each on a page of its own,
-with neural upscaling and smooth slow motion on graphics cards and on the neural module of Snapdragon. Based on Kdenlive and MLT.
+with neural effects (upscaling, smooth slow motion, a person cut out, depth and lens blur, skin, faces, colour, light, clean voice) on graphics cards and on the neural module of Snapdragon. Based on Kdenlive and MLT.
 
 Site and installation: <https://favorcut.pp.ua>. The program itself is published only there, in the App Store of FavorOS.
 

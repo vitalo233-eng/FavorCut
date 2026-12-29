@@ -5,11 +5,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Made from Kdenlive"
-msgstr "Врз основа на Kdenlive"
-
 msgid "Favor Cut"
 msgstr "Favor Cut"
+
+msgid "Starting…"
+msgstr "Се стартува…"
 
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut падна при последното стартување."
@@ -17,74 +17,35 @@ msgstr "Favor Cut падна при последното стартување."
 msgid "Reset Configuration"
 msgstr "Врати ги стандардните поставки"
 
-msgid "Starting…"
-msgstr "Се стартува…"
+msgid "What's New"
+msgstr "Што е ново"
 
 msgid "Start Normally"
 msgstr "Стартувај нормално"
 
-msgid "What's New"
-msgstr "Што е ново"
-
 msgid "Continue"
 msgstr "Продолжи"
+
+msgid "Made from Kdenlive"
+msgstr "Врз основа на Kdenlive"
 
 msgid "Open Project…"
 msgstr "Отвори проект…"
 
-msgid "Open Recent"
-msgstr "Отвори неодамнешни"
+msgid "Show on Startup"
+msgstr "Прикажи при стартување"
 
-msgid "Clear History of Recent Projects"
-msgstr "Исчисти ја историјата на неодамнешни проекти"
+msgid "Search"
+msgstr "Пребарај"
 
 msgid "Remove file from list"
 msgstr "Отстрани ја датотеката од списокот"
 
-msgid "New Project…"
-msgstr "Нов проект…"
-
-msgid "New From Profile"
-msgstr "Нов од профил"
-
-msgid "Clear History of Recent Profiles"
-msgstr "Исчисти ја историјата на неодамнешни профили"
-
-msgid "Remove profile from list"
-msgstr "Отстрани го профилот од списокот"
-
-msgid "Show on Startup"
-msgstr "Прикажи при стартување"
-
-msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr "Favor Cut падна при последното стартување. Да се вратат стандардните поставки и да се рестартира?"
-
-msgid "Reset"
-msgstr "Ресетирај"
-
-msgid "Help us make Favor Cut even better"
-msgstr "Помогнете ни да го направиме Favor Cut уште подобар"
-
-msgid "Contribute…"
-msgstr "Вклучи се…"
-
-msgid "Donate…"
-msgstr "Донирај…"
-
-msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Добре дојдовте во брзото поставување на Favor Cut</h3>"
-
-msgid "Always Use Dark Color Theme"
-msgstr "Секогаш користи темна тема на бои"
-
-msgid "<b>Default Project Profile</b>"
-msgstr "<b>Стандарден профил на проектот</b>"
-
-msgid "Horizontal"
-msgstr "Хоризонтално"
-
 msgid "Vertical"
 msgstr "Вертикално"
+
+msgid "Phone"
+msgstr "Телефон"
 
 msgid "Resolution"
 msgstr "Резолуција"
@@ -92,23 +53,20 @@ msgstr "Резолуција"
 msgid "Frame Rate"
 msgstr "Кадри во секунда"
 
-msgid "Interlaced"
-msgstr "Испреплетено"
-
-msgid "Video Tracks"
-msgstr "Видеопатеки"
-
-msgid "Audio Tracks"
-msgstr "Звучни патеки"
-
-msgid "This can always be changed later in the Settings."
-msgstr "Ова секогаш може да се смени подоцна во поставките."
-
-msgid "Check Online Documentation"
-msgstr "Погледни ја документацијата на интернет"
+msgid "All Settings…"
+msgstr "Сите поставки…"
 
 msgid "Start Editing"
 msgstr "Започни со монтажа"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut падна при последното стартување. Да се вратат стандардните поставки и да се рестартира?"
+
+msgid "Reset"
+msgstr "Ресетирај"
+
+msgid "Close"
+msgstr "Затвори"
 
 msgctxt "settings"
 msgid "Hardware"
@@ -122,6 +80,16 @@ msgstr "Автоматски"
 
 msgid "Default"
 msgstr "Стандардно"
+
+msgid "Neural"
+msgstr "Невронски мрежи"
+
+msgid "Utilities"
+msgstr "Алатки"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Ништо не е пронајдено"
 
 msgid "Play"
 msgstr "Играј"
@@ -199,19 +167,16 @@ msgstr "Кодер"
 msgid "What to Export"
 msgstr "Што да се извезе"
 
-msgid "All Settings…"
-msgstr "Сите поставки…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Ваква датотека не може да се направи тука: недостига кодер"
 
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Постојан"
+msgstr "Постојано"
 
 msgctxt "quality"
 msgid "Best"
-msgstr "Најдобар"
+msgstr "Најдобро"
 
 msgctxt "quality"
 msgid "High"
@@ -224,6 +189,87 @@ msgstr "Средно"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Мала датотека"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Замени"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Резолуција"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Времетраење"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Датотека"
+
+msgid "Effects"
+msgstr "Ефекти"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Домашна папка"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Видеа"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Слики"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Музика"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Преземања"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Работна површина"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Дискови"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Назад"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Приспособено"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Ресетирај"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Ширина"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Хоризонтално"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Вертикално"
+
+msgid "Rotation"
+msgstr "Ротација"
+
+msgid "Opacity"
+msgstr "Непроѕирност"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Прозорец"
 
 msgctxt "settings"
 msgid "Processor"
@@ -263,7 +309,7 @@ msgstr "Графички картички"
 
 msgctxt "@action:button"
 msgid "Measure Speed"
-msgstr "Измери ја брзината"
+msgstr "Измери брзина"
 
 msgid "Looking for graphics cards…"
 msgstr "Се бараат графички картички…"
@@ -295,7 +341,7 @@ msgstr "%1 · ги презема невронските ефекти, граф�
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Паметно зголемување од 360p на 1440p: %1 кадри во секунда · презема %2% од работата"
+msgstr "Зголемување од 360p на 1440p: %1 кадри во секунда · зафаќа %2% од работата"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -315,7 +361,7 @@ msgstr "Невронските ефекти работат на оваа кар�
 
 msgctxt "pixels, a unit"
 msgid "px"
-msgstr "px"
+msgstr "пикс."
 
 msgctxt "inspector"
 msgid "Transform"
@@ -408,12 +454,16 @@ msgctxt "inspector"
 msgid "Clean Up"
 msgstr "Чистење"
 
-msgid "Volume"
-msgstr "Јачина на звук"
-
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgid "Volume"
+msgstr "Јачина на звук"
 
 msgctxt "inspector"
 msgid "Pan"
@@ -421,6 +471,77 @@ msgstr "Панорама"
 
 msgid "Left / Right"
 msgstr "Лево / десно"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Еквилајзер"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Готови поставки"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Глас"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Топло"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Телефон"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Издание"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Наслов"
+
+msgid "Font"
+msgstr "Фонт"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Големина"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Лево"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Центар"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Десно"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Боја"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Нормално"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Екран"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Додај"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Врз играта"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Друго"
 
 msgid "Select a clip to change it"
 msgstr "Изберете клип за да го измените"
@@ -431,8 +552,29 @@ msgstr "Видео"
 msgid "Audio"
 msgstr "Аудио"
 
-msgid "Effects"
-msgstr "Ефекти"
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Хистограм"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Преименувај…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Ресетирај"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Избриши"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Живописно"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Прикажи во папката"
 
 msgctxt "page"
 msgid "Media"
@@ -459,6 +601,31 @@ msgstr "Извоз"
 
 msgid "Untitled"
 msgstr "Без наслов"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Исклучи звук"
+
+msgid "dB"
+msgstr "dB"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Меко"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Пишување"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Наслов"
+
+msgid "Stop"
+msgstr "Запри"
+
+msgid "Pause"
+msgstr "Паузирај"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -539,14 +706,47 @@ msgstr "Извор"
 msgid "Save zone"
 msgstr "Зачувај ја зоната"
 
-msgid "Neural"
-msgstr "Невронски мрежи"
+msgid "Minimize"
+msgstr "Минимизирај"
+
+msgid "Unmute"
+msgstr "Вклучи звук"
+
+msgid "Mute"
+msgstr "Исклучи звук"
+
+msgid "Show"
+msgstr "Прикажи"
+
+msgid "Hide"
+msgstr "Скриј"
+
+msgid "Strength"
+msgstr "Јачина"
+
+msgid "Warmth"
+msgstr "Топлина"
+
+msgid "Size"
+msgstr "Големина"
 
 msgid "Smooth Motion"
 msgstr "Мазно движење"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Невронска мрежа ги доцртува кадрите што недостигаат во забавен клип или во клип со мал број кадри во секунда."
+
+msgid "Background"
+msgstr "Позадина"
+
+msgid "Light"
+msgstr "Светла"
+
+msgid "Sound"
+msgstr "Звук"
+
+msgid "Title"
+msgstr "Наслов"
 
 msgid "Super Scale"
 msgstr "Паметно зголемување"
@@ -562,3 +762,1039 @@ msgstr "Чистење"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Автоматски,Лесен,Брз,Најдобар"
+
+msgid "Glow"
+msgstr "Сјај"
+
+msgid "Flash"
+msgstr "Блиц"
+
+msgid "Prism"
+msgstr "Призма"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut е ажуриран"
+
+msgid "New Project"
+msgstr "Нов проект"
+
+msgid "Projects"
+msgstr "Проекти"
+
+msgid "The file is not there"
+msgstr "Датотеката ја нема"
+
+msgid "No project with such a name"
+msgstr "Нема проект со такво име"
+
+msgid "Welcome! What is your first film?"
+msgstr "Добре дојдовте! Кој е вашиот прв филм?"
+
+msgid "Wide"
+msgstr "Широк"
+
+msgid "Computer and TV"
+msgstr "Компјутер и телевизор"
+
+msgid "Posts"
+msgstr "Објави"
+
+msgid "Cinema"
+msgstr "Кино"
+
+msgid "Extra wide"
+msgstr "Екстра широк"
+
+msgid "OSS with DMA access"
+msgstr "OSS со DMA пристап"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Сите проекти"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Вметни"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Пребриши"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Стави одозгора"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Додај на крајот"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Нема клип за замена под показателот за репродукција"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Новиот клип е пократок од тој што се заменува"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Клипот не можеше да се стави на временската линија"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Прво изберете клип во медиатеката"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Страница: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Додај јазол"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Исклучи или вклучи го јазолот"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Исклучи или вклучи ги сите јазли"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Кадри во секунда"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Видеокодек"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 бита"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Простор на бои"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Аудиокодек"
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Канали"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Големина на датотеката"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "На временската линија"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "При рака"
+
+msgid "Do Not Keep at Hand"
+msgstr "Тргни од при рака"
+
+msgid "Add to Media Pool"
+msgstr "Додај во медиатеката"
+
+msgid "Keep Folder at Hand"
+msgstr "Држи ја папката при рака"
+
+msgid "No films, sounds or pictures here"
+msgstr "Тука нема видеа, звуци или слики"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Нагоре"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Промени јазол за боја"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Додај јазол за боја"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Префрли јазол за боја"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Ресетирај ги сите јазли за боја"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Само прозорец на видео што оди напред може да го следи"
+
+msgid "The film could not be read"
+msgstr "Видеото не можеше да се прочита"
+
+msgid "What the window follows was lost"
+msgstr "Изгубено е тоа што прозорецот го следеше"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Примени корекција на боја"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Нијанса по нијанса"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Заситеност по нијанса"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Осветленост по нијанса"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Заситеност по осветленост"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Заситеност по заситеност"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Земи боја"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Прикажи го избраното"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Инвертирај"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Нијанса"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Заситеност"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Осветленост"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Висина"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Мекост"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Криви"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Избор на боја"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Паметен кадар"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Следи го лицето"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Режим на мешање"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Чист глас"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Без шум"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Рамномерна гласност"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Светол"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Динамика"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Компресор"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Сооднос"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Напад"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Засилување"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Праг на шум"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Лимитер"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Движење"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Темпо"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Дебелина"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Порамнување"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Втора боја"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Сенка"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Слој"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Зад човекот"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Текст на насловот"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Промени наслов"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Само кадар од видео што оди напред може да следи лице"
+
+msgid "Follow the face"
+msgstr "Кадарот го следи лицето"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Промени звук"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Се бараат лица: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Промени режим на мешање"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Затемнување"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Множење"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Согорување на боја"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Осветлување"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Избледување на боја"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Мека светлина"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Тврда светлина"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Разлика"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Исклучување"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB парада"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Брановиден приказ"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Векторскоп"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT датотеката не е пронајдена: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Исклучи"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Вклучи"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Отстрани LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Ресетирај сè"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Јазли"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Поместете го показателот на клип за да ја коригирате бојата"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Поместете тркало или крива: првиот јазол се појавува сам"
+
+msgid "Remove Keyframe"
+msgstr "Отстрани клучен кадар"
+
+msgid "Add Keyframe"
+msgstr "Додај клучен кадар"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Следи наназад"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Запри следење"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Следи напред"
+
+msgid "First put a window on what is to be followed"
+msgstr "Прво ставете прозорец врз тоа што ќе се следи"
+
+msgid "Remove All Keyframes"
+msgstr "Отстрани ги сите клучни кадри"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Исчисти следење"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Примени ја бојата од овој клип"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Кино"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Топла вечер"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Студена ноќ"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Избледен филм"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Сребро"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Црно-бело"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Роза"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Шума"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Неон"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Стара фотографија"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Чиста кожа"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Ова не е табела на бои: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Додај LUT датотеки"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Табели на бои"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Зачувај го овој кадар и неговата боја"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Двоен клик ја применува бојата"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Примени боја"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Додај кон јазлите"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Избриши стоп-кадар"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Изгледи"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Стоп-кадри"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Пуштете .cube датотеки тука или притиснете го плусот горе"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Камерата горе зачувува кадар заедно со неговата боја"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Наслови"
+
+msgid "No face was found in the clip"
+msgstr "Во клипот не е пронајдено ниту едно лице"
+
+msgid "%1 fps"
+msgstr "%1 к/с"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Издигнување"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Простор"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Црта"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Плочки"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Неон"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Скокање"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Половини"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Дефект"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Сјај"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Рамка"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Пополнување"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Бран"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Удар"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Завршна шпица"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Стакло"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Додај наслов"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Подвижни наслови"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Долни натписи"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Светли"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Крај на филмот"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Вашиот наслов"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Втор ред"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Режија\nВашето име\n\nМузика\nВашето име\n\nВи благодариме за гледањето"
+
+msgid "Timeline View Options"
+msgstr "Приказ на временската линија"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Скратување"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Жилет"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Додај премин"
+
+msgid "Jump to Start"
+msgstr "Скокни на почеток"
+
+msgid "Play Reverse"
+msgstr "Пушти наназад"
+
+msgid "Jump to End"
+msgstr "Скокни на крај"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Температура"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Тон"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Контраст"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Потпорна точка"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Јаснота на деталите"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Засилување на боја"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Сенки"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Светли делови"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Удел на осветленост"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Поместување"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Криви, избор, прозорец"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Клипови"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Галерија"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Клипови"
+
+msgid "Audio Waveforms"
+msgstr "Звучни бранови"
+
+msgid "Insert"
+msgstr "Вметни"
+
+msgid "Overwrite"
+msgstr "Пребриши"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Аудио %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Видео %1"
+
+msgid "Blend Mode"
+msgstr "Режим на мешање"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Како сликата лежи врз траките подолу. Се менува во инспекторот."
+
+msgid "Bring Back Color"
+msgstr "Врати боја"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Обојува црно-бел филм: невронска мрежа знае каква боја имаат кожата, небото, тревата и дрвото."
+
+msgid "Saturation"
+msgstr "Заситеност"
+
+msgid "Steadiness"
+msgstr "Постојаност на бојата"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Задржува само она што е поблиску од дадено растојание или прикажува мапа на растојанија."
+
+msgid "Only what is near,Map of distances"
+msgstr "Само блиското,Мапа на растојанија"
+
+msgid "Result"
+msgstr "Резултат"
+
+msgid "Nearness"
+msgstr "Близина"
+
+msgid "Softness"
+msgstr "Мекост"
+
+msgid "Hide Faces"
+msgstr "Сокриј лица"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Наоѓа лица и ги покрива додека се движат."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Замаглување,Мозаик,Црно"
+
+msgid "Cover"
+msgstr "Со што да се покрие"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Сите,Сите освен главното,Само главното"
+
+msgid "Whose"
+msgstr "Чии лица"
+
+msgid "Color in Focus"
+msgstr "Боја во фокус"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Бојата и светлината остануваат само на она што е во фокус."
+
+msgid "What stands at the point,A distance"
+msgstr "Тоа што стои во точката,Растојание"
+
+msgid "Focus On"
+msgstr "Фокус на"
+
+msgid "Point X"
+msgstr "Точка X"
+
+msgid "Point Y"
+msgstr "Точка Y"
+
+msgid "Depth in Focus"
+msgstr "Длабочина на острина"
+
+msgid "Fog"
+msgstr "Магла"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Додава магла во сликата: колку е предметот подалеку, толку помалку се гледа."
+
+msgid "Density"
+msgstr "Густина"
+
+msgid "Clear Near the Camera"
+msgstr "Чисто блиску до камерата"
+
+msgid "Color Node"
+msgstr "Јазол за боја"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Еден јазол од страницата „Боја“: тркала, криви, избор на боја и прозорец. Се менува на таа страница."
+
+msgid "Grade"
+msgstr "Корекција на боја"
+
+msgid "Lens Blur"
+msgstr "Замаглување од објектив"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Замаглува сè што е поблиску или подалеку од фокусот, како скап објектив. Растојанијата ги наоѓа невронска мрежа."
+
+msgid "Light in the Dark"
+msgstr "Светлина во темнина"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Ги отвора сенките на темен филм. Небото и светилките не прегоруваат, а шумот не расте."
+
+msgid "Deep Black"
+msgstr "Длабока црна"
+
+msgid "Against Noise"
+msgstr "Против шум"
+
+msgid "Person and Background"
+msgstr "Лице и позадина"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Ги изрежува луѓето од позадината без зелено платно. Позадината исчезнува, се замаглува, добива боја или се менува."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Отстрани,Смени,Боја,Само позадината"
+
+msgid "Blur of the Background"
+msgstr "Замаглување на позадината"
+
+msgid "Light of the Background"
+msgstr "Осветленост на позадината"
+
+msgid "Background without Color"
+msgstr "Позадина без боја"
+
+msgid "Hardness of the Edge"
+msgstr "Тврдина на работ"
+
+msgid "Skin Retouch"
+msgstr "Ретуш на кожа"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Ја прави кожата на лицата мазна и рамномерна, а очите појасни. Косата, усните и веѓите остануваат остри."
+
+msgid "Pores"
+msgstr "Пори"
+
+msgid "Even Tone"
+msgstr "Рамномерен тон"
+
+msgid "Eyes"
+msgstr "Очи"
+
+msgid "Equalizer and Dynamics"
+msgstr "Еквилајзер и динамика"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Еквилајзер со шест појаси, праг на шум, компресор и лимитер. Се менува во инспекторот."
+
+msgid "Moving Title"
+msgstr "Подвижен наслов"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Текст што доаѓа, се движи и заминува. Се менува во инспекторот."
+
+msgid "Alone"
+msgstr "Без слика"
+
+msgid "Clear Voice"
+msgstr "Чист глас"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Го остава гласот и го отстранува шумот околу него: ветер, сообраќај, вентилатор, толпа. Тоа го прави невронска мрежа, и за време на репродукцијата."
+
+msgid "Without Noise"
+msgstr "Без шум"
+
+msgid "Even Loudness"
+msgstr "Рамномерна гласност"
+
+msgid "Burn Away"
+msgstr "Изгорување"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Сликата изгорува и ја открива следната."
+
+msgid "Size of the Pieces"
+msgstr "Ситност на парчињата"
+
+msgid "Depth Reveal"
+msgstr "Откривање по длабочина"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Следниот кадар доаѓа од најдалечниот предмет кон најблискиот, со светлечки раб. Растојанијата ги наоѓа невронска мрежа."
+
+msgid "A flash of a camera."
+msgstr "Блиц од фотоапарат."
+
+msgid "Rack Focus"
+msgstr "Префрлање на фокусот"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Фокусот се повлекува од едниот кадар и се насочува на следниот, како со објектив. Растојанијата ги наоѓа невронска мрежа."
+
+msgid "Light Leak"
+msgstr "Продор на светлина"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Топла светлина навлегува во камерата и остава зад себе нареден кадар."
+
+msgid "Right,Left"
+msgstr "Надесно,Налево"
+
+msgid "Person Stays"
+msgstr "Човекот останува"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Прво се менува местото околу човекот, а тој исчезнува последен. Луѓето ги наоѓа невронска мрежа."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Боите се разделуваат и повторно се спојуваат во следниот кадар."
+
+msgid "Glitch"
+msgstr "Пречки"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Сигналот се распаѓа и се враќа со следниот кадар."
+
+msgid "Smooth Cut"
+msgstr "Мазен рез"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Спојува два слични кадра: невронска мрежа открива што се поместило меѓу нив и го преточува едниот во другиот, како да немало рез."
+
+msgid "Soft start and end"
+msgstr "Мек почеток и крај"
+
+msgid "Large,Usual,Small"
+msgstr "Крупни,Обични,Ситни"
+
+msgid "Movements"
+msgstr "Движења"
+
+msgid "Fly Through"
+msgstr "Прелет низ кадарот"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Камерата прелетува низ сликата, покрај блиските предмети, во следниот кадар. Растојанијата ги наоѓа невронска мрежа."
+
+msgid "Spin"
+msgstr "Вртење"
+
+msgid "The camera turns over into the next shot."
+msgstr "Камерата се превртува во следниот кадар."
+
+msgid "Whip Pan"
+msgstr "Нагло панирање"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Камерата се фрла настрана и застанува во следниот кадар."
+
+msgid "Right,Left,Up,Down"
+msgstr "Надесно,Налево,Нагоре,Надолу"
+
+msgid "Zoom Through"
+msgstr "Зум низ кадар"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Брз зум од еден кадар во следниот."
+
+msgid "In,Out"
+msgstr "Поблиску,Подалеку"

@@ -30,6 +30,7 @@ class Tractor;
 class Event;
 } // namespace Mlt
 
+class MixStrip;
 class MixerWidget : public QWidget
 {
     Q_OBJECT
@@ -84,6 +85,9 @@ protected:
     int m_maxLevels;
 
 private:
+    /// What is seen; the widgets below only hold the values.
+    MixStrip *m_strip{nullptr};
+    QString m_name;
     std::shared_ptr<AudioLevelWidget> m_audioMeterWidget;
     AudioSlider *m_volumeSlider;
     QToolButton *m_solo;

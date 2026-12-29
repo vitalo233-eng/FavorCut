@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_depth" id="favor_depth" type="video">
+    <name>Depth</name>
+    <description>Keeps only what is nearer than a distance, or shows the map of distances.</description>
+    <author>FavorOS</author>
+    <parameter type="list" name="mode" default="3" paramlist="3;2">
+        <paramlistdisplay>Only what is near,Map of distances</paramlistdisplay>
+        <name>Result</name>
+    </parameter>
+    <parameter type="animated" name="distance" default="50" min="0" max="100" decimals="0" suffix="%">
+        <name>Nearness</name>
+    </parameter>
+    <parameter type="animated" name="zone" default="10" min="0" max="70" decimals="0" suffix="%">
+        <name>Softness</name>
+    </parameter>
+    <parameter type="fixed" name="follow" min="0" max="0" default="0"/>
+</effect>

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_depth" id="favor_lens" type="video">
+    <name>Lens Blur</name>
+    <description>Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="mode" min="0" max="0" default="0"/>
+    <parameter type="animated" name="amount" default="60" min="0" max="100" decimals="0" suffix="%">
+        <name>Blur</name>
+    </parameter>
+    <parameter type="list" name="follow" default="1" paramlist="1;0">
+        <paramlistdisplay>What stands at the point,A distance</paramlistdisplay>
+        <name>Focus On</name>
+    </parameter>
+    <parameter type="animated" name="x" default="50" min="0" max="100" decimals="0" suffix="%">
+        <name>Point X</name>
+    </parameter>
+    <parameter type="animated" name="y" default="50" min="0" max="100" decimals="0" suffix="%">
+        <name>Point Y</name>
+    </parameter>
+    <parameter type="animated" name="distance" default="80" min="0" max="100" decimals="0" suffix="%">
+        <name>Nearness</name>
+    </parameter>
+    <parameter type="animated" name="zone" default="10" min="0" max="70" decimals="0" suffix="%">
+        <name>Depth in Focus</name>
+    </parameter>
+</effect>

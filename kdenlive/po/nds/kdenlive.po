@@ -22028,9 +22028,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr ""
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -44577,6 +44574,26 @@ msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automaatsch"
 
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Datei"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Klöörtoon"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Kimmrecht"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Pielrecht"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Bagens"
+
 msgctxt "inspector"
 msgid "Position"
 msgstr "Positschoon"
@@ -44588,6 +44605,26 @@ msgstr "Kimmrecht"
 msgctxt "inspector"
 msgid "Vertical"
 msgstr "Pielrecht"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Utrichten"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Bülgenform"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogramm"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrast"
 
 msgctxt "color wheel"
 msgid "Gamma"

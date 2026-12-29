@@ -22,6 +22,7 @@
 
 #include <KColorScheme>
 #include <KColorUtils>
+#include "favor/filecard.h"
 #include "favor/inspector.h"
 
 #include <KDualAction>
@@ -159,7 +160,15 @@ AssetPanel::AssetPanel(QWidget *parent)
             m_effectStackWidget->setVisible(m_inspector->effectsShown());
         }
     });
+    connect(m_inspector, &Inspector::renamed, m_assetTitle, &KSqueezedTextLabel::setText);
+    m_file = new FileCard(this);
+    connect(m_file, &FileCard::tabChanged, this, [this]() {
+        if (m_effectStackWidget->stackOwner().type == KdenliveObjectType::BinClip && !m_showMaskPanel->isChecked()) {
+            m_effectStackWidget->setVisible(m_file->effectsShown());
+        }
+    });
     lay->addWidget(m_inspector, 0, Qt::AlignTop);
+    lay->addWidget(m_file, 0, Qt::AlignTop);
     lay->addWidget(m_transitionWidget);
     lay->addWidget(m_mixWidget);
     lay->addWidget(m_effectStackWidget);
@@ -354,11 +363,12 @@ void AssetPanel::showEffectStack(const QString &itemName, const std::shared_ptr<
     m_timelineButton->setActive(showKeyframes);
     m_effectStackWidget->setModel(effectsModel, frameSize);
     m_inspector->setOwner(id, effectsModel);
+    m_file->setClip(id.type == KdenliveObjectType::BinClip ? QString::number(id.itemId) : QString());
     m_maskManager->setOwner(id);
     if (m_showMaskPanel->isChecked()) {
         m_maskManager->setVisible(true);
     } else {
-        m_effectStackWidget->setVisible(m_inspector->effectsShown());
+        m_effectStackWidget->setVisible(id.type == KdenliveObjectType::BinClip ? m_file->effectsShown() : m_inspector->effectsShown());
     }
 }
 
@@ -406,6 +416,7 @@ void AssetPanel::clear()
     m_maskManager->setVisible(false);
     m_effectStackWidget->setVisible(false);
     m_inspector->clear();
+    m_file->setClip({});
     m_splitButton->setVisible(false);
     m_saveEffectStack->setVisible(false);
     m_showMaskPanel->setVisible(false);
@@ -614,7 +625,7 @@ void AssetPanel::slotShowMaskPanel()
         m_inspector->hide();
         m_maskManager->setVisible(true);
     } else {
-        m_inspector->setVisible(m_effectStackWidget->stackOwner().type == KdenliveObjectType::TimelineClip);
+        m_inspector->setVisible(m_inspector->opened());
         m_effectStackWidget->setVisible(m_inspector->effectsShown());
         m_mixWidget->setVisible(false);
         m_transitionWidget->setVisible(false);

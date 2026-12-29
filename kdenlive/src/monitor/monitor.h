@@ -246,6 +246,9 @@ private:
     QLabel *m_headTitle{nullptr};
     TimecodeDisplay *m_timePos;
     KDualAction *m_playAction;
+    /// Plays or stops; round and round if that is wanted.
+    bool go(bool play);
+    bool m_goesRound = false; // play again from the beginning when the end is reached
     KSelectAction *m_forceSize;
     KSelectAction *m_background;
     /** Has to be available so we can enable and disable it. */

@@ -229,6 +229,16 @@ pillar_echo
 qtblend
 qtcrop
 favor_motion
+favor_person
+favor_lens
+favor_fog
+favor_focuscolor
+favor_depth
+favor_faces
+favor_skin
+favor_colour
+favor_light
+favor_voice
 favor_upscale
 rotoscoping
 sepia

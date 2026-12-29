@@ -12308,13 +12308,6 @@ msgid "If normal dimming does not look natural enough, try this one."
 msgstr ""
 "Si la atenuación normal no luce suficientemente natural, intentar con esta."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "Restablecer"
 
@@ -22506,10 +22499,6 @@ msgstr "C"
 msgid "No audio"
 msgstr "Sin audio"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -24147,8 +24136,6 @@ msgstr "Reproducir medio"
 msgid "Unmute"
 msgstr "Escuchar"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
 msgstr "Silenciar"
 
@@ -27476,24 +27463,36 @@ msgstr "60 fps"
 msgid "Open Project…"
 msgstr "Abrir proyecto…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
 msgstr "Abrir reciente"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "Borrar historial de proyectos recientes"
 
 msgid "Remove file from list"
 msgstr "Eliminar archivo de la lista"
 
+#: src/dialogs/Splash.qml:477
+#, kde-format
 msgid "New Project…"
 msgstr "Nuevo proyecto…"
 
+#: src/dialogs/Splash.qml:505
+#, kde-format
 msgid "New From Profile"
 msgstr "Nuevo usando perfil"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "Borrar historial de perfiles recientes"
 
+#: src/dialogs/Splash.qml:607
+#, kde-format
 msgid "Remove profile from list"
 msgstr "Eliminar perfil de la lista"
 
@@ -27503,21 +27502,33 @@ msgstr "Mostrar este diálogo al inicio"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut se cerró inesperadamente en la última sesión. ¿Restablecer configuración y reiniciar?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Ayúdanos a hacer que Favor Cut sea aún mejor"
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
 msgstr "Contribuir…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
 msgstr "Donar…"
 
+#: src/dialogs/Splash.qml:824
+#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
 msgstr "<h3>Configuración inicial de Favor Cut</h3>"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "Usar siempre el tema oscuro"
+msgstr "Usar tema oscuro"
 
+#: src/dialogs/Splash.qml:842
+#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Perfil predeterminado de proyectos</b>"
 
@@ -27530,18 +27541,34 @@ msgstr "Resolución"
 msgid "Frame Rate"
 msgstr "Velocidad de fotogramas"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Entrelazado"
 
+#: src/dialogs/Splash.qml:1028
+#, kde-format
 msgid "Video Tracks"
-msgstr "Pistas de vídeo"
+msgstr "Pistas de video"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
 msgstr "Pistas de audio"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "Podrá modificarse más adelante en las Preferencias."
+msgstr "(Podrá ser modificado más adelante en las Preferencias)"
 
+#: src/dialogs/Splash.qml:1089
+#, kde-format
 msgid "Check Online Documentation"
 msgstr "Ver documentación en línea"
 
@@ -44489,9 +44516,26 @@ msgstr "%1h"
 msgid "Made from Kdenlive"
 msgstr "Creado a partir de Kdenlive"
 
+msgid "Phone"
+msgstr "Teléfono"
+
+msgid "All Settings…"
+msgstr "Todos los ajustes…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Hardware"
+
+msgid "Neural"
+msgstr "Neuronales"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "No se ha encontrado nada"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Todos los proyectos"
 
 msgid "Show in Folder"
 msgstr "Mostrar en la carpeta"
@@ -44551,9 +44595,6 @@ msgstr "Nombre del archivo"
 msgid "What to Export"
 msgstr "Qué exportar"
 
-msgid "All Settings…"
-msgstr "Todos los ajustes…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Aquí no se puede crear este tipo de archivo: falta el codificador"
 
@@ -44571,11 +44612,135 @@ msgstr "Alto"
 
 msgctxt "quality"
 msgid "Medium"
-msgstr "Medio"
+msgstr "Media"
 
 msgctxt "quality"
 msgid "Small File"
 msgstr "Archivo pequeño"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Insertar"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Superponer"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Reemplazar"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Resolución"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Duración"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Espacio de color"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Canales"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Tamaño del archivo"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Archivo"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Carpeta personal"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Vídeos"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Imágenes"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Música"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Descargas"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Discos"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Atrás"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Arriba"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Personalizado"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Invertir"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Restablecer"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Tono"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Saturación"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Anchura"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Altura"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertical"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Suavidad"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Curvas"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Ventana"
 
 msgctxt "settings"
 msgid "Processor"
@@ -44647,7 +44812,7 @@ msgstr "%1 · se encarga de los efectos neuronales, las tarjetas gráficas queda
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Superresolución de 360p a 1440p: %1 fotogramas por segundo · asume el %2 % del trabajo"
+msgstr "Super Scale de 360p a 1440p: %1 fotogramas por segundo · usa el %2% del trabajo"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -44719,6 +44884,10 @@ msgid "Opacity"
 msgstr "Opacidad"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Modo de fusión"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Invertir"
 
@@ -44749,6 +44918,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panorama"
@@ -44756,8 +44929,152 @@ msgstr "Panorama"
 msgid "Left / Right"
 msgstr "Izquierda / derecha"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ecualizador"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Preajustes"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Voz"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Cálido"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Teléfono"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Tasa"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Ataque"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Edición"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Limitador"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Título"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Cuerpo"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Tamaño"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Alinear"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Izquierda"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centro"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Derecha"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Color"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Sombra"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Capa"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Oscurecer"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Multiplicar"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Aclarar"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Pantalla"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Añadir"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Superposición"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Diferencia"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Otro"
+
 msgid "Select a clip to change it"
 msgstr "Seleccione un clip para modificarlo"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Forma de onda"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vectorscopio"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histograma"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Cambiar nombre…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Restablecer"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Eliminar"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Vivo"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Mostrar en la carpeta"
 
 msgctxt "page"
 msgid "Media"
@@ -44776,6 +45093,42 @@ msgstr "Inspector"
 msgid "Export"
 msgstr "Exportar"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Silenciar"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Suave"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Escritura"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Contorno"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Título"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Agregar transición"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Contraste"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Lift"
@@ -44787,6 +45140,10 @@ msgstr "Gamma"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Ganancia"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Desplazamiento"
 
 msgctxt "page"
 msgid "Edit"
@@ -44802,9 +45159,17 @@ msgstr "El editor de vídeo de FavorOS, creado a partir de Kdenlive."
 msgid "Color Wheels"
 msgstr "Ruedas de color"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Clips"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Clips"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Deslizar"
+msgstr "Deslizamiento"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -44819,14 +45184,17 @@ msgstr "Herramienta Deslizar"
 msgid "Save zone"
 msgstr "Guardar zona"
 
-msgid "Neural"
-msgstr "Neuronales"
+msgid "Warmth"
+msgstr "Calidez"
 
 msgid "Smooth Motion"
 msgstr "Movimiento fluido"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Una red neuronal dibuja los fotogramas que faltan en un clip ralentizado o con pocos fotogramas por segundo."
+
+msgid "Light"
+msgstr "Claro"
 
 msgid "Super Scale"
 msgstr "Superresolución"
@@ -44839,3 +45207,888 @@ msgstr "Detalle"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automática,Ligera,Rápida,Óptima"
+
+msgid "Glow"
+msgstr "Resplandor"
+
+msgid "Flash"
+msgstr "Flash"
+
+msgid "Prism"
+msgstr "Prisma"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut se ha actualizado"
+
+msgid "New Project"
+msgstr "Nuevo proyecto"
+
+msgid "Projects"
+msgstr "Proyectos"
+
+msgid "The file is not there"
+msgstr "El archivo no está"
+
+msgid "No project with such a name"
+msgstr "No hay ningún proyecto con ese nombre"
+
+msgid "Welcome! What is your first film?"
+msgstr "¡Te damos la bienvenida! ¿Cuál es tu primera película?"
+
+msgid "Wide"
+msgstr "Panorámico"
+
+msgid "Computer and TV"
+msgstr "Ordenador y TV"
+
+msgid "Posts"
+msgstr "Publicaciones"
+
+msgid "Cinema"
+msgstr "Cine"
+
+msgid "Extra wide"
+msgstr "Ultrapanorámico"
+
+msgid "OSS with DMA access"
+msgstr "OSS con acceso DMA"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Colocar encima"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Añadir al final"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "No hay ningún clip bajo el cursor de reproducción para reemplazar"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "El clip nuevo es más corto que el que se va a reemplazar"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "No se ha podido colocar el clip en la línea de tiempo"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Elige primero un clip en el contenedor de medios"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Página: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Añadir nodo"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Desactivar o activar el nodo"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Desactivar o activar todos los nodos"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Fotogramas por segundo"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Códec de vídeo"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bits"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Códec de audio"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Estéreo"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "En la línea de tiempo"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Carpetas a mano"
+
+msgid "Do Not Keep at Hand"
+msgstr "No tener a mano"
+
+msgid "Add to Media Pool"
+msgstr "Añadir al contenedor de medios"
+
+msgid "Keep Folder at Hand"
+msgstr "Tener la carpeta a mano"
+
+msgid "No films, sounds or pictures here"
+msgstr "Aquí no hay vídeos, sonidos ni imágenes"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Cambiar nodo de color"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Añadir nodo de color"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Activar o desactivar nodo de color"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Restablecer todos los nodos de color"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "La ventana solo puede seguir en un vídeo que avanza hacia delante"
+
+msgid "The film could not be read"
+msgstr "No se ha podido leer el vídeo"
+
+msgid "What the window follows was lost"
+msgstr "La ventana ha perdido lo que seguía"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Aplicar etalonaje"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Tono frente a tono"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Tono frente a sat."
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Tono frente a lum."
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Lum. frente a sat."
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Sat. frente a sat."
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Tomar color"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Resaltar"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Luminancia"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Selector de color"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Encuadre inteligente"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Seguir la cara"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Voz clara"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Sin ruido"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Volumen uniforme"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Brillante"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dinámica"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Compresor"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Compensación"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Puerta de ruido"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Movimiento"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Ritmo"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Segundo color"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Detrás de la persona"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Texto del título"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Cambiar título"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "El encuadre solo puede seguir una cara en un vídeo que avanza hacia delante"
+
+msgid "Follow the face"
+msgstr "Encuadre sobre la cara"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Cambiar sonido"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Buscando caras: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Cambiar modo de fusión"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Subexponer color"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Sobreexponer color"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Luz suave"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Luz fuerte"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Exclusión"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "Parade"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "No se ha encontrado el archivo LUT: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Desactivar"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Activar"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Quitar LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Restablecer todo"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Nodos"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Lleva el cursor a un clip para etalonarlo"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Mueve una rueda o una curva: el primer nodo aparece solo"
+
+msgid "Remove Keyframe"
+msgstr "Eliminar fotograma clave"
+
+msgid "Add Keyframe"
+msgstr "Añadir fotograma clave"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Seguir hacia atrás"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Detener seguimiento"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Seguir hacia delante"
+
+msgid "First put a window on what is to be followed"
+msgstr "Primero coloca una ventana sobre lo que se quiere seguir"
+
+msgid "Remove All Keyframes"
+msgstr "Eliminar todos los fotogramas clave"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Borrar seguimiento"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Aplicar el etalonaje de este clip"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Cine"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Tarde cálida"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Noche fría"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Película desvaída"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Plata"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Blanco y negro"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Rosa"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Bosque"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neón"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Foto antigua"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Piel limpia"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "No es una tabla de color: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Añadir archivos LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Tablas de color"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Guardar este fotograma y su etalonaje"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "El doble clic aplica el etalonaje"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Aplicar etalonaje"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Añadir a los nodos"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Eliminar imagen fija"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Estilos"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Imágenes fijas"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Suelta aquí archivos .cube o pulsa el signo más de arriba"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "La cámara de arriba guarda un fotograma junto con su etalonaje"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Títulos"
+
+msgid "No face was found in the clip"
+msgstr "No se ha encontrado ninguna cara en el clip"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Ascenso"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Amplitud"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Barra"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Placas"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neón"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Saltos"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Mitades"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Glitch"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Destello"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Relleno"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Onda"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Impacto"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Créditos finales"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Cristal"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Añadir título"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Títulos"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Rótulos inferiores"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Brillantes"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Final de la película"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Tu título"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Segunda línea"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Dirigido por\nTu nombre\n\nMúsica\nTu nombre\n\nGracias por ver"
+
+msgid "Timeline View Options"
+msgstr "Opciones de vista de la línea de tiempo"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Recorte"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Cuchilla"
+
+msgid "Jump to Start"
+msgstr "Ir al principio"
+
+msgid "Play Reverse"
+msgstr "Reproducir hacia atrás"
+
+msgid "Jump to End"
+msgstr "Ir al final"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Temperatura"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Matiz"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Pivote"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Detalle medio"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Realce de color"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Sombras"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Altas luces"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Mezcla de lum."
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Curvas, selector, ventana"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galería"
+
+msgid "Audio Waveforms"
+msgstr "Formas de onda de audio"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Audio %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Vídeo %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Cómo se superpone la imagen sobre las pistas inferiores. Se modifica en el Inspector."
+
+msgid "Bring Back Color"
+msgstr "Recuperar el color"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Colorea una película en blanco y negro: una red neuronal sabe de qué color son la piel, el cielo, la hierba y la madera."
+
+msgid "Steadiness"
+msgstr "Estabilidad del color"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Conserva solo lo que está más cerca que una distancia, o muestra el mapa de distancias."
+
+msgid "Only what is near,Map of distances"
+msgstr "Solo lo cercano,Mapa de distancias"
+
+msgid "Result"
+msgstr "Resultado"
+
+msgid "Nearness"
+msgstr "Cercanía"
+
+msgid "Hide Faces"
+msgstr "Ocultar caras"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Encuentra las caras y las tapa mientras se mueven."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Desenfoque,Mosaico,Negro"
+
+msgid "Cover"
+msgstr "Cubrir con"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Todas,Todas menos la principal,Solo la principal"
+
+msgid "Whose"
+msgstr "Qué caras"
+
+msgid "Color in Focus"
+msgstr "Color en el foco"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Solo lo que está enfocado conserva su color y su luz."
+
+msgid "What stands at the point,A distance"
+msgstr "Lo que está en el punto,Una distancia"
+
+msgid "Focus On"
+msgstr "Enfocar en"
+
+msgid "Point X"
+msgstr "Punto X"
+
+msgid "Point Y"
+msgstr "Punto Y"
+
+msgid "Depth in Focus"
+msgstr "Profundidad de campo"
+
+msgid "Fog"
+msgstr "Niebla"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Añade niebla a la imagen: cuanto más lejos está algo, menos se ve."
+
+msgid "Density"
+msgstr "Densidad"
+
+msgid "Clear Near the Camera"
+msgstr "Despejado junto a la cámara"
+
+msgid "Color Node"
+msgstr "Nodo de color"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Un nodo de la página Color: ruedas, curvas, un selector de color y una ventana. Se modifica en esa página."
+
+msgid "Grade"
+msgstr "Etalonaje"
+
+msgid "Lens Blur"
+msgstr "Desenfoque de objetivo"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Desenfoca lo que está más cerca o más lejos que el foco, como un objetivo caro. Las distancias las calcula una red neuronal."
+
+msgid "Light in the Dark"
+msgstr "Luz en la oscuridad"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Abre las sombras de un vídeo oscuro. El cielo y las lámparas no se queman y el ruido no aumenta."
+
+msgid "Deep Black"
+msgstr "Negro profundo"
+
+msgid "Against Noise"
+msgstr "Contra el ruido"
+
+msgid "Person and Background"
+msgstr "Persona y fondo"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Recorta a las personas del fondo sin pantalla verde. El fondo desaparece, se desenfoca, se colorea o se cambia."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Quitar,Cambiar,Color,Dejar solo el fondo"
+
+msgid "Blur of the Background"
+msgstr "Desenfoque del fondo"
+
+msgid "Light of the Background"
+msgstr "Luz del fondo"
+
+msgid "Background without Color"
+msgstr "Fondo sin color"
+
+msgid "Hardness of the Edge"
+msgstr "Dureza del borde"
+
+msgid "Skin Retouch"
+msgstr "Retoque de piel"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Deja la piel de la cara suave y uniforme, y los ojos más claros. El pelo, los labios y las cejas siguen nítidos."
+
+msgid "Pores"
+msgstr "Poros"
+
+msgid "Even Tone"
+msgstr "Tono uniforme"
+
+msgid "Eyes"
+msgstr "Ojos"
+
+msgid "Equalizer and Dynamics"
+msgstr "Ecualizador y dinámica"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Un ecualizador de seis bandas, una puerta de ruido, un compresor y un limitador. Se modifica en el Inspector."
+
+msgid "Moving Title"
+msgstr "Título animado"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Texto que aparece, se mueve y se va. Se modifica en el Inspector."
+
+msgid "Alone"
+msgstr "Sin imagen"
+
+msgid "Clear Voice"
+msgstr "Voz clara"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Deja la voz y quita el ruido de alrededor: viento, tráfico, un ventilador, una multitud. Lo hace una red neuronal, también durante la reproducción."
+
+msgid "Without Noise"
+msgstr "Sin ruido"
+
+msgid "Even Loudness"
+msgstr "Volumen uniforme"
+
+msgid "Burn Away"
+msgstr "Quemado"
+
+msgid "The picture burns away and shows the next one."
+msgstr "La imagen se quema y muestra la siguiente."
+
+msgid "Size of the Pieces"
+msgstr "Tamaño de los trozos"
+
+msgid "Depth Reveal"
+msgstr "Revelado por profundidad"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "El siguiente plano aparece desde lo más lejano hasta lo más cercano, con un borde luminoso. Las distancias las calcula una red neuronal."
+
+msgid "A flash of a camera."
+msgstr "El flash de una cámara."
+
+msgid "Rack Focus"
+msgstr "Cambio de foco"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "El foco sale de un plano y pasa al siguiente, como con un objetivo. Las distancias las calcula una red neuronal."
+
+msgid "Light Leak"
+msgstr "Fuga de luz"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Una luz cálida entra en la cámara y deja tras de sí el siguiente plano."
+
+msgid "Right,Left"
+msgstr "Derecha,Izquierda"
+
+msgid "Person Stays"
+msgstr "La persona permanece"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Primero cambia el lugar alrededor de la persona; la persona se va la última. Una red neuronal encuentra a las personas."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Los colores se separan y vuelven a unirse en el siguiente plano."
+
+msgid "Glitch"
+msgstr "Interferencias"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "La señal se rompe y vuelve con el siguiente plano."
+
+msgid "Smooth Cut"
+msgstr "Corte suave"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Une dos planos parecidos: una red neuronal detecta qué se ha movido entre ellos y lleva uno hasta el otro, como si no hubiera corte."
+
+msgid "Soft start and end"
+msgstr "Inicio y final suaves"
+
+msgid "Large,Usual,Small"
+msgstr "Grandes,Normales,Pequeños"
+
+msgid "Movements"
+msgstr "Movimientos"
+
+msgid "Fly Through"
+msgstr "Atravesar"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "La cámara vuela a través de la imagen, junto a lo cercano, hasta el siguiente plano. Las distancias las calcula una red neuronal."
+
+msgid "Spin"
+msgstr "Giro"
+
+msgid "The camera turns over into the next shot."
+msgstr "La cámara da la vuelta hasta el siguiente plano."
+
+msgid "Whip Pan"
+msgstr "Barrido"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "La cámara se lanza hacia un lado y aterriza en el siguiente plano."
+
+msgid "Right,Left,Up,Down"
+msgstr "Derecha,Izquierda,Arriba,Abajo"
+
+msgid "Zoom Through"
+msgstr "Zoom de paso"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Un zoom rápido de un plano al siguiente."
+
+msgid "In,Out"
+msgstr "Acercar,Alejar"

@@ -292,6 +292,12 @@ public:
        @param transitionId is the data describing the dropped composition
     */
     Q_INVOKABLE void insertNewMix(int tid, int position, const QString &transitionId);
+    /** @brief A transition between a clip and its neighbour; clips without spare frames are trimmed for it. */
+    bool mixWithRoom(int cid, const QString &transitionId, int delta);
+    /** @brief The people of the film below, cut out and laid over this clip */
+    QList<int> peopleOver(int cid) const;
+    /** @brief A title goes behind the people of the film below, or comes to the front again */
+    bool setBehindPeople(int cid, bool behind);
     /** @brief Returns the cut position if the composition is over a cut between 2 clips, -1 otherwise
     */
     Q_INVOKABLE int isOnCut(int cid) const;

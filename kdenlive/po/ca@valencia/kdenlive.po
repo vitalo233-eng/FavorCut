@@ -44424,6 +44424,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "Tots els projectes"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automàtic"
@@ -44435,6 +44439,98 @@ msgstr "Fix"
 msgctxt "quality"
 msgid "High"
 msgstr "Alta"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Inserix"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Sobreescriu"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Substituïx"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Resolució"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Duració"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Espai de color"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Canals"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Mida del fitxer"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Fitxer"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Amunt"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "A mida"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Invertix"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Reinicialitza"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "To"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Saturació"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Amplària"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Alçària"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horitzontal"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertical"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Suavitat"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Corbes"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Finestra"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -44481,6 +44577,10 @@ msgid "Opacity"
 msgstr "Opacitat"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Mode de barreja"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Revers"
 
@@ -44492,6 +44592,126 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Equalitzador"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Ajustaments predefinits"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Relació"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Atac"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Llançament"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Limitador"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Títol"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Gruix"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Mida"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Alinea"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Esquerra"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centre"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Dreta"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Color"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Ombra"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Capa"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Enfosquit"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Multiplicació"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Aclarit"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Pantalla"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Afig"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Superposició"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Diferència"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Altres"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Forma d'ona"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vectoscopi"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histograma"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Reinicialitza"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Suprimix"
+
 msgctxt "page"
 msgid "Media"
 msgstr "Multimèdia"
@@ -44499,6 +44719,34 @@ msgstr "Multimèdia"
 msgctxt "panel"
 msgid "Scopes"
 msgstr "Electroscopis"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Silenci"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Vora"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Títol"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Afig una transició"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Contrast"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44512,9 +44760,21 @@ msgctxt "color wheel"
 msgid "Gain"
 msgstr "Guany"
 
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Desplaçament"
+
 msgctxt "page"
 msgid "Edit"
 msgstr "Edita"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Clips"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Clips"
 
 msgctxt "Timeline Tool"
 msgid "Roll"

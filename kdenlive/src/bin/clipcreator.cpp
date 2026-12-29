@@ -78,15 +78,15 @@ QString ClipCreator::createTitleClip(const std::unordered_map<QString, QString> 
 }
 
 QString ClipCreator::createColorClip(const QString &color, int duration, const QString &name, const QString &parentFolder,
-                                     const std::shared_ptr<ProjectItemModel> &model, const std::function<void(const QString &)> &readyCallBack)
+                                     const std::shared_ptr<ProjectItemModel> &model, const std::function<void(const QString &)> &readyCallBack, bool select)
 {
     QDomDocument xml;
 
     auto prod = createProducer(xml, ClipType::Color, color, name, duration, QStringLiteral("color"));
 
     QString id;
-    std::function<void(const QString &)> callBack = [readyCallBack](const QString &binId) {
-        if (pCore->window()) {
+    std::function<void(const QString &)> callBack = [readyCallBack, select](const QString &binId) {
+        if (select && pCore->window()) {
             pCore->activeBin()->selectClipById(binId);
         }
         if (readyCallBack) {

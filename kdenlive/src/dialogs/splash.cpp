@@ -5,6 +5,7 @@
 
 #include "splash.hpp"
 #include "core.h"
+#include "favor/start.h"
 #include "kdenlivesettings.h"
 #include "project/projectmanager.h"
 #include <QDebug>
@@ -120,8 +121,11 @@ void Splash::calculateDates(QPromise<int> &promise, const QStringList filesList)
         if (promise.isCanceled()) {
             return; // Exit cleanly
         }
-        QMetaObject::invokeMethod(m_rootObject, "updateDate", Q_ARG(QVariant, ix),
-                                  Q_ARG(QVariant, locale.toString(QFileInfo(s).lastModified(), "dd/MM/yy HH:mm")));
+        const QFileInfo info(s);
+        const QString cover = Favor::coverOf(s);
+        QMetaObject::invokeMethod(m_rootObject, "updateFilm", Q_ARG(QVariant, ix), Q_ARG(QVariant, cover.isEmpty() ? QString() : QUrl::fromLocalFile(cover).toString()),
+                                  Q_ARG(QVariant, Favor::aboutOf(cover)), Q_ARG(QVariant, locale.toString(info.lastModified(), QLocale::ShortFormat)),
+                                  Q_ARG(QVariant, info.exists()));
         ix++;
     }
 }
@@ -189,6 +193,7 @@ void Splash::clearHistory()
 
 void Splash::forgetFile(const QString &path)
 {
+    Favor::dropCover(path);
     KConfigGroup history(KSharedConfig::openConfig(), "Recent Files");
     auto entries = history.entryMap();
     QString entryName;

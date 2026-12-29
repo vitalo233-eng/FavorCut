@@ -225,6 +225,7 @@ ecm_add_app_icon(kdenlive ICONS ${ICON_FILES})
 ## Kdenlive Executable
 qt_add_executable(kdenlive MACOSX_BUNDLE main.cpp ${kdenlive_extra_SRCS} ${kdenlive})
 target_include_directories(kdenlive
+    PRIVATE ${FAVOR_ENGINE}
     PRIVATE ${CMAKE_BINARY_DIR}
     )
 
@@ -248,6 +249,7 @@ install(TARGETS kdenlive DESTINATION ${KDE_INSTALL_BINDIR})
 
 ## Kdenlive Lib
 target_include_directories(kdenliveLib PRIVATE
+    ${FAVOR_ENGINE}
     ${CMAKE_BINARY_DIR}
     ${CMAKE_CURRENT_SOURCE_DIR}
     ${CMAKE_CURRENT_SOURCE_DIR}/lib/external

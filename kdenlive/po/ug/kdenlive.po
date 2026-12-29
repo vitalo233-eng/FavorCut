@@ -41550,6 +41550,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr ""
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "ھەممە قۇرۇلۇش"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "ئاپتوماتىك"
@@ -41561,6 +41565,90 @@ msgstr "مۇقىم"
 msgctxt "quality"
 msgid "High"
 msgstr "يۇقىرى"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "قىستۇر"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "قاپلا"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "ئالماشتۇر"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "ئېنىقلىق"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "ۋاقتى"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "رەڭ بوشلۇقى"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "قانال"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "ھۆججەت چوڭلۇقى"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "ھۆججەت"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "ئۈستى"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "ئىختىيارى"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "ئەكسى رەڭگە ئالماشتۇر"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "ئەسلىگە قايتۇر"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "رەڭگى"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "تويۇنۇش"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "كەڭلىك"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "ئېگىزلىك"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "توغرىسىغا"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "بويىغا"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "ئەگرى سىزىقلار"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "كۆزنەك"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -41594,9 +41682,121 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "ئەكسىچە"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "تەڭشىگۈچ"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "ئالدىن تەڭشەش"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "نىسبەت"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "ماۋزۇ"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "چوڭلۇقى"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "توغرىلا"
+
+msgctxt "align"
+msgid "Left"
+msgstr "سول"
+
+msgctxt "align"
+msgid "Center"
+msgstr "ئوتتۇرا"
+
+msgctxt "align"
+msgid "Right"
+msgstr "ئوڭ"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "رەڭ"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "سايە"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "قەۋەت"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "قارايت"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "ھەسسىلەپ ئېشىش"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "يورۇت"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "ئېكران"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "قوش"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "دەستىلە"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "پەرق"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "باشقا"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "چاسا دىياگرامما"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "ئەسلىگە قايتۇر"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "ئۆچۈر"
+
 msgctxt "page"
 msgid "Media"
 msgstr "ۋاسىتە"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "جەنۇب"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "ئۈنسىز"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "گىرۋەك"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "ماۋزۇ"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "سېلىشتۇرمىسى"
 
 msgctxt "color wheel"
 msgid "Gamma"
@@ -41605,6 +41805,10 @@ msgstr "گامما"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "ئېشىش"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "ئېغىش"
 
 msgctxt "page"
 msgid "Edit"

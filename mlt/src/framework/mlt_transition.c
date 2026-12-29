@@ -152,9 +152,10 @@ void mlt_transition_set_in_and_out(mlt_transition self, mlt_position in, mlt_pos
 
 void mlt_transition_set_tracks(mlt_transition self, int a_track, int b_track)
 {
+    // The frames kept are as many as the tracks between: both change at once
+    pthread_mutex_lock(&self->mutex);
     mlt_properties_set_int(MLT_TRANSITION_PROPERTIES(self), "a_track", a_track);
     mlt_properties_set_int(MLT_TRANSITION_PROPERTIES(self), "b_track", b_track);
-    pthread_mutex_lock(&self->mutex);
     free(self->frames);
     self->frames = NULL;
     pthread_mutex_unlock(&self->mutex);
@@ -514,6 +515,9 @@ static int transition_get_frame(mlt_service service, mlt_frame_ptr frame, int in
 
     mlt_properties properties = MLT_TRANSITION_PROPERTIES(self);
 
+    // Only act on this operation once per multitrack iteration from the tractor
+    pthread_mutex_lock(&self->mutex);
+
     int accepts_blanks = mlt_properties_get_int(properties, "accepts_blanks");
     int a_track = mlt_properties_get_int(properties, "a_track");
     int b_track = mlt_properties_get_int(properties, "b_track");
@@ -532,8 +536,6 @@ static int transition_get_frame(mlt_service service, mlt_frame_ptr frame, int in
     a_track = a_track < 0 ? 0 : a_track;
     b_track = b_track < 0 ? 0 : b_track;
 
-    // Only act on this operation once per multitrack iteration from the tractor
-    pthread_mutex_lock(&self->mutex);
     if (!self->held) {
         int active = 0;
         int i = 0;

@@ -1514,23 +1514,8 @@ msgstr ""
 msgid "Apply Contrast Adaptive Sharpen filter to video stream."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_cas.xml:8
-#: data/effects/avfilter/avfilter_crossfeed.xml:10
-#: data/effects/avfilter/avfilter_fspp.xml:15
-#: data/effects/avfilter/avfilter_gradfun.xml:11
-#: data/effects/avfilter/avfilter_histeq.xml:8
-#: data/effects/avfilter/avfilter_huesaturation.xml:26
-#: data/effects/avfilter/avfilter_noise.xml:11
-#: data/effects/avfilter/avfilter_noise.xml:39
-#: data/effects/avfilter/avfilter_noise.xml:53
-#: data/effects/avfilter/avfilter_noise.xml:67
-#: data/effects/avfilter/avfilter_normalize.xml:24
-#: data/effects/frei0r/frei0r_normaliz0r.xml:24
-#: data/effects/frei0r/frei0r_squigglevision.xml:8
-#, fuzzy, kde-format
-#| msgid "Stretch"
 msgid "Strength"
-msgstr "खींचना"
+msgstr "तीव्रता"
 
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
@@ -2075,21 +2060,8 @@ msgstr "चोटियों को हाइलाइट करें"
 msgid "Blue highlight spot"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_colorcorrect.xml:20
-#: data/effects/avfilter/avfilter_colorize.xml:11
-#: data/effects/avfilter/avfilter_colortemperature.xml:14
-#: data/effects/avfilter/avfilter_eq.xml:14
-#: data/effects/avfilter/avfilter_hsvhold.xml:13
-#: data/effects/avfilter/avfilter_hsvkey.xml:13
-#: data/effects/frei0r/frei0r_colorize.xml:12
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:49
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:121
-#: data/effects/frei0r/frei0r_saturat0r.xml:8
-#: data/transitions/frei0r/frei0r_saturation.xml:4
-#, fuzzy, kde-format
-#| msgid "HSV Saturation"
 msgid "Saturation"
-msgstr "एचएसवी संतृप्ति"
+msgstr "सैचुरेशन"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:23
 #, fuzzy, kde-format
@@ -9977,12 +9949,8 @@ msgstr "अंतिम लाभ"
 msgid "Offset"
 msgstr "ओफ़्सेट"
 
-#: data/effects/frei0r/frei0r_cairogradient.xml:39
-#: data/effects/frei0r/frei0r_softglow.xml:9
-#, fuzzy, kde-format
-#| msgid "Add Model"
 msgid "Blend Mode"
-msgstr "मॉडल जोड़ें"
+msgstr "ब्लेंड मोड"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:40
 #: data/transitions/frei0r/frei0r_cairoaffineblend.xml:26
@@ -12150,13 +12118,6 @@ msgstr "अरेखीय पैमाना"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr ""
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "रीसेट करें"
 
@@ -20112,11 +20073,8 @@ msgstr "रूपांतरण, विकृति और परिप्र�
 msgid "Grain and Noise"
 msgstr "अनाज और शोर"
 
-#: data/kdenliveeffectscategory.rc:22
-#, fuzzy, kde-format
-#| msgid "Utility"
 msgid "Utilities"
-msgstr "उपयोगिता"
+msgstr "यूटिलिटीज़"
 
 #: data/kdenliveeffectscategory.rc:26
 #, kde-format
@@ -22358,12 +22316,8 @@ msgstr "सी"
 msgid "No audio"
 msgstr "ऑडियो रिकॉर्ड करें"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
-msgstr "डीबी"
+msgstr "dB"
 
 #: src/audiomixer/mixermanager.cpp:343
 #, kde-format
@@ -22413,9 +22367,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "एल"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "आर"
@@ -23997,10 +23948,8 @@ msgstr "खेलने का क्षेत्र"
 msgid "Unmute"
 msgstr "अप्रसन्नता"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "आवाज़ बंद करना"
+msgstr "म्यूट करें"
 
 #: src/bin/previewpanel.cpp:72
 #, fuzzy, kde-format
@@ -27330,26 +27279,42 @@ msgstr ""
 msgid "Open Project…"
 msgstr "प्रोजेक्ट खोलें…"
 
+#: src/dialogs/Splash.qml:334
+#, fuzzy, kde-format
+#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "हाल के खोलें"
+msgstr "दस्तावेज़ खोलें"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr "हाल के प्रोजेक्ट का इतिहास साफ़ करें"
+msgstr ""
 
 msgid "Remove file from list"
 msgstr "सूची से फ़ाइल हटाएँ"
 
+#: src/dialogs/Splash.qml:477
+#, fuzzy, kde-format
+#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "नया प्रोजेक्ट…"
+msgstr "पुरालेख परियोजना…"
 
+#: src/dialogs/Splash.qml:505
+#, fuzzy, kde-format
+#| msgid "Test Proxy Profiles"
 msgid "New From Profile"
-msgstr "प्रोफ़ाइल से नया"
+msgstr "प्रॉक्सी प्रोफाइल का परीक्षण करें"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "हाल की प्रोफ़ाइल का इतिहास साफ़ करें"
+msgstr ""
 
+#: src/dialogs/Splash.qml:607
+#, fuzzy, kde-format
+#| msgid "Request option from list"
 msgid "Remove profile from list"
-msgstr "सूची से प्रोफ़ाइल हटाएँ"
+msgstr "सूची से विकल्प का अनुरोध करें"
 
 msgid "Show on Startup"
 msgstr "शुरू होने पर दिखाएँ"
@@ -27357,23 +27322,37 @@ msgstr "शुरू होने पर दिखाएँ"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "पिछली बार शुरू होते समय Favor Cut क्रैश हो गया। कॉन्फ़िगरेशन रीसेट करके फिर से शुरू करें?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr "Favor Cut को और बेहतर बनाने में हमारी मदद करें"
+msgstr ""
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
-msgstr "योगदान करें…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
-msgstr "दान करें…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:824
+#, fuzzy, kde-format
+#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Favor Cut के त्वरित सेटअप में आपका स्वागत है</h3>"
+msgstr "केडेनलाइव%1 में आपका स्वागत है"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "हमेशा गहरी रंग थीम का उपयोग करें"
+msgstr ""
 
+#: src/dialogs/Splash.qml:842
+#, fuzzy, kde-format
+#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>डिफ़ॉल्ट प्रोजेक्ट प्रोफ़ाइल</b>"
+msgstr "डिफ़ॉल्ट प्रोजेक्ट प्रोफ़ाइल बदलें"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27384,20 +27363,40 @@ msgstr "संकल्प"
 msgid "Frame Rate"
 msgstr "फ़्रेम दर"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
-msgstr "इंटरलेस्ड"
+msgstr "interlaced"
 
+#: src/dialogs/Splash.qml:1028
+#, fuzzy, kde-format
+#| msgid "Video tracks:"
 msgid "Video Tracks"
-msgstr "वीडियो ट्रैक"
+msgstr "वीडियो ट्रैक:"
 
+#: src/dialogs/Splash.qml:1037
+#, fuzzy, kde-format
+#| msgid "Audio tracks:"
 msgid "Audio Tracks"
-msgstr "ऑडियो ट्रैक"
+msgstr "ऑडियो ट्रैक:"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "इसे बाद में सेटिंग्स में कभी भी बदला जा सकता है।"
+msgstr ""
 
+#: src/dialogs/Splash.qml:1089
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Online documentation"
 msgid "Check Online Documentation"
-msgstr "ऑनलाइन दस्तावेज़ देखें"
+msgstr "ऑनलाइन दस्तावेज़ीकरण"
 
 msgid "Start Editing"
 msgstr "संपादन शुरू करें"
@@ -44399,9 +44398,26 @@ msgstr "%1घंटा"
 msgid "Made from Kdenlive"
 msgstr "Kdenlive पर आधारित"
 
+msgid "Phone"
+msgstr "फ़ोन"
+
+msgid "All Settings…"
+msgstr "सभी सेटिंग्स…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "हार्डवेयर"
+
+msgid "Neural"
+msgstr "न्यूरल"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "कुछ नहीं मिला"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "सभी परियोजनाएं"
 
 msgid "Show in Folder"
 msgstr "फ़ोल्डर में दिखाएँ"
@@ -44461,9 +44477,6 @@ msgstr "फ़ाइल का नाम"
 msgid "What to Export"
 msgstr "क्या निर्यात करें"
 
-msgid "All Settings…"
-msgstr "सभी सेटिंग्स…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "इस तरह की फ़ाइल यहाँ नहीं बनाई जा सकती: एन्कोडर मौजूद नहीं है"
 
@@ -44486,6 +44499,118 @@ msgstr "मध्यम"
 msgctxt "quality"
 msgid "Small File"
 msgstr "छोटी फ़ाइल"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "डालना"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "ओवरराइट"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "बदलें"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "रिज़ॉल्यूशन"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "अवधि"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "रंग स्थान"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 किलोहर्ट्ज"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "चैनल"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "फ़ाइल का साइज़"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "फ़ाइल"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "होम फ़ोल्डर"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "वीडियो"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "चित्र"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "संगीत"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "डाउनलोड"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "डेस्कटॉप"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "डिस्क"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "पीछे"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "ऊपर"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "कस्टम"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "औंधाना"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "चौड़ाई"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "ऊंचाई"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "क्षैतिज"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "लंबवत"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "मृदुता"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "विंडो"
 
 msgctxt "settings"
 msgid "Processor"
@@ -44546,7 +44671,7 @@ msgstr "मापा जा रहा है…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "अलग कार्ड · अपनी मेमोरी %1 GB"
+msgstr "अलग कार्ड · अपनी %1 GB मेमोरी"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
@@ -44557,7 +44682,7 @@ msgstr "%1 · न्यूरल इफ़ेक्ट संभालता ह
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "360p से 1440p तक सुपर स्केल: %1 फ़्रेम प्रति सेकंड · %2% काम संभालता है"
+msgstr "360p से 1440p तक सुपर स्केल: %1 फ़्रेम प्रति सेकंड · %2% काम लेता है"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -44659,6 +44784,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "पैन"
@@ -44666,8 +44795,120 @@ msgstr "पैन"
 msgid "Left / Right"
 msgstr "बाएँ / दाएँ"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "इक्वलाइज़र"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "प्रीसेट"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "आवाज़"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "गर्म"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "फ़ोन"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "रिलीज़"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "शीर्षक"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "आकार"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "संरेखित"
+
+msgctxt "align"
+msgid "Left"
+msgstr "बायाँ"
+
+msgctxt "align"
+msgid "Center"
+msgstr "केंद्र"
+
+msgctxt "align"
+msgid "Right"
+msgstr "दायाँ"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "रंग"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "छाया"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "परत"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "सामान्य"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "स्क्रीन"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "जोड़ें"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "ओवरले"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "अन्य"
+
 msgid "Select a clip to change it"
 msgstr "बदलने के लिए क्लिप चुनें"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "तरंग"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "vectorscope"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "हिस्टोग्राम"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "नाम बदलें…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "चटख"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "फ़ोल्डर में दिखाएँ"
 
 msgctxt "page"
 msgid "Media"
@@ -44686,6 +44927,38 @@ msgstr "इंस्पेक्टर"
 msgid "Export"
 msgstr "निर्यात"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "आर"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "एस"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "म्यूट करें"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "मुलायम"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "टाइपिंग"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "शीर्षक"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "संक्रमण जोड़ें"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "अंतर"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "लिफ़्ट"
@@ -44697,6 +44970,10 @@ msgstr "गामा"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "गेन"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "ओफ़्सेट"
 
 msgctxt "page"
 msgid "Edit"
@@ -44711,6 +44988,14 @@ msgstr "FavorOS का वीडियो संपादक, Kdenlive पर �
 
 msgid "Color Wheels"
 msgstr "कलर व्हील"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "क्लिप्स"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "क्लिप्स"
 
 msgctxt "Timeline Tool"
 msgid "Slide"
@@ -44729,14 +45014,17 @@ msgstr "स्लाइड टूल"
 msgid "Save zone"
 msgstr "ज़ोन सहेजें"
 
-msgid "Neural"
-msgstr "न्यूरल"
+msgid "Warmth"
+msgstr "गर्माहट"
 
 msgid "Smooth Motion"
 msgstr "सहज गति"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "धीमी की गई या कम फ़्रेम दर वाली क्लिप के छूटे हुए फ़्रेम न्यूरल नेटवर्क से बनाता है।"
+
+msgid "Light"
+msgstr "हल्का"
 
 msgid "Super Scale"
 msgstr "सुपर स्केल"
@@ -44749,3 +45037,940 @@ msgstr "बारीकी"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "स्वचालित,हल्का,तेज़,बेहतरीन"
+
+msgid "Glow"
+msgstr "चमक"
+
+msgid "Flash"
+msgstr "फ़्लैश"
+
+msgid "Prism"
+msgstr "प्रिज़्म"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut अपडेट हो गया है"
+
+msgid "New Project"
+msgstr "नया प्रोजेक्ट"
+
+msgid "Projects"
+msgstr "प्रोजेक्ट"
+
+msgid "The file is not there"
+msgstr "फ़ाइल वहाँ नहीं है"
+
+msgid "No project with such a name"
+msgstr "इस नाम का कोई प्रोजेक्ट नहीं है"
+
+msgid "Welcome! What is your first film?"
+msgstr "स्वागत है! आपकी पहली फ़िल्म कौन सी होगी?"
+
+msgid "Wide"
+msgstr "चौड़ा"
+
+msgid "Computer and TV"
+msgstr "कंप्यूटर और टीवी"
+
+msgid "Posts"
+msgstr "पोस्ट"
+
+msgid "Cinema"
+msgstr "सिनेमा"
+
+msgid "Extra wide"
+msgstr "अति चौड़ा"
+
+msgid "OSS with DMA access"
+msgstr "DMA एक्सेस वाला OSS"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "सबसे ऊपर रखें"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "अंत में जोड़ें"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "बदलने के लिए प्लेहेड के नीचे कोई क्लिप नहीं है"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "नई क्लिप बदली जाने वाली क्लिप से छोटी है"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "क्लिप को टाइमलाइन पर नहीं रखा जा सका"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "पहले मीडिया पूल में कोई क्लिप चुनें"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "पृष्ठ: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "नोड जोड़ें"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "नोड बंद या चालू करें"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "सभी नोड बंद या चालू करें"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "फ़्रेम प्रति सेकंड"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "वीडियो कोडेक"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 बिट"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "ऑडियो कोडेक"
+
+msgid "Mono"
+msgstr "मोनो"
+
+msgid "Stereo"
+msgstr "स्टीरियो"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "टाइमलाइन पर"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "सहेजे गए फ़ोल्डर"
+
+msgid "Do Not Keep at Hand"
+msgstr "पास रखे फ़ोल्डरों से हटाएँ"
+
+msgid "Add to Media Pool"
+msgstr "मीडिया पूल में जोड़ें"
+
+msgid "Keep Folder at Hand"
+msgstr "फ़ोल्डर पास रखें"
+
+msgid "No films, sounds or pictures here"
+msgstr "यहाँ कोई फ़िल्म, ध्वनि या चित्र नहीं है"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "कलर नोड बदलें"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "कलर नोड जोड़ें"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "कलर नोड बदलें"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "सभी कलर नोड रीसेट करें"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "विंडो केवल आगे की ओर चलने वाली फ़िल्म में पीछा कर सकती है"
+
+msgid "The film could not be read"
+msgstr "फ़िल्म पढ़ी नहीं जा सकी"
+
+msgid "What the window follows was lost"
+msgstr "विंडो जिसका पीछा कर रही थी वह खो गया"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "ग्रेड लागू करें"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "ह्यू बनाम ह्यू"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "ह्यू बनाम सैचुरेशन"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "ह्यू बनाम ल्यूमिनेंस"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "ल्यूमिनेंस बनाम सैचुरेशन"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "सैचुरेशन बनाम सैचुरेशन"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "रंग चुनें"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "चयन दिखाएँ"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "ह्यू"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "सैचुरेशन"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "ल्यूमिनेंस"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "कर्व"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "क्वालिफ़ायर"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "स्मार्ट फ़्रेम"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "चेहरे का पीछा करें"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "ब्लेंड मोड"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "साफ़ आवाज़"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "बिना शोर"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "एकसमान लाउडनेस"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "चमकीला"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "डायनेमिक्स"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "कंप्रेसर"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "अनुपात"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "अटैक"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "मेक-अप गेन"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "नॉइज़ गेट"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "लिमिटर"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "गति"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "लय"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "मोटाई"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "दूसरा रंग"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "व्यक्ति के पीछे"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "शीर्षक का पाठ"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "शीर्षक बदलें"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "फ़्रेम केवल आगे की ओर चलने वाली फ़िल्म में चेहरे का पीछा कर सकता है"
+
+msgid "Follow the face"
+msgstr "चेहरे के साथ चलता फ़्रेम"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "ध्वनि बदलें"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "चेहरे ढूँढे जा रहे हैं: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "ब्लेंड मोड बदलें"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "डार्कन"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "मल्टिप्लाई"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "कलर बर्न"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "लाइटन"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "कलर डॉज"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "सॉफ़्ट लाइट"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "हार्ड लाइट"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "डिफ़रेंस"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "एक्सक्लूज़न"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB परेड"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT फ़ाइल नहीं मिली: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "बंद करें"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "चालू करें"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "LUT हटाएँ"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "सब रीसेट करें"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "नोड"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "ग्रेड करने के लिए प्लेहेड को किसी क्लिप पर ले जाएँ"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "कोई व्हील या कर्व हिलाएँ: पहला नोड अपने-आप आ जाता है"
+
+msgid "Remove Keyframe"
+msgstr "कीफ़्रेम हटाएँ"
+
+msgid "Add Keyframe"
+msgstr "कीफ़्रेम जोड़ें"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "पीछे की ओर ट्रैक करें"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "ट्रैकिंग रोकें"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "आगे की ओर ट्रैक करें"
+
+msgid "First put a window on what is to be followed"
+msgstr "पहले जिसका पीछा करना है उस पर विंडो रखें"
+
+msgid "Remove All Keyframes"
+msgstr "सभी कीफ़्रेम हटाएँ"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "ट्रैकिंग मिटाएँ"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "इस क्लिप का ग्रेड लागू करें"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "सिनेमा"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "गर्म शाम"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "ठंडी रात"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "फीकी फ़िल्म"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "चाँदी"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "श्वेत-श्याम"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "गुलाब"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "जंगल"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "नियॉन"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "पुरानी तस्वीर"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "साफ़ त्वचा"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "यह कलर टेबल नहीं है: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "LUT फ़ाइलें जोड़ें"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "कलर टेबल"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "यह चित्र और इसका ग्रेड सहेजें"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "डबल क्लिक से ग्रेड लागू होता है"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "ग्रेड लागू करें"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "नोड्स में जोड़ें"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "स्टिल हटाएँ"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "लुक"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "स्टिल"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr ".cube फ़ाइलें यहाँ छोड़ें या ऊपर प्लस दबाएँ"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "ऊपर का कैमरा चित्र को उसके ग्रेड के साथ सहेजता है"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "शीर्षक"
+
+msgid "No face was found in the clip"
+msgstr "क्लिप में कोई चेहरा नहीं मिला"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "उभार"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "विस्तार"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "पट्टी"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "प्लेटें"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "नियॉन"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "उछाल"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "दो हिस्से"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "ग्लिच"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "चमक"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "बॉर्डर"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "भराव"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "लहर"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "धमाका"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "अंतिम क्रेडिट"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "काँच"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "शीर्षक जोड़ें"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "शीर्षक"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "लोअर थर्ड"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "चमकीले"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "फ़िल्म का अंत"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "आपका शीर्षक"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "दूसरी पंक्ति"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "निर्देशन\nआपका नाम\n\nसंगीत\nआपका नाम\n\nदेखने के लिए धन्यवाद"
+
+msgid "Timeline View Options"
+msgstr "टाइमलाइन दृश्य विकल्प"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "ट्रिम"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "ब्लेड"
+
+msgid "Jump to Start"
+msgstr "शुरुआत पर जाएँ"
+
+msgid "Play Reverse"
+msgstr "उलटा चलाएँ"
+
+msgid "Jump to End"
+msgstr "अंत पर जाएँ"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "तापमान"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "टिंट"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "पिवट"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "मिड डिटेल"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "कलर बूस्ट"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "शैडो"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "हाइलाइट"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "ल्यूम मिक्स"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "कर्व, की, विंडो"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "गैलरी"
+
+msgid "Audio Waveforms"
+msgstr "ऑडियो वेवफ़ॉर्म"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "ऑडियो %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "वीडियो %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "चित्र नीचे के ट्रैक पर कैसे बैठता है। इसे इंस्पेक्टर में बदला जाता है।"
+
+msgid "Bring Back Color"
+msgstr "रंग लौटाएँ"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "श्वेत-श्याम फ़िल्म में रंग भरता है: न्यूरल नेटवर्क जानता है कि त्वचा, आकाश, घास और लकड़ी का रंग कैसा होता है।"
+
+msgid "Steadiness"
+msgstr "रंग की स्थिरता"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "केवल एक दूरी से पास की चीज़ें रखता है, या दूरियों का नक्शा दिखाता है।"
+
+msgid "Only what is near,Map of distances"
+msgstr "केवल पास की चीज़ें,दूरियों का नक्शा"
+
+msgid "Result"
+msgstr "परिणाम"
+
+msgid "Nearness"
+msgstr "निकटता"
+
+msgid "Hide Faces"
+msgstr "चेहरे छिपाएँ"
+
+msgid "Finds faces and covers them while they move."
+msgstr "चेहरे ढूँढता है और उनके हिलने के दौरान उन्हें ढकता है।"
+
+msgid "Blur,Mosaic,Black"
+msgstr "धुंधलापन,मोज़ेक,काला"
+
+msgid "Cover"
+msgstr "किससे ढकें"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "सभी,मुख्य के अलावा सभी,केवल मुख्य"
+
+msgid "Whose"
+msgstr "किसके चेहरे"
+
+msgid "Color in Focus"
+msgstr "फ़ोकस में रंग"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "केवल फ़ोकस वाली चीज़ें अपना रंग और रोशनी बनाए रखती हैं।"
+
+msgid "What stands at the point,A distance"
+msgstr "बिंदु पर जो है,एक दूरी"
+
+msgid "Focus On"
+msgstr "फ़ोकस किस पर"
+
+msgid "Point X"
+msgstr "बिंदु X"
+
+msgid "Point Y"
+msgstr "बिंदु Y"
+
+msgid "Depth in Focus"
+msgstr "डेप्थ ऑफ़ फ़ील्ड"
+
+msgid "Fog"
+msgstr "कोहरा"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "चित्र में कोहरा डालता है: चीज़ जितनी दूर, उतनी कम दिखती है।"
+
+msgid "Density"
+msgstr "घनत्व"
+
+msgid "Clear Near the Camera"
+msgstr "कैमरे के पास साफ़"
+
+msgid "Color Node"
+msgstr "कलर नोड"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "कलर पेज का एक नोड: व्हील, कर्व, क्वालिफ़ायर और विंडो। इसे उसी पेज पर बदला जाता है।"
+
+msgid "Grade"
+msgstr "कलर ग्रेड"
+
+msgid "Lens Blur"
+msgstr "लेंस ब्लर"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "महँगे लेंस की तरह फ़ोकस से पास या दूर की चीज़ें धुंधली करता है। दूरियाँ न्यूरल नेटवर्क पता करता है।"
+
+msgid "Light in the Dark"
+msgstr "अंधेरे में रोशनी"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "अंधेरी फ़िल्म की शैडो खोलता है। आकाश और लैंप जलते नहीं, और नॉइज़ नहीं बढ़ता।"
+
+msgid "Deep Black"
+msgstr "काले की गहराई"
+
+msgid "Against Noise"
+msgstr "नॉइज़ के विरुद्ध"
+
+msgid "Person and Background"
+msgstr "व्यक्ति और पृष्ठभूमि"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "बिना ग्रीन स्क्रीन के लोगों को पृष्ठभूमि से अलग करता है। पृष्ठभूमि हटाई, धुंधली, रंगी या बदली जाती है।"
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "हटाएँ,बदलें,रंग,केवल पृष्ठभूमि रखें"
+
+msgid "Blur of the Background"
+msgstr "पृष्ठभूमि का धुंधलापन"
+
+msgid "Light of the Background"
+msgstr "पृष्ठभूमि की रोशनी"
+
+msgid "Background without Color"
+msgstr "बिना रंग की पृष्ठभूमि"
+
+msgid "Hardness of the Edge"
+msgstr "किनारे की कठोरता"
+
+msgid "Skin Retouch"
+msgstr "त्वचा रीटच"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "चेहरे की त्वचा को चिकना और एकसमान तथा आँखों को साफ़ करता है। बाल, होंठ और भौंहें तीखे रहते हैं।"
+
+msgid "Pores"
+msgstr "रोमछिद्र"
+
+msgid "Even Tone"
+msgstr "एकसमान रंगत"
+
+msgid "Eyes"
+msgstr "आँखें"
+
+msgid "Equalizer and Dynamics"
+msgstr "इक्वलाइज़र और डायनेमिक्स"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "छह बैंड का इक्वलाइज़र, गेट, कंप्रेसर और लिमिटर। इसे इंस्पेक्टर में बदला जाता है।"
+
+msgid "Moving Title"
+msgstr "चलता शीर्षक"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "पाठ जो आता है, चलता है और चला जाता है। इसे इंस्पेक्टर में बदला जाता है।"
+
+msgid "Alone"
+msgstr "बिना चित्र के"
+
+msgid "Clear Voice"
+msgstr "साफ़ आवाज़"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "आवाज़ रखता है और आसपास का शोर हटाता है: हवा, ट्रैफ़िक, पंखा, भीड़। यह काम न्यूरल नेटवर्क करता है, फ़िल्म चलते समय भी।"
+
+msgid "Without Noise"
+msgstr "बिना शोर"
+
+msgid "Even Loudness"
+msgstr "एकसमान लाउडनेस"
+
+msgid "Burn Away"
+msgstr "जलकर मिटना"
+
+msgid "The picture burns away and shows the next one."
+msgstr "चित्र जलकर हट जाता है और अगला दिखाता है।"
+
+msgid "Size of the Pieces"
+msgstr "टुकड़ों की बारीकी"
+
+msgid "Depth Reveal"
+msgstr "गहराई से प्रकटन"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "अगला शॉट सबसे दूर की चीज़ से सबसे पास की ओर, चमकते किनारे के साथ आता है। दूरियाँ न्यूरल नेटवर्क पता करता है।"
+
+msgid "A flash of a camera."
+msgstr "कैमरे की फ़्लैश।"
+
+msgid "Rack Focus"
+msgstr "रैक फ़ोकस"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "लेंस की तरह फ़ोकस एक शॉट से हटकर अगले पर जाता है। दूरियाँ न्यूरल नेटवर्क पता करता है।"
+
+msgid "Light Leak"
+msgstr "लाइट लीक"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "गर्म रोशनी कैमरे में पड़ती है और पीछे अगला शॉट छोड़ जाती है।"
+
+msgid "Right,Left"
+msgstr "दाएँ,बाएँ"
+
+msgid "Person Stays"
+msgstr "व्यक्ति रहता है"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "पहले व्यक्ति के आसपास की जगह बदलती है; व्यक्ति सबसे अंत में जाता है। लोगों को न्यूरल नेटवर्क ढूँढता है।"
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "रंग अलग होते हैं और अगले शॉट में फिर मिलते हैं।"
+
+msgid "Glitch"
+msgstr "सिग्नल गड़बड़ी"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "सिग्नल टूटता है और अगले शॉट के साथ लौटता है।"
+
+msgid "Smooth Cut"
+msgstr "स्मूद कट"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "एक जैसे दिखने वाले दो शॉट जोड़ता है: न्यूरल नेटवर्क पता लगाता है कि उनके बीच क्या हिला है और एक को दूसरे में ले जाता है, मानो कोई कट था ही नहीं।"
+
+msgid "Soft start and end"
+msgstr "नरम शुरुआत और अंत"
+
+msgid "Large,Usual,Small"
+msgstr "बड़ी,सामान्य,छोटी"
+
+msgid "Movements"
+msgstr "हलचल"
+
+msgid "Fly Through"
+msgstr "दृश्य के आर-पार उड़ान"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "कैमरा चित्र के आर-पार, पास की चीज़ों से आगे उड़कर अगले शॉट में पहुँचता है। दूरियाँ न्यूरल नेटवर्क पता करता है।"
+
+msgid "Spin"
+msgstr "घुमाव"
+
+msgid "The camera turns over into the next shot."
+msgstr "कैमरा पलटकर अगले शॉट में पहुँचता है।"
+
+msgid "Whip Pan"
+msgstr "व्हिप पैन"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "कैमरा झटके से एक ओर घूमता है और अगले शॉट पर रुकता है।"
+
+msgid "Right,Left,Up,Down"
+msgstr "दाएँ,बाएँ,ऊपर,नीचे"
+
+msgid "Zoom Through"
+msgstr "ज़ूम थ्रू"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "एक शॉट से अगले में तेज़ ज़ूम।"
+
+msgid "In,Out"
+msgstr "अंदर,बाहर"

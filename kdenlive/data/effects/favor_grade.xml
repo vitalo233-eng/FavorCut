@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_grade" id="favor_grade" type="video">
+    <name>Color Node</name>
+    <description>One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page.</description>
+    <author>FavorOS</author>
+    <parameter type="hidden" name="grade" default="">
+        <name>Grade</name>
+    </parameter>
+</effect>

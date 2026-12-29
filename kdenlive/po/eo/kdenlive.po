@@ -22842,9 +22842,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "L"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -45014,6 +45011,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "Ĉiuj Projektoj"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Aŭtomata"
@@ -45025,6 +45026,94 @@ msgstr "Fiksita"
 msgctxt "quality"
 msgid "High"
 msgstr "Alta"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Enmeti"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Anstataŭigi"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Distingivo"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Daŭro"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Kolora Spaco"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanaloj"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Dosiera Grandeco"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Dosiero"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Supren"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Propra"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Inverti"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Restarigi"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Nuanco"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Saturiĝo"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Larĝo"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Alteco"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horizontala"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertikala"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Moleco"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Kurboj"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Fenestro"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -45055,6 +45144,10 @@ msgid "Opacity"
 msgstr "Opakeco"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Miksi reĝimon"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Reverse"
 
@@ -45066,9 +45159,153 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Egalizilo"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Antaŭagordoj"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Proporcio"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Atako"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Kadukiĝo"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Limigilo"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Titolo"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Grandeco"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Vicigi"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Maldekstre"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centro"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Ĝuste"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Koloro"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Ombro"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Tavolo"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Malheligi"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Multobligi"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Malpezigi"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Ekrano"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Aldoni"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Overlay"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Diferenco"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Alia"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Ondformo"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorskopo"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogramo"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Restarigi"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Forigi"
+
 msgctxt "panel"
 msgid "Scopes"
 msgstr "Ampleksoj"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Silentigi"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Bordero"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Titolo"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Aldoni Transiron"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrasto"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -45082,9 +45319,21 @@ msgctxt "color wheel"
 msgid "Gain"
 msgstr "Gajno"
 
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Deŝovo"
+
 msgctxt "page"
 msgid "Edit"
 msgstr "Redakti"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Tondaĵoj"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Tondaĵoj"
 
 msgctxt "Timeline Tool"
 msgid "Roll"

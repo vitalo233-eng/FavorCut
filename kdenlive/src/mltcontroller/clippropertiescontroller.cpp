@@ -12,6 +12,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include "bin/bin.h"
 #include "clipcontroller.h"
 #include "core.h"
+#include "favor/favortheme.h"
 #include "dialogs/profilesdialog.h"
 #include "doc/kdenlivedoc.h"
 #include "kdenlivesettings.h"
@@ -65,25 +66,33 @@ PropertiesDelegate::PropertiesDelegate(QObject *parent)
 
 QSize PropertiesDelegate::sizeHint(const QStyleOptionViewItem &option, const QModelIndex &index) const
 {
-    QSize ret = QStyledItemDelegate::sizeHint(option, index);
-    if (index.data(Qt::DisplayRole).toString().isEmpty()) {
-        ret *= 0.3; // separator is smaller
-    }
-    return ret;
+    QSize size = QStyledItemDelegate::sizeHint(option, index);
+    // An empty row is the border between two groups.
+    size.setHeight(index.sibling(index.row(), 0).data().toString().isEmpty() ? 13 : option.fontMetrics.height() + 11);
+    return size;
 }
 
 void PropertiesDelegate::paint(QPainter *painter, const QStyleOptionViewItem &option, const QModelIndex &index) const
 {
-    QStyledItemDelegate::paint(painter, option, index);
-    if (!index.data(Qt::DisplayRole).toString().isEmpty()) {
-        return;
-    }
-    // Empty separator item
+    const auto &t = Favor::tokens();
+    const QRectF r = option.rect;
     painter->save();
-    QRect r = option.rect;
-    painter->translate(r.topLeft() + QPoint(0, r.height() / 2));
-    painter->setOpacity(0.2);
-    painter->drawLine(0, 0, r.width(), 0);
+    if (index.sibling(index.row(), 0).data().toString().isEmpty()) {
+        painter->fillRect(QRectF(r.left(), r.center().y(), r.width(), 1), t.border);
+    } else {
+        if (option.state & (QStyle::State_Selected | QStyle::State_MouseOver)) {
+            painter->fillRect(r, Favor::mix(option.state & QStyle::State_Selected ? t.accent : t.hover, t.panel, option.state & QStyle::State_Selected ? 0.25 : 0.6));
+        }
+        // What it is, quietly; how much it is, clearly.
+        QString text = index.data().toString();
+        if (index.column() == 0 && text.endsWith(QLatin1Char(':'))) {
+            text.chop(1);
+        }
+        painter->setFont(option.font);
+        painter->setPen(index.column() == 0 ? t.textDim : t.text);
+        painter->drawText(r.adjusted(6, 0, -6, 0), Qt::AlignVCenter | (index.column() == 0 ? Qt::AlignLeft : Qt::AlignRight),
+                          option.fontMetrics.elidedText(text, index.column() == 0 ? Qt::ElideRight : Qt::ElideMiddle, int(r.width()) - 12));
+    }
     painter->restore();
 }
 
@@ -272,7 +281,14 @@ void ClipPropertiesController::constructFileInfoPage()
     m_propertiesTree = new QTreeWidget(this);
     m_propertiesTree->setRootIsDecorated(false);
     m_propertiesTree->setColumnCount(2);
-    m_propertiesTree->setAlternatingRowColors(true);
+    m_propertiesTree->setAlternatingRowColors(false);
+    m_propertiesTree->setFrameShape(QFrame::NoFrame);
+    m_propertiesTree->setMouseTracking(true);
+    {
+        QPalette clear = m_propertiesTree->palette();
+        clear.setColor(QPalette::Base, Favor::tokens().panel);
+        m_propertiesTree->setPalette(clear);
+    }
     m_propertiesTree->setItemDelegate(new PropertiesDelegate(this));
     m_propertiesTree->setHeaderHidden(true);
     box->addWidget(m_propertiesTree);

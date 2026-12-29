@@ -2,6 +2,19 @@
 affine
 # composite -> not compatible with preview resolution, deprecated in MLT
 dissolve
+favor_smooth
+favor_personlast
+favor_farfirst
+favor_through
+favor_focus
+favor_whip
+favor_zoom
+favor_turn
+favor_light
+favor_burn
+favor_flash
+favor_signal
+favor_prism
 frei0r.addition
 frei0r.addition_alpha
 frei0r.alphaatop

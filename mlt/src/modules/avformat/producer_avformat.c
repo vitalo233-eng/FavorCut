@@ -68,6 +68,8 @@
 
 #define POSITION_INITIAL (-2)
 #define POSITION_INVALID (-1)
+#define MAX_BEHIND (256)
+#define BEHIND_BYTES (256 << 20)
 
 #define MAX_AUDIO_STREAMS (32)
 #define MAX_AUDIO_FRAME_SIZE (192000) // 1 second of 48khz 32bit audio
@@ -139,6 +141,13 @@ struct producer_avformat_s
     int is_audio_synchronizing;
     int video_send_result;
     int reset_image_cache;
+    struct
+    {
+        AVFrame *frame;
+        int64_t position;
+    } behind[MAX_BEHIND]; // decoded on the way to a frame, for those who walk backwards
+    int behind_count;
+    mlt_position last_asked;
     struct
     {
         int pix_fmt;
@@ -2748,6 +2757,47 @@ static void init_cache(mlt_properties properties, mlt_cache *cache)
         mlt_cache_set_size(*cache, cache_size);
 }
 
+/** Frames kept for walking backwards. Between two key frames a film can only be decoded forwards, so without them
+    every step back would decode everything from the key frame again.
+*/
+
+static void behind_clear(producer_avformat self)
+{
+    for (int i = 0; i < self->behind_count; i++)
+        av_frame_free(&self->behind[i].frame);
+    self->behind_count = 0;
+}
+
+static void behind_put(producer_avformat self, const AVFrame *frame, int64_t position)
+{
+    int size = av_image_get_buffer_size(frame->format, frame->width, frame->height, 32);
+    int most = FFMIN(FFMAX(BEHIND_BYTES / FFMAX(size, 1), 4), MAX_BEHIND);
+
+    // Those nearest to the wanted frame come last and are needed first.
+    while (self->behind_count >= most) {
+        av_frame_free(&self->behind[0].frame);
+        self->behind_count--;
+        memmove(self->behind, self->behind + 1, self->behind_count * sizeof(self->behind[0]));
+    }
+    AVFrame *copy = av_frame_clone(frame);
+    if (copy) {
+        self->behind[self->behind_count].frame = copy;
+        self->behind[self->behind_count++].position = position;
+    }
+}
+
+/** The first kept frame at or after a position; -1 if it is not certain that this is the right one. */
+
+static int behind_find(producer_avformat self, int64_t position)
+{
+    if (!self->behind_count || self->behind[0].position > position)
+        return -1;
+    for (int i = 0; i < self->behind_count; i++)
+        if (self->behind[i].position >= position)
+            return i;
+    return -1;
+}
+
 /** Get an image from a frame.
 */
 
@@ -2797,6 +2847,7 @@ static int producer_get_image(mlt_frame frame,
         mlt_cache_close(self->image_cache);
         self->image_cache = NULL;
         av_frame_free(&self->video_frame);
+        behind_clear(self);
     }
 
     // Fetch the video format context
@@ -2864,7 +2915,14 @@ static int producer_get_image(mlt_frame frame,
     // Seek if necessary
     double speed = mlt_producer_get_speed(producer);
     int preseek = must_decode && self->video_codec->has_b_frames && speed >= 0.0 && speed <= 1.0;
-    int paused = seek_video(self, position, req_position, preseek);
+    // One of the frames passed on the way here before?
+    int backwards = must_decode && self->video_seekable && position < self->last_asked
+                    && self->last_asked - position <= 32;
+    int kept = behind_find(self, req_position);
+    self->last_asked = position;
+    if (kept < 0)
+        behind_clear(self);
+    int paused = kept < 0 ? seek_video(self, position, req_position, preseek) : 0;
 
     // Seek might have reopened the file
     context = self->video_format;
@@ -2877,7 +2935,7 @@ static int producer_get_image(mlt_frame frame,
                                 *format);
 
     // Duplicate the last image if necessary
-    if (self->video_frame && self->video_frame->linesize[0]
+    if (kept < 0 && self->video_frame && self->video_frame->linesize[0]
         && (self->pkt.stream_index == self->video_index)
         && (paused || self->current_position >= req_position)) {
         // Duplicate it
@@ -2912,8 +2970,20 @@ static int producer_get_image(mlt_frame frame,
             self->is_thread_init = 1;
         }
 
-        while (!got_picture && ignore_send_packet_result(self->video_send_result)) {
-            if (self->video_send_result != AVERROR(EAGAIN)) {
+        int served = kept >= 0
+                     && av_frame_ref(self->video_frame, self->behind[kept].frame) >= 0;
+        if (served) {
+            got_picture = 1;
+            int_position = self->behind[kept].position;
+            // The decoder is somewhere else: whoever goes on forwards has to seek.
+            self->last_position = POSITION_INVALID;
+            while (self->behind_count > kept + 8)
+                av_frame_free(&self->behind[--self->behind_count].frame);
+        }
+
+        while (served
+               || (!got_picture && ignore_send_packet_result(self->video_send_result))) {
+            if (!served && self->video_send_result != AVERROR(EAGAIN)) {
                 // Read a packet
                 if (self->pkt.stream_index == self->video_index)
                     av_packet_unref(&self->pkt);
@@ -2960,7 +3030,7 @@ static int producer_get_image(mlt_frame frame,
             }
 
             // We only deal with video from the selected video_index
-            if (self->pkt.stream_index == self->video_index) {
+            if (!served && self->pkt.stream_index == self->video_index) {
                 int64_t pts = best_pts(self, self->pkt.pts, self->pkt.dts);
                 if (pts != AV_NOPTS_VALUE) {
                     if (!self->video_seekable && self->first_pts == AV_NOPTS_VALUE)
@@ -3007,7 +3077,7 @@ static int producer_get_image(mlt_frame frame,
 #if LIBAVCODEC_VERSION_MAJOR < 61
                     self->video_codec->reordered_opaque = int_position;
 #endif
-                    if (int_position >= req_position)
+                    if (int_position >= req_position || backwards)
                         self->video_codec->skip_loop_filter = AVDISCARD_NONE;
                     self->video_send_result = avcodec_send_packet(self->video_codec, &self->pkt);
                     mlt_log_debug(MLT_PRODUCER_SERVICE(producer),
@@ -3117,6 +3187,8 @@ static int producer_get_image(mlt_frame frame,
                                                   + 0.5);
                     }
 
+                    if (backwards)
+                        behind_put(self, self->video_frame, int_position);
                     if (int_position < req_position)
                         got_picture = 0;
                     else if (int_position >= req_position)
@@ -3224,6 +3296,7 @@ static int producer_get_image(mlt_frame frame,
             if (self->pkt.stream_index != self->video_index
                 && !(!self->video_seekable && self->pkt.stream_index == self->audio_index))
                 av_packet_unref(&self->pkt);
+            served = 0;
         }
     }
 
@@ -4618,6 +4691,7 @@ static void producer_avformat_close(producer_avformat self)
     self->hwaccel.filters_initialized = 0;
 
     // Cleanup caches.
+    behind_clear(self);
     mlt_cache_close(self->image_cache);
     mlt_cache_close(self->audio_cache);
     if (self->last_good_frame)

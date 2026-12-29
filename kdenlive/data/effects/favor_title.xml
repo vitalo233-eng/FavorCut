@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_title" id="favor_title" type="video">
+    <name>Moving Title</name>
+    <description>Text that comes, moves and goes. It is changed in the Inspector.</description>
+    <author>FavorOS</author>
+    <parameter type="hidden" name="words" default="">
+        <name>Title</name>
+    </parameter>
+    <parameter type="hidden" name="alone" default="1">
+        <name>Alone</name>
+    </parameter>
+</effect>

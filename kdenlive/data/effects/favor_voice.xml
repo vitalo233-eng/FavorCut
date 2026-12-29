@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_voice" id="favor_voice" type="audio">
+    <name>Clear Voice</name>
+    <description>Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays.</description>
+    <author>FavorOS</author>
+    <parameter type="animated" name="amount" default="100" min="0" max="100" decimals="0" suffix="%">
+        <name>Without Noise</name>
+    </parameter>
+    <parameter type="animated" name="level" default="0" min="0" max="100" decimals="0" suffix="%">
+        <name>Even Loudness</name>
+    </parameter>
+</effect>

@@ -44512,6 +44512,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1u"
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "Gach Tionscadal"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Uathoibríoch"
@@ -44523,6 +44527,94 @@ msgstr "Seasta"
 msgctxt "quality"
 msgid "High"
 msgstr "Ard"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Ionsáigh"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Forscríobh"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Taifeach"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Aga"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Spás Datha"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Cainéil"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Méid an Chomhaid"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Comhad"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Suas"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Saincheaptha"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Inbhéartaigh"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Athshocraigh"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Lí"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Sáithiú"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Leithead"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Airde"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Cothrománach"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Ingearach"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Boige"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Cuair"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Fuinneog"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -44569,6 +44661,10 @@ msgid "Opacity"
 msgstr "Teimhneacht"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Mód Cumaisc"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Aisiompaithe"
 
@@ -44580,6 +44676,122 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Cothromóir"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Réamhshocruithe"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Cóimheas"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Ionsaí"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Scaoileadh"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Teorannóir"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Teideal"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Toise"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Ailínigh"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Ar Chlé"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Lár"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Ar Dheis"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Dath"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Scáth"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Sraith"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Dorchaigh"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Iolraigh"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Éadromaigh"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Scáileán"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Cuir Leis"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Forleagan"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Difríocht"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Eile"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Tonnchrot"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Veicteoirscóp"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histeagram"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Athshocraigh"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Scrios"
+
 msgctxt "page"
 msgid "Media"
 msgstr "Meáin"
@@ -44587,6 +44799,34 @@ msgstr "Meáin"
 msgctxt "panel"
 msgid "Scopes"
 msgstr "Raon feidhme"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Gan fuaim"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Imeall"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Teideal"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Cuir Aistriú leis"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Codarsnacht"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44600,9 +44840,21 @@ msgctxt "color wheel"
 msgid "Gain"
 msgstr "Neartú"
 
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Fritháireamh"
+
 msgctxt "page"
 msgid "Edit"
 msgstr "Eagar"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Gearrthóga"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Gearrthóga"
 
 msgctxt "Timeline Tool"
 msgid "Roll"

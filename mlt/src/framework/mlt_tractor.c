@@ -245,7 +245,11 @@ int mlt_tractor_connect(mlt_tractor self, mlt_service producer)
 
 int mlt_tractor_set_track(mlt_tractor self, mlt_producer producer, int index)
 {
-    return mlt_multitrack_connect(mlt_tractor_multitrack(self), producer, index);
+    // The consumer may be reading the tracks in its own thread
+    mlt_service_lock(MLT_TRACTOR_SERVICE(self));
+    int error = mlt_multitrack_connect(mlt_tractor_multitrack(self), producer, index);
+    mlt_service_unlock(MLT_TRACTOR_SERVICE(self));
+    return error;
 }
 
 /** Insert a producer before a specific track.
@@ -261,6 +265,7 @@ int mlt_tractor_set_track(mlt_tractor self, mlt_producer producer, int index)
 
 int mlt_tractor_insert_track(mlt_tractor self, mlt_producer producer, int index)
 {
+    mlt_service_lock(MLT_TRACTOR_SERVICE(self));
     int error = mlt_multitrack_insert(mlt_tractor_multitrack(self), producer, index);
     if (!error) {
         // Update the track indices of transitions and track filters.
@@ -287,6 +292,7 @@ int mlt_tractor_insert_track(mlt_tractor self, mlt_producer producer, int index)
             service = mlt_service_producer(service);
         }
     }
+    mlt_service_unlock(MLT_TRACTOR_SERVICE(self));
     return error;
 }
 
@@ -300,6 +306,7 @@ int mlt_tractor_insert_track(mlt_tractor self, mlt_producer producer, int index)
 
 int mlt_tractor_remove_track(mlt_tractor self, int index)
 {
+    mlt_service_lock(MLT_TRACTOR_SERVICE(self));
     int error = mlt_multitrack_disconnect(mlt_tractor_multitrack(self), index);
     if (!error) {
         // Update the track indices of transitions and track filters.
@@ -329,6 +336,7 @@ int mlt_tractor_remove_track(mlt_tractor self, int index)
             service = mlt_service_producer(service);
         }
     }
+    mlt_service_unlock(MLT_TRACTOR_SERVICE(self));
     return error;
 }
 
@@ -539,6 +547,9 @@ static int producer_get_frame(mlt_producer parent, mlt_frame_ptr frame, int trac
                 mlt_properties_pass_list(frame_properties,
                                          video_properties,
                                          "meta.media.width, meta.media.height");
+                // The way a clip lies on the tracks below is asked of the track, which is a tractor itself
+                if (mlt_properties_exists(video_properties, "qtblend.mode"))
+                    mlt_properties_pass_property(frame_properties, video_properties, "qtblend.mode");
                 mlt_properties_set_int(frame_properties,
                                        "progressive",
                                        mlt_properties_get_int(video_properties, "progressive"));

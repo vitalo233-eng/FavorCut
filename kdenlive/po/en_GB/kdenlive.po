@@ -22648,9 +22648,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "L"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -44822,6 +44819,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "All Projects"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatic"
@@ -44833,6 +44834,94 @@ msgstr "Fixed"
 msgctxt "quality"
 msgid "High"
 msgstr "High"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Insert"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Overwrite"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Resolution"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Duration"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Colour Space"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Channels"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "File Size"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "File"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Up"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Custom"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Invert"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Reset"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Hue"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Saturation"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Width"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Height"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertical"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Softness"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Curves"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Window"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -44874,9 +44963,109 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Equaliser"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Presets"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Title"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Size"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Align"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Left"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centre"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Right"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Colour"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Shadow"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Layer"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Add"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Other"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Waveform"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vectorscope"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Reset"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Delete"
+
 msgctxt "panel"
 msgid "Scopes"
 msgstr "Scopes"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Mute"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Title"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Add Transition"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Contrast"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44890,6 +45079,18 @@ msgctxt "color wheel"
 msgid "Gain"
 msgstr "Gain"
 
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Offset"
+
 msgctxt "page"
 msgid "Edit"
 msgstr "Edit"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Clips"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Clips"

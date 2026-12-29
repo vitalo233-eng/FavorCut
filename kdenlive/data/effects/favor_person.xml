@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_person" id="favor_person" type="video">
+    <name>Person and Background</name>
+    <description>Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed.</description>
+    <author>FavorOS</author>
+    <parameter type="list" name="mode" default="0" paramlist="0;1;2;3">
+        <paramlistdisplay>Remove,Change,Color,Keep only the background</paramlistdisplay>
+        <name>Background</name>
+    </parameter>
+    <parameter type="animated" name="blur" default="40" min="0" max="100" decimals="0" suffix="%">
+        <name>Blur of the Background</name>
+    </parameter>
+    <parameter type="animated" name="light" default="0" min="-100" max="100" decimals="0" suffix="%">
+        <name>Light of the Background</name>
+    </parameter>
+    <parameter type="animated" name="grey" default="0" min="0" max="100" decimals="0" suffix="%">
+        <name>Background without Color</name>
+    </parameter>
+    <parameter type="color" name="colour" default="0x18b060ff">
+        <name>Color</name>
+    </parameter>
+    <parameter type="animated" name="grow" default="0" min="-100" max="100" decimals="0" suffix="%">
+        <name>Edge</name>
+    </parameter>
+    <parameter type="animated" name="hard" default="0" min="0" max="100" decimals="0" suffix="%">
+        <name>Hardness of the Edge</name>
+    </parameter>
+</effect>

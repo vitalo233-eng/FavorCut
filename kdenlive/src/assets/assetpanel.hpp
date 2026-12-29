@@ -23,6 +23,7 @@ class AssetParameterModel;
 class AssetParameterView;
 class EffectStackModel;
 class EffectStackView;
+class FileCard;
 class Inspector;
 class TransitionStackView;
 class MaskManager;
@@ -83,6 +84,7 @@ protected:
     TransitionStackView *m_transitionWidget{nullptr};
     MixStackView *m_mixWidget{nullptr};
     EffectStackView *m_effectStackWidget{nullptr};
+    FileCard *m_file;
     Inspector *m_inspector{nullptr};
     MaskManager *m_maskManager{nullptr};
 

@@ -5,6 +5,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 */
 
 #include "favor/favortheme.h"
+#include "favor/transport.h"
 #include "monitor.h"
 #include "bin/bin.h"
 #include "bin/projectclip.h"
@@ -314,12 +315,6 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
     scalingAction->setFont(Favor::smallFont());
     headLay->addWidget(scalingAction);
     headLay->addWidget(m_headTitle, 1);
-    const auto spring = [this]() {
-        auto *w = new QWidget(m_toolbar);
-        w->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Preferred);
-        w->setAttribute(Qt::WA_TransparentForMouseEvents);
-        m_toolbar->addWidget(w);
-    };
 
     if (id == Kdenlive::ClipMonitor) {
         // Add options for recording
@@ -410,9 +405,10 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
         // connect(m_glMonitor, &VideoWidget::paused, m_monitorManager, &MonitorManager::cleanMixer);
     }
 
+    m_audioMeterWidget = new MonitorAudioLevel(this);
+    m_toolbar->addWidget(m_audioMeterWidget);
     m_markIn = new QAction(QIcon::fromTheme(QStringLiteral("zone-in")), i18n("Set Zone In"), this);
     m_markOut = new QAction(QIcon::fromTheme(QStringLiteral("zone-out")), i18n("Set Zone Out"), this);
-    spring();
     connect(m_markIn, &QAction::triggered, this, [&, manager]() {
         m_monitorManager->activateMonitor(m_id);
         manager->getAction(QStringLiteral("mark_in"))->trigger();
@@ -421,12 +417,6 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
         m_monitorManager->activateMonitor(m_id);
         manager->getAction(QStringLiteral("mark_out"))->trigger();
     });
-    // Per monitor rewind action
-    QAction *rewind = new QAction(QIcon::fromTheme(QStringLiteral("media-seek-backward")), i18n("Rewind"), this);
-    m_toolbar->addAction(rewind);
-    connect(rewind, &QAction::triggered, this, [&]() { Monitor::slotRewind(); });
-
-    auto *playButton = new QToolButton(m_toolbar);
     m_playMenu = new QMenu(i18n("Play"), this);
     connect(m_playMenu, &QMenu::aboutToShow, this, &Monitor::slotActivateMonitor);
     QAction *originalPlayAction = static_cast<KDualAction *>(manager->getAction(QStringLiteral("monitor_play")));
@@ -445,22 +435,43 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
     m_playMenu->addAction(m_playAction);
     connect(m_playAction, &QAction::triggered, this, &Monitor::slotSwitchPlay);
 
-    playButton->setMenu(m_playMenu);
-    playButton->setPopupMode(QToolButton::MenuButtonPopup);
-    m_toolbar->addWidget(playButton);
+    Transport::Hands hands;
+    hands.speed = [this]() { return m_playAction->isActive() ? m_glMonitor->playSpeed() : 0.; };
+    hands.looping = [this]() { return m_goesRound; };
+    hands.start = [this]() {
+        pause();
+        slotStart();
+    };
+    hands.end = [this]() {
+        pause();
+        slotEnd();
+    };
+    hands.back = [this]() { slotRewind(); };
+    hands.stop = [this]() { pause(); };
+    hands.play = [this]() {
+        if (m_playAction->isActive() && m_glMonitor->playSpeed() < 0) {
+            slotForward(1);
+        } else {
+            m_playAction->trigger();
+        }
+    };
+    hands.loop = [this]() {
+        m_goesRound = !m_goesRound;
+        if (isPlaying() && m_glMonitor->playSpeed() > 0) {
+            m_glMonitor->goRound(m_goesRound ? (m_id == Kdenlive::ProjectMonitor ? pCore->projectDuration() : m_glMonitor->duration()) - 2 : 0);
+        }
+    };
+    hands.menu = [this]() { m_playMenu->popup(QCursor::pos()); };
+    auto *transport = new Transport(hands, m_toolbar);
+    m_toolbar->addWidget(transport);
+    connect(this, &Monitor::playbackChanged, transport, qOverload<>(&QWidget::update));
 
-    // Per monitor forward action
-    QAction *forward = new QAction(QIcon::fromTheme(QStringLiteral("media-seek-forward")), i18n("Forward"), this);
-    m_toolbar->addAction(forward);
-    connect(forward, &QAction::triggered, this, [this]() { Monitor::slotForward(); });
-
-    spring();
     m_configMenuAction = new KActionMenu(QIcon::fromTheme(QStringLiteral("application-menu")), i18n("More Options…"), m_toolbar);
     m_configMenuAction->setWhatsThis(xi18nc("@info:whatsthis", "Opens the list of project/clip monitor options (e.g. audio volume, monitor size)."));
     m_configMenuAction->setPopupMode(QToolButton::InstantPopup);
     connect(m_configMenuAction->menu(), &QMenu::aboutToShow, this, &Monitor::updateMarkers);
 
-    playButton->setDefaultAction(m_playAction);
+    m_configMenuAction->addAction(m_playMenu->menuAction());
     auto *volumeAction = new VolumeAction(this);
     connect(volumeAction, &VolumeAction::volumeChanged, this, &Monitor::slotSetVolume);
     m_configMenuAction->addAction(volumeAction);
@@ -537,8 +548,6 @@ Monitor::Monitor(Kdenlive::MonitorId id, MonitorManager *manager, QWidget *paren
     m_toolbar->addAction(m_markOut);
     headLay->addWidget(m_timePos);
     m_toolbar->addAction(m_configMenuAction);
-    m_audioMeterWidget = new MonitorAudioLevel(this);
-    m_toolbar->addWidget(m_audioMeterWidget);
     if (!m_audioMeterWidget->isValid) {
         KdenliveSettings::setMonitoraudio(0x01);
         m_audioMeterWidget->setVisibility(false);
@@ -1987,6 +1996,19 @@ void Monitor::pause()
     switchPlay(false);
 }
 
+bool Monitor::go(bool play)
+{
+    const int length = m_id == Kdenlive::ProjectMonitor ? pCore->projectDuration() : m_glMonitor->duration();
+    if (!play || !m_goesRound || length < 8) {
+        return m_glMonitor->switchPlay(play);
+    }
+    // At the very last frames the film stops by itself.
+    if (position() >= length - 4) {
+        m_glMonitor->getControllerProxy()->setPosition(0);
+    }
+    return m_glMonitor->loopClip({0, length - 2});
+}
+
 void Monitor::switchPlay(bool play)
 {
     if (m_trimmingbar->isVisible()) {
@@ -1999,7 +2021,7 @@ void Monitor::switchPlay(bool play)
     if (!KdenliveSettings::autoscroll()) {
         Q_EMIT pCore->autoScrollChanged();
     }
-    if (!m_glMonitor->switchPlay(play)) {
+    if (!go(play)) {
         play = false;
     }
     m_playAction->setActive(play);
@@ -2050,7 +2072,7 @@ void Monitor::slotSwitchPlay()
     if (play) {
         m_startPlaybackPos = position();
     }
-    if (!m_glMonitor->switchPlay(play)) {
+    if (!go(play)) {
         play = false;
         m_playAction->setActive(false);
     }

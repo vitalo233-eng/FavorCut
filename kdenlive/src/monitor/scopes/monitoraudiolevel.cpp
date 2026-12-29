@@ -19,10 +19,10 @@ MonitorAudioLevel::MonitorAudioLevel(QWidget *parent)
     : ScopeWidget(parent)
     , audioChannels(2)
 {
-    setSizePolicy(QSizePolicy::MinimumExpanding, QSizePolicy::MinimumExpanding);
-    setFixedHeight(height()); // Fixed height for QToolbar to prevent expansion
+    setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Fixed);
     isValid = true;
-    m_audioLevelWidget = std::make_unique<AudioLevelWidget>(this, Qt::Horizontal, AudioLevel::TickLabelsMode::HideIfSpaceIsLimited, true);
+    setMinimumWidth(94);
+    m_audioLevelWidget = std::make_unique<LevelBar>(this);
     auto *layout = new QVBoxLayout(this);
     layout->setContentsMargins(0, 0, 0, 0);
     layout->addWidget(m_audioLevelWidget.get());
@@ -66,7 +66,7 @@ void MonitorAudioLevel::refreshScope(const QSize & /*size*/, bool /*full*/)
 
 void MonitorAudioLevel::refreshPixmap()
 {
-    if (m_audioLevelWidget) m_audioLevelWidget->refreshPixmap();
+    if (m_audioLevelWidget) m_audioLevelWidget->update();
 }
 
 void MonitorAudioLevel::setAudioValues(const QVector<double> &values)

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_depth" id="favor_fog" type="video">
+    <name>Fog</name>
+    <description>Puts fog into the picture: the farther a thing is, the less of it is seen.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="mode" min="1" max="1" default="1"/>
+    <parameter type="animated" name="amount" default="60" min="0" max="100" decimals="0" suffix="%">
+        <name>Density</name>
+    </parameter>
+    <parameter type="animated" name="zone" default="10" min="0" max="70" decimals="0" suffix="%">
+        <name>Clear Near the Camera</name>
+    </parameter>
+    <parameter type="color" name="colour" default="0xcfd8e3ff">
+        <name>Color</name>
+    </parameter>
+</effect>

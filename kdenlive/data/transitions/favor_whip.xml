@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_way" id="favor_whip" type="videotransition">
+    <name>Whip Pan</name>
+    <description>The camera is thrown aside and lands in the next shot.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="kind" min="0" max="0" default="0"/>
+    <parameter type="list" name="angle" default="0" paramlist="0;180;270;90">
+        <paramlistdisplay>Right,Left,Up,Down</paramlistdisplay>
+        <name>Direction</name>
+    </parameter>
+    <parameter type="constant" name="amount" max="100" min="0" default="60" suffix="%">
+        <name>Strength</name>
+    </parameter>
+</transition>

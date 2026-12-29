@@ -5,11 +5,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Made from Kdenlive"
-msgstr "Dựa trên Kdenlive"
-
 msgid "Favor Cut"
 msgstr "Favor Cut"
+
+msgid "Starting…"
+msgstr "Đang khởi động…"
 
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut đã gặp sự cố trong lần khởi động trước."
@@ -17,74 +17,35 @@ msgstr "Favor Cut đã gặp sự cố trong lần khởi động trước."
 msgid "Reset Configuration"
 msgstr "Đặt lại cấu hình"
 
-msgid "Starting…"
-msgstr "Đang khởi động…"
+msgid "What's New"
+msgstr "Có gì mới"
 
 msgid "Start Normally"
 msgstr "Khởi động bình thường"
 
-msgid "What's New"
-msgstr "Có gì mới"
-
 msgid "Continue"
 msgstr "Tiếp tục"
+
+msgid "Made from Kdenlive"
+msgstr "Dựa trên Kdenlive"
 
 msgid "Open Project…"
 msgstr "Mở dự án…"
 
-msgid "Open Recent"
-msgstr "Mở gần đây"
+msgid "Show on Startup"
+msgstr "Hiện khi khởi động"
 
-msgid "Clear History of Recent Projects"
-msgstr "Xóa lịch sử dự án gần đây"
+msgid "Search"
+msgstr "Tìm kiếm"
 
 msgid "Remove file from list"
 msgstr "Xóa tệp khỏi danh sách"
 
-msgid "New Project…"
-msgstr "Dự án mới…"
-
-msgid "New From Profile"
-msgstr "Tạo mới từ hồ sơ"
-
-msgid "Clear History of Recent Profiles"
-msgstr "Xóa lịch sử hồ sơ gần đây"
-
-msgid "Remove profile from list"
-msgstr "Xóa hồ sơ khỏi danh sách"
-
-msgid "Show on Startup"
-msgstr "Hiện khi khởi động"
-
-msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr "Favor Cut đã gặp sự cố trong lần khởi động trước. Đặt lại cấu hình và khởi động lại?"
-
-msgid "Reset"
-msgstr "Đặt lại"
-
-msgid "Help us make Favor Cut even better"
-msgstr "Giúp chúng tôi làm cho Favor Cut tốt hơn nữa"
-
-msgid "Contribute…"
-msgstr "Đóng góp…"
-
-msgid "Donate…"
-msgstr "Quyên góp…"
-
-msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Chào mừng đến với thiết lập nhanh Favor Cut</h3>"
-
-msgid "Always Use Dark Color Theme"
-msgstr "Luôn dùng chủ đề màu tối"
-
-msgid "<b>Default Project Profile</b>"
-msgstr "<b>Hồ sơ dự án mặc định</b>"
-
-msgid "Horizontal"
-msgstr "Lật ngang"
-
 msgid "Vertical"
 msgstr "Lật dọc"
+
+msgid "Phone"
+msgstr "Điện thoại"
 
 msgid "Resolution"
 msgstr "Độ phân giải"
@@ -92,23 +53,20 @@ msgstr "Độ phân giải"
 msgid "Frame Rate"
 msgstr "Tốc độ khung hình"
 
-msgid "Interlaced"
-msgstr "Quét xen kẽ"
-
-msgid "Video Tracks"
-msgstr "Rãnh video"
-
-msgid "Audio Tracks"
-msgstr "Rãnh âm thanh"
-
-msgid "This can always be changed later in the Settings."
-msgstr "Bạn luôn có thể thay đổi điều này sau trong phần Cài đặt."
-
-msgid "Check Online Documentation"
-msgstr "Xem tài liệu trực tuyến"
+msgid "All Settings…"
+msgstr "Tất cả cài đặt…"
 
 msgid "Start Editing"
 msgstr "Bắt đầu chỉnh sửa"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut đã gặp sự cố trong lần khởi động trước. Đặt lại cấu hình và khởi động lại?"
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Close"
+msgstr "Đóng"
 
 msgctxt "settings"
 msgid "Hardware"
@@ -122,6 +80,16 @@ msgstr "Tự động"
 
 msgid "Default"
 msgstr "Mặc định"
+
+msgid "Neural"
+msgstr "Nơ-ron"
+
+msgid "Utilities"
+msgstr "Tiện ích"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
 
 msgid "Play"
 msgstr "Chơi"
@@ -199,9 +167,6 @@ msgstr "Bộ mã hóa"
 msgid "What to Export"
 msgstr "Nội dung xuất"
 
-msgid "All Settings…"
-msgstr "Tất cả cài đặt…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Không thể tạo loại tệp này ở đây: thiếu bộ mã hóa"
 
@@ -224,6 +189,87 @@ msgstr "Trung bình"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Tệp nhỏ"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Thay thế"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Độ phân giải"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Thời lượng"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Tệp"
+
+msgid "Effects"
+msgstr "Hiệu ứng"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Thư mục chính"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Video"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Hình ảnh"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Nhạc"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Màn hình nền"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Ổ đĩa"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Quay lại"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Chiều rộng"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Lật ngang"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Lật dọc"
+
+msgid "Rotation"
+msgstr "Xoay"
+
+msgid "Opacity"
+msgstr "Độ mờ đục"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Cửa sổ"
 
 msgctxt "settings"
 msgid "Processor"
@@ -295,7 +341,7 @@ msgstr "%1 · đảm nhận các hiệu ứng nơ-ron, để card đồ họa đ
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Siêu phóng đại từ 360p lên 1440p: %1 khung hình mỗi giây · đảm nhận %2% công việc"
+msgstr "Super Scale từ 360p lên 1440p: %1 khung hình mỗi giây · chiếm %2% công việc"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -408,12 +454,16 @@ msgctxt "inspector"
 msgid "Clean Up"
 msgstr "Khử nhiễu và làm nét"
 
-msgid "Volume"
-msgstr "Âm lượng"
-
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgid "Volume"
+msgstr "Âm lượng"
 
 msgctxt "inspector"
 msgid "Pan"
@@ -421,6 +471,77 @@ msgstr "Cân bằng"
 
 msgid "Left / Right"
 msgstr "Trái / Phải"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Bộ cân bằng"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Mẫu sẵn"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Giọng nói"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Ấm"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Điện thoại"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Bản phát hành"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Font"
+msgstr "Phông chữ"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Kích thước"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Trái"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Giữa"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Phải"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Màu sắc"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Bình thường"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Màn hình"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Thêm"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Lớp phủ"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Khác"
 
 msgid "Select a clip to change it"
 msgstr "Chọn một clip để thay đổi"
@@ -431,8 +552,29 @@ msgstr "Video"
 msgid "Audio"
 msgstr "Âm thanh"
 
-msgid "Effects"
-msgstr "Hiệu ứng"
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Biểu đồ sáng"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Đổi tên…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Xóa"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Rực rỡ"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Hiện trong thư mục"
 
 msgctxt "page"
 msgid "Media"
@@ -459,6 +601,31 @@ msgstr "Xuất"
 
 msgid "Untitled"
 msgstr "Chưa đặt tên"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Tắt tiếng"
+
+msgid "dB"
+msgstr "dB"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Mềm"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Nhập liệu"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Pause"
+msgstr "Tạm dừng"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -539,14 +706,47 @@ msgstr "Nguồn"
 msgid "Save zone"
 msgstr "Lưu vùng"
 
-msgid "Neural"
-msgstr "Nơ-ron"
+msgid "Minimize"
+msgstr "Thu nhỏ"
+
+msgid "Unmute"
+msgstr "Bật tiếng"
+
+msgid "Mute"
+msgstr "Tắt tiếng"
+
+msgid "Show"
+msgstr "Hiện"
+
+msgid "Hide"
+msgstr "Ẩn"
+
+msgid "Strength"
+msgstr "Cường độ"
+
+msgid "Warmth"
+msgstr "Độ ấm"
+
+msgid "Size"
+msgstr "Kích thước"
 
 msgid "Smooth Motion"
 msgstr "Chuyển động mượt"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Dùng mạng nơ-ron vẽ các khung hình còn thiếu của clip được làm chậm hoặc clip có tốc độ khung hình thấp."
+
+msgid "Background"
+msgstr "Nền"
+
+msgid "Light"
+msgstr "Sáng"
+
+msgid "Sound"
+msgstr "Âm thanh"
+
+msgid "Title"
+msgstr "Tiêu đề"
 
 msgid "Super Scale"
 msgstr "Siêu phóng đại"
@@ -562,3 +762,1039 @@ msgstr "Khử nhiễu và làm nét"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Tự động,Nhẹ,Nhanh,Tinh tế"
+
+msgid "Glow"
+msgstr "Ánh sáng"
+
+msgid "Flash"
+msgstr "Đèn flash"
+
+msgid "Prism"
+msgstr "Lăng kính"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut đã được cập nhật"
+
+msgid "New Project"
+msgstr "Dự án mới"
+
+msgid "Projects"
+msgstr "Dự án"
+
+msgid "The file is not there"
+msgstr "Không còn tệp ở vị trí đó"
+
+msgid "No project with such a name"
+msgstr "Không có dự án nào tên như vậy"
+
+msgid "Welcome! What is your first film?"
+msgstr "Chào mừng! Bộ phim đầu tiên của bạn là gì?"
+
+msgid "Wide"
+msgstr "Rộng"
+
+msgid "Computer and TV"
+msgstr "Máy tính và TV"
+
+msgid "Posts"
+msgstr "Bài đăng"
+
+msgid "Cinema"
+msgstr "Điện ảnh"
+
+msgid "Extra wide"
+msgstr "Siêu rộng"
+
+msgid "OSS with DMA access"
+msgstr "OSS có truy cập DMA"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Tất cả dự án"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Chèn"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Ghi đè"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Đặt lên trên"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Thêm vào cuối"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Không có clip nào dưới đầu phát để thay thế"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Clip mới ngắn hơn clip cần thay"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Không thể đặt clip lên timeline"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Trước hết hãy chọn một clip trong kho media"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Trang: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Thêm node"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Tắt hoặc bật node"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Tắt hoặc bật tất cả node"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Khung hình mỗi giây"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Codec video"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bit"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Không gian màu"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Codec âm thanh"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kênh"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Kích thước tệp"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Trên timeline"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Thư mục đã ghim"
+
+msgid "Do Not Keep at Hand"
+msgstr "Bỏ ghim thư mục"
+
+msgid "Add to Media Pool"
+msgstr "Thêm vào kho media"
+
+msgid "Keep Folder at Hand"
+msgstr "Ghim thư mục"
+
+msgid "No films, sounds or pictures here"
+msgstr "Ở đây không có phim, âm thanh hay hình ảnh"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Lên"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Đổi node màu"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Thêm node màu"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Bật/tắt node màu"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Đặt lại tất cả node màu"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Chỉ cửa sổ của phim chạy xuôi mới bám theo được"
+
+msgid "The film could not be read"
+msgstr "Không đọc được phim"
+
+msgid "What the window follows was lost"
+msgstr "Cửa sổ đã mất đối tượng đang bám theo"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Áp dụng chỉnh màu"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Sắc độ theo Sắc độ"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Bão hòa theo Sắc độ"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Độ sáng theo Sắc độ"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Bão hòa theo Độ sáng"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Bão hòa theo Bão hòa"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Lấy màu"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Làm nổi vùng chọn"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Đảo ngược"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Sắc độ"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Độ bão hòa"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Độ chói"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Chiều cao"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Độ mềm"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Đường cong"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Bộ chọn màu"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Khung hình thông minh"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Bám theo khuôn mặt"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Chế độ hòa trộn"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Giọng nói trong trẻo"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Không nhiễu"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Âm lượng đều"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Tươi sáng"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dải động"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Bộ nén"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Tỷ lệ"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Attack"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Bù độ lợi"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Cổng nhiễu"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Bộ giới hạn"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Chuyển động"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Nhịp độ"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Độ đậm"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Căn lề"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Màu thứ hai"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Đổ bóng"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Lớp"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Sau lưng người"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Văn bản tiêu đề"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Đổi tiêu đề"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Chỉ khung hình của phim chạy xuôi mới bám theo được khuôn mặt"
+
+msgid "Follow the face"
+msgstr "Khung bám theo mặt"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Đổi âm thanh"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Đang tìm khuôn mặt: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Đổi chế độ hòa trộn"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Làm tối"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Nhân"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Đốt màu"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Làm sáng"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Né màu"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Ánh sáng dịu"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Ánh sáng gắt"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Khác biệt"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Loại trừ"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB Parade"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Dạng sóng"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vectorscope"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "Không tìm thấy tệp LUT: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Tắt"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Bật"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Gỡ LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Đặt lại tất cả"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Node"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Đưa đầu phát đến một clip để chỉnh màu"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Kéo một vòng màu hoặc đường cong: node đầu tiên sẽ tự xuất hiện"
+
+msgid "Remove Keyframe"
+msgstr "Xóa keyframe"
+
+msgid "Add Keyframe"
+msgstr "Thêm keyframe"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Bám theo ngược"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Dừng bám theo"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Bám theo xuôi"
+
+msgid "First put a window on what is to be followed"
+msgstr "Trước hết hãy đặt cửa sổ lên đối tượng cần bám theo"
+
+msgid "Remove All Keyframes"
+msgstr "Xóa tất cả keyframe"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Xóa dữ liệu bám theo"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Áp dụng màu của clip này"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Điện ảnh"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Chiều ấm"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Đêm lạnh"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Phim phai màu"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Bạc"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Đen trắng"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Hoa hồng"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Rừng"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Ảnh cũ"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Da sạch"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Đây không phải bảng màu: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Thêm tệp LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Bảng màu"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Lưu hình này cùng màu đã chỉnh"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Nhấp đúp để áp dụng màu"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Áp dụng màu"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Thêm vào các node"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Xóa ảnh tĩnh"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Phong cách"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Ảnh tĩnh"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Thả tệp .cube vào đây hoặc nhấn dấu cộng phía trên"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Nút máy ảnh phía trên lưu hình cùng với màu đã chỉnh"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Tiêu đề"
+
+msgid "No face was found in the clip"
+msgstr "Không tìm thấy khuôn mặt nào trong clip"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Trồi lên"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Khoáng đạt"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Vạch"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Tấm nền"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Nảy"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Hai nửa"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Nhiễu giật"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Lấp lánh"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Khung viền"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Tô đầy"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Sóng"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Va đập"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Danh đề cuối phim"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Kính"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Thêm tiêu đề"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Tiêu đề động"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Tiêu đề phần ba dưới"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Rực sáng"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Hết phim"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Tiêu đề của bạn"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Dòng thứ hai"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Đạo diễn\nTên của bạn\n\nÂm nhạc\nTên của bạn\n\nCảm ơn đã xem"
+
+msgid "Timeline View Options"
+msgstr "Tùy chọn hiển thị timeline"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Cắt tỉa"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Dao cắt"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Thêm chuyển cảnh"
+
+msgid "Jump to Start"
+msgstr "Về đầu"
+
+msgid "Play Reverse"
+msgstr "Phát ngược"
+
+msgid "Jump to End"
+msgstr "Đến cuối"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Nhiệt độ"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Sắc thái"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Tương phản"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Điểm trụ"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Chi tiết trung"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Tăng màu"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Vùng tối"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Vùng sáng"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Tỷ lệ độ sáng"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Độ lệch"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Đường cong, key, cửa sổ"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Clip"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Thư viện"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Clip"
+
+msgid "Audio Waveforms"
+msgstr "Dạng sóng âm thanh"
+
+msgid "Insert"
+msgstr "Chèn"
+
+msgid "Overwrite"
+msgstr "Ghi đè"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Âm thanh %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "Blend Mode"
+msgstr "Chế độ hòa trộn"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Cách hình phủ lên các track bên dưới. Được chỉnh trong Trình kiểm tra."
+
+msgid "Bring Back Color"
+msgstr "Trả lại màu"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Tô màu phim đen trắng: mạng nơ-ron biết da, trời, cỏ và gỗ có màu gì."
+
+msgid "Saturation"
+msgstr "Độ bão hòa"
+
+msgid "Steadiness"
+msgstr "Độ ổn định màu"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Chỉ giữ lại những gì gần hơn một khoảng cách, hoặc hiện bản đồ khoảng cách."
+
+msgid "Only what is near,Map of distances"
+msgstr "Chỉ vật ở gần,Bản đồ khoảng cách"
+
+msgid "Result"
+msgstr "Kết quả"
+
+msgid "Nearness"
+msgstr "Độ gần"
+
+msgid "Softness"
+msgstr "Độ mềm"
+
+msgid "Hide Faces"
+msgstr "Che khuôn mặt"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Tìm khuôn mặt và che chúng khi đang di chuyển."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Làm mờ,Khảm,Đen"
+
+msgid "Cover"
+msgstr "Kiểu che"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Tất cả mọi người,Tất cả trừ người chính,Chỉ người chính"
+
+msgid "Whose"
+msgstr "Mặt của ai"
+
+msgid "Color in Focus"
+msgstr "Màu ở vùng nét"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Chỉ phần trong vùng lấy nét mới giữ được màu và ánh sáng."
+
+msgid "What stands at the point,A distance"
+msgstr "Vật tại điểm,Một khoảng cách"
+
+msgid "Focus On"
+msgstr "Lấy nét vào"
+
+msgid "Point X"
+msgstr "Điểm X"
+
+msgid "Point Y"
+msgstr "Điểm Y"
+
+msgid "Depth in Focus"
+msgstr "Độ sâu trường ảnh"
+
+msgid "Fog"
+msgstr "Sương mù"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Thêm sương mù vào hình: vật càng xa càng khó thấy."
+
+msgid "Density"
+msgstr "Mật độ"
+
+msgid "Clear Near the Camera"
+msgstr "Trong rõ gần máy quay"
+
+msgid "Color Node"
+msgstr "Node màu"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Một node của trang Màu: vòng màu, đường cong, bộ chọn màu và cửa sổ. Được chỉnh trên trang đó."
+
+msgid "Grade"
+msgstr "Chỉnh màu"
+
+msgid "Lens Blur"
+msgstr "Làm mờ ống kính"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Làm mờ những gì gần hơn hoặc xa hơn điểm lấy nét, như ống kính đắt tiền. Khoảng cách do mạng nơ-ron xác định."
+
+msgid "Light in the Dark"
+msgstr "Ánh sáng trong tối"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Mở vùng tối của phim thiếu sáng. Bầu trời và đèn không bị cháy, nhiễu cũng không tăng."
+
+msgid "Deep Black"
+msgstr "Đen sâu"
+
+msgid "Against Noise"
+msgstr "Chống nhiễu"
+
+msgid "Person and Background"
+msgstr "Người và nền"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Tách người khỏi nền mà không cần phông xanh. Nền được bỏ đi, làm mờ, tô màu hoặc thay thế."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Xóa,Thay,Màu,Chỉ giữ nền"
+
+msgid "Blur of the Background"
+msgstr "Độ mờ của nền"
+
+msgid "Light of the Background"
+msgstr "Độ sáng của nền"
+
+msgid "Background without Color"
+msgstr "Nền không màu"
+
+msgid "Hardness of the Edge"
+msgstr "Độ cứng của viền"
+
+msgid "Skin Retouch"
+msgstr "Chỉnh sửa da"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Làm da mặt mịn và đều màu, đôi mắt trong hơn. Tóc, môi và lông mày vẫn sắc nét."
+
+msgid "Pores"
+msgstr "Lỗ chân lông"
+
+msgid "Even Tone"
+msgstr "Tông đều"
+
+msgid "Eyes"
+msgstr "Mắt"
+
+msgid "Equalizer and Dynamics"
+msgstr "Bộ cân bằng và dải động"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Bộ cân bằng sáu dải, cổng nhiễu, bộ nén và bộ giới hạn. Được chỉnh trong Trình kiểm tra."
+
+msgid "Moving Title"
+msgstr "Tiêu đề động"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Văn bản xuất hiện, chuyển động rồi biến đi. Được chỉnh trong Trình kiểm tra."
+
+msgid "Alone"
+msgstr "Không kèm hình"
+
+msgid "Clear Voice"
+msgstr "Giọng nói trong trẻo"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Giữ lại giọng nói và loại bỏ tiếng ồn xung quanh: gió, xe cộ, quạt, đám đông. Mạng nơ-ron thực hiện, cả khi phim đang phát."
+
+msgid "Without Noise"
+msgstr "Không nhiễu"
+
+msgid "Even Loudness"
+msgstr "Âm lượng đều"
+
+msgid "Burn Away"
+msgstr "Cháy tan"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Hình cháy tan và lộ ra hình tiếp theo."
+
+msgid "Size of the Pieces"
+msgstr "Cỡ mảnh vỡ"
+
+msgid "Depth Reveal"
+msgstr "Hiện dần theo chiều sâu"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Cảnh tiếp theo hiện ra từ vật xa nhất đến vật gần nhất, với viền phát sáng. Khoảng cách do mạng nơ-ron xác định."
+
+msgid "A flash of a camera."
+msgstr "Ánh đèn flash máy ảnh."
+
+msgid "Rack Focus"
+msgstr "Chuyển nét"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Tiêu điểm rời cảnh này và bắt nét vào cảnh tiếp theo, như qua ống kính. Khoảng cách do mạng nơ-ron xác định."
+
+msgid "Light Leak"
+msgstr "Lọt sáng"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Ánh sáng ấm tràn vào máy quay và để lại cảnh tiếp theo."
+
+msgid "Right,Left"
+msgstr "Phải,Trái"
+
+msgid "Person Stays"
+msgstr "Người ở lại"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Khung cảnh quanh người đổi trước; người biến đi sau cùng. Người được mạng nơ-ron nhận diện."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Các màu tách ra rồi nhập lại ở cảnh tiếp theo."
+
+msgid "Glitch"
+msgstr "Nhiễu giật"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Tín hiệu bị vỡ và trở lại cùng cảnh tiếp theo."
+
+msgid "Smooth Cut"
+msgstr "Cắt mượt"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Nối hai cảnh quay giống nhau: mạng nơ-ron tìm xem thứ gì đã dịch chuyển giữa chúng và dẫn cảnh này sang cảnh kia như thể không hề có vết cắt."
+
+msgid "Soft start and end"
+msgstr "Bắt đầu và kết thúc êm"
+
+msgid "Large,Usual,Small"
+msgstr "Lớn,Thường,Nhỏ"
+
+msgid "Movements"
+msgstr "Chuyển động"
+
+msgid "Fly Through"
+msgstr "Bay xuyên"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Máy quay bay xuyên qua hình, lướt qua các vật gần, sang cảnh tiếp theo. Khoảng cách do mạng nơ-ron xác định."
+
+msgid "Spin"
+msgstr "Xoay"
+
+msgid "The camera turns over into the next shot."
+msgstr "Máy quay lật sang cảnh tiếp theo."
+
+msgid "Whip Pan"
+msgstr "Lia máy nhanh"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Máy quay vung sang một bên và dừng ở cảnh tiếp theo."
+
+msgid "Right,Left,Up,Down"
+msgstr "Phải,Trái,Lên,Xuống"
+
+msgid "Zoom Through"
+msgstr "Zoom xuyên"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Zoom nhanh từ cảnh này sang cảnh tiếp theo."
+
+msgid "In,Out"
+msgstr "Vào,Ra"

@@ -20,6 +20,7 @@
 #include "dialogs/managesubtitles.h"
 #include "dialogs/speechdialog.h"
 #include "dialogs/timeremap.h"
+#include "doc/docundostack.hpp"
 #include "doc/kdenlivedoc.h"
 #include "effects/effectsrepository.hpp"
 #include "effects/effectstack/model/effectstackmodel.hpp"
@@ -559,8 +560,158 @@ void TimelineController::insertNewMix(int tid, int position, const QString &tran
 {
     int clipId = m_model->getTrackById_const(tid)->getClipByPosition(position);
     if (clipId > 0) {
-        m_model->mixClip(clipId, transitionId, -1);
+        mixWithRoom(clipId, transitionId, -1);
     }
+}
+
+bool TimelineController::mixWithRoom(int cid, const QString &transitionId, int delta)
+{
+    // Clips shown from their first to their last frame have nothing to overlap with. They are made a little shorter then.
+    int second = -1, first = -1, off = 0;
+    if (m_model->isClip(cid)) {
+        const auto track = m_model->getTrackById_const(m_model->getClipTrackId(cid));
+        const int after = track->getClipByPosition(m_model->getItemPosition(cid) + m_model->getItemPlaytime(cid));
+        second = delta > -1 && m_model->isClip(after) ? after : cid;
+        first = track->getClipByPosition(m_model->getItemPosition(second) - 1);
+        if (!m_model->isClip(first) || first == second || track->hasMix(first) || track->hasMix(second)) {
+            first = -1;
+        }
+    }
+    const auto steps = pCore->currentDoc()->commandStack();
+    if (first > -1) {
+        const auto a = m_model->getClipPtr(first), b = m_model->getClipPtr(second);
+        const int all = pCore->getDurationFromString(KdenliveSettings::mix_duration()), half = all / 2;
+        const int haveA = a->m_endlessResize ? all : a->getMaxDuration() - a->getOut() - 1, haveB = b->m_endlessResize ? all : b->getIn();
+        const int cutA = qMax(0, half - haveA), cutB = qMax(0, all - half - haveB);
+        if (haveA + haveB < half && a->getPlaytime() > cutA + all && b->getPlaytime() > cutB + all) {
+            steps->beginMacro(i18n("Create mix"));
+            const bool guides = !KdenliveSettings::lockedGuides();
+            const bool done = (cutA == 0 || m_model->requestItemRippleResize(m_model, first, a->getPlaytime() - cutA, true, true, guides, 0, false) > 0) &&
+                              (cutB == 0 || m_model->requestItemRippleResize(m_model, second, b->getPlaytime() - cutB, false, true, guides, 0, false) > 0);
+            off = done ? cutA + cutB : -1;
+        }
+    }
+    const bool made = off >= 0 && m_model->mixClip(cid, transitionId, delta);
+    if (off) {
+        steps->endMacro();
+        if (!made) {
+            steps->undo();
+        } else {
+            pCore->displayMessage(i18n("There were no frames to spare for the transition: the clips became shorter by %1 frames", off), InformationMessage, 4000);
+        }
+    }
+    return made;
+}
+
+QList<int> TimelineController::peopleOver(int cid) const
+{
+    QList<int> found;
+    const int tid = m_model->isClip(cid) ? m_model->getClipTrackId(cid) : -1;
+    if (tid < 0) {
+        return found;
+    }
+    const int from = m_model->getItemPosition(cid), to = from + m_model->getItemPlaytime(cid);
+    for (int i = m_model->getTrackPosition(tid) + 1; i < m_model->getTracksCount(); ++i) {
+        for (int id : m_model->getItemsInRange(m_model->getTrackIndexFromPosition(i), from, to - 1, false)) {
+            if (m_model->isClip(id) && m_model->getClipEffectStackModel(id)->hasFilter(QStringLiteral("favor_person"))) {
+                found << id;
+            }
+        }
+    }
+    return found;
+}
+
+bool TimelineController::setBehindPeople(int cid, bool behind)
+{
+    const auto steps = pCore->currentDoc()->commandStack();
+    const QList<int> before = peopleOver(cid);
+    if (behind == !before.isEmpty()) {
+        return true;
+    }
+    if (!behind) {
+        steps->beginMacro(i18n("Title in front of the person"));
+        for (int id : before) {
+            m_model->requestItemDeletion(id);
+        }
+        steps->endMacro();
+        return true;
+    }
+    const int tid = m_model->getClipTrackId(cid);
+    if (tid < 0) {
+        return false;
+    }
+    const int from = m_model->getItemPosition(cid), to = from + m_model->getItemPlaytime(cid), row = m_model->getTrackPosition(tid);
+    // What is seen below: the nearest clip at every moment.
+    struct Piece {
+        int id, from, to;
+    };
+    QList<Piece> below;
+    QList<std::pair<int, int>> open{{from, to}};
+    for (int i = row - 1; i >= 0 && !open.isEmpty(); --i) {
+        const int track = m_model->getTrackIndexFromPosition(i);
+        if (m_model->isAudioTrack(track)) {
+            break;
+        }
+        for (int id : m_model->getItemsInRange(track, from, to - 1, false)) {
+            if (!m_model->isClip(id)) {
+                continue;
+            }
+            const int start = m_model->getItemPosition(id), end = start + m_model->getItemPlaytime(id);
+            QList<std::pair<int, int>> left;
+            for (const auto &[a, b] : std::as_const(open)) {
+                const int x = qMax(a, start), y = qMin(b, end);
+                if (x >= y) {
+                    left << std::pair(a, b);
+                    continue;
+                }
+                below << Piece{id, x, y};
+                if (a < x) {
+                    left << std::pair(a, x);
+                }
+                if (y < b) {
+                    left << std::pair(y, b);
+                }
+            }
+            open = left;
+        }
+    }
+    if (below.isEmpty()) {
+        pCore->displayMessage(i18n("There is no film under the title"), InformationMessage, 4000);
+        return false;
+    }
+    steps->beginMacro(i18n("Title behind the person"));
+    Fun undo = []() { return true; };
+    Fun redo = []() { return true; };
+    // The track right above is taken when it has room there.
+    int over = row + 1 < m_model->getTracksCount() ? m_model->getTrackIndexFromPosition(row + 1) : -1;
+    bool ok = true;
+    if (over < 0 || m_model->getTrackById_const(over)->isLocked() || !m_model->getItemsInRange(over, from, to - 1, true).empty()) {
+        ok = m_model->requestTrackInsertion(row + 1, over, i18n("Person"), false, undo, redo);
+    }
+    QList<int> made;
+    for (const auto &[id, a, b] : std::as_const(below)) {
+        const int start = m_model->getItemPosition(id), all = m_model->getItemPlaytime(id);
+        int copy = -1;
+        ok = ok && TimelineFunctions::cloneClip(m_model, id, copy, PlaylistState::VideoOnly, -1, undo, redo);
+        ok = ok && (a == start || m_model->requestItemResize(copy, all - (a - start), false, true, undo, redo));
+        ok = ok && (b - a == all - (a - start) || m_model->requestItemResize(copy, b - a, true, true, undo, redo));
+        ok = ok && m_model->requestClipMove(copy, over, a, true, true, true, true, undo, redo) == TimelineModel::MoveSuccess;
+        made << copy;
+    }
+    if (!ok) {
+        undo();
+        steps->endMacro();
+        return false;
+    }
+    pCore->pushUndo(undo, redo, i18n("Title behind the person"));
+    for (int id : std::as_const(made)) {
+        ok = m_model->getClipEffectStackModel(id)->appendEffect(QStringLiteral("favor_person")) && ok;
+    }
+    steps->endMacro();
+    if (!ok) {
+        steps->undo();
+    }
+    return ok;
 }
 
 int TimelineController::insertNewCompositionAtPos(int tid, int position, const QString &transitionId)
@@ -5900,7 +6051,7 @@ void TimelineController::mixClip(int cid, int delta)
             }
         }
     }
-    m_model->mixClip(cid, QStringLiteral("luma"), delta);
+    mixWithRoom(cid, QStringLiteral("luma"), delta);
 }
 
 void TimelineController::temporaryUnplug(const QList<int> &clipIds, bool hide)

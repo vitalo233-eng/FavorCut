@@ -437,10 +437,16 @@ bool VideoWidget::checkFrameNumber(int pos, bool isPlaying)
         return false;
     }
     const double speed = m_producer->get_speed();
-    m_proxy->positionFromConsumer(pos, isPlaying);
+    if (!isPlaying || !m_isLoopMode || pos < m_loopOut) { // not what was read ahead of the turn
+        m_proxy->positionFromConsumer(pos, isPlaying);
+    }
     if (m_isLoopMode || m_isZoneMode) {
         // not sure why we need to check against pos + 1 but otherwise the
         // playback shows one frame after the intended out frame
+        if (isPlaying && m_isLoopMode && pos + 1 >= m_loopOut && m_producer->position() + 1 < m_loopOut) {
+            // Left over from before the turn.
+            return true;
+        }
         if (isPlaying && pos + 1 >= m_loopOut) {
             m_consumer->purge();
             if (!m_isLoopMode) {
@@ -1310,9 +1316,12 @@ bool VideoWidget::playZone(int in, int out, bool startFromIn, bool loop, bool zo
         if (startFromIn || getCurrentPos() > m_loopOut) {
             m_producer->seek(m_loopIn);
         }
-        m_consumer->start();
+        // The speed comes first: a consumer that meets a standing frame falls asleep on it.
         setProducerSpeed(1.0);
         m_consumer->set("scrub_audio", 0);
+        m_consumer->purge();
+        m_consumer->set("prefill", qBound(1, m_loopOut - getCurrentPos(), 6));
+        m_consumer->start();
         m_consumer->set("refresh", 1);
         m_consumer->set("volume", KdenliveSettings::volume() / 100.);
     } else if (getCurrentPos() > m_loopOut) {
@@ -1342,6 +1351,16 @@ bool VideoWidget::restartConsumer()
         }
     }
     return result != -1;
+}
+
+void VideoWidget::goRound(int end)
+{
+    resetZoneMode();
+    if (end > 0) {
+        m_loopIn = 0;
+        m_loopOut = end;
+        m_isLoopMode = true;
+    }
 }
 
 void VideoWidget::resetZoneMode()

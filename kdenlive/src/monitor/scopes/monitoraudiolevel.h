@@ -7,7 +7,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
 #pragma once
 
-#include "audiomixer/audiolevels/audiolevelwidget.hpp"
+#include "favor/transport.h"
 #include "scopewidget.h"
 #include <QWidget>
 #include <memory>
@@ -26,7 +26,7 @@ public:
     QSize sizeHint() const override;
 
 private:
-    std::unique_ptr<AudioLevelWidget> m_audioLevelWidget;
+    std::unique_ptr<LevelBar> m_audioLevelWidget;
     void refreshScope(const QSize &size, bool full) override;
     double audioLevelDbFromLinear(double dbValue);
 

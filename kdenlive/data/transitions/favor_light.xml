@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_way" id="favor_light" type="videotransition">
+    <name>Light Leak</name>
+    <description>Warm light falls into the camera and leaves the next shot behind.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="kind" min="7" max="7" default="7"/>
+    <parameter type="list" name="angle" default="0" paramlist="0;180">
+        <paramlistdisplay>Right,Left</paramlistdisplay>
+        <name>Direction</name>
+    </parameter>
+    <parameter type="constant" name="amount" max="100" min="0" default="60" suffix="%">
+        <name>Strength</name>
+    </parameter>
+    <parameter type="fixedcolor" name="colour" default="0xff9a3cff">
+        <name>Color</name>
+    </parameter>
+</transition>

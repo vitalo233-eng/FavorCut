@@ -5,11 +5,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Made from Kdenlive"
-msgstr "На аснове Kdenlive"
-
 msgid "Favor Cut"
 msgstr "Favor Cut"
+
+msgid "Starting…"
+msgstr "Запускаецца…"
 
 msgid "Favor Cut crashed on last start."
 msgstr "Падчас апошняга запуску адбыўся збой Favor Cut."
@@ -17,74 +17,35 @@ msgstr "Падчас апошняга запуску адбыўся збой Fav
 msgid "Reset Configuration"
 msgstr "Скінуць налады"
 
-msgid "Starting…"
-msgstr "Запускаецца…"
+msgid "What's New"
+msgstr "Што новага"
 
 msgid "Start Normally"
 msgstr "Звычайны запуск"
 
-msgid "What's New"
-msgstr "Што новага"
-
 msgid "Continue"
 msgstr "Працягнуць"
+
+msgid "Made from Kdenlive"
+msgstr "На аснове Kdenlive"
 
 msgid "Open Project…"
 msgstr "Адкрыць праект…"
 
-msgid "Open Recent"
-msgstr "Адкрыць нядаўнія"
+msgid "Show on Startup"
+msgstr "Паказваць пры запуску"
 
-msgid "Clear History of Recent Projects"
-msgstr "Ачысціць гісторыю нядаўніх праектаў"
+msgid "Search"
+msgstr "Пошук"
 
 msgid "Remove file from list"
 msgstr "Прыбраць файл са спіса"
 
-msgid "New Project…"
-msgstr "Новы праект…"
-
-msgid "New From Profile"
-msgstr "Новы з профілю"
-
-msgid "Clear History of Recent Profiles"
-msgstr "Ачысціць гісторыю нядаўніх профіляў"
-
-msgid "Remove profile from list"
-msgstr "Прыбраць профіль са спіса"
-
-msgid "Show on Startup"
-msgstr "Паказваць пры запуску"
-
-msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr "Падчас апошняга запуску адбыўся збой Favor Cut. Скінуць налады і перазапусціць?"
-
-msgid "Reset"
-msgstr "Скінуць"
-
-msgid "Help us make Favor Cut even better"
-msgstr "Дапамажыце нам зрабіць Favor Cut яшчэ лепшым"
-
-msgid "Contribute…"
-msgstr "Далучыцца…"
-
-msgid "Donate…"
-msgstr "Падтрымаць…"
-
-msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Вітаем у хуткай наладзе Favor Cut</h3>"
-
-msgid "Always Use Dark Color Theme"
-msgstr "Заўсёды выкарыстоўваць цёмную каляровую тэму"
-
-msgid "<b>Default Project Profile</b>"
-msgstr "<b>Прадвызначаны профіль праекта</b>"
-
-msgid "Horizontal"
-msgstr "Па гарызанталі"
-
 msgid "Vertical"
 msgstr "Па вертыкалі"
+
+msgid "Phone"
+msgstr "Тэлефон"
 
 msgid "Resolution"
 msgstr "Разрозненне"
@@ -92,23 +53,20 @@ msgstr "Разрозненне"
 msgid "Frame Rate"
 msgstr "Частата кадраў"
 
-msgid "Interlaced"
-msgstr "Чарэзрадковая"
-
-msgid "Video Tracks"
-msgstr "Відэадарожкі"
-
-msgid "Audio Tracks"
-msgstr "Гукавыя дарожкі"
-
-msgid "This can always be changed later in the Settings."
-msgstr "Гэта заўсёды можна змяніць пазней у наладах."
-
-msgid "Check Online Documentation"
-msgstr "Паглядзець дакументацыю ў інтэрнэце"
+msgid "All Settings…"
+msgstr "Усе налады…"
 
 msgid "Start Editing"
 msgstr "Пачаць мантаж"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Падчас апошняга запуску адбыўся збой Favor Cut. Скінуць налады і перазапусціць?"
+
+msgid "Reset"
+msgstr "Скінуць"
+
+msgid "Close"
+msgstr "Закрыць"
 
 msgctxt "settings"
 msgid "Hardware"
@@ -122,6 +80,16 @@ msgstr "Аўтаматычна"
 
 msgid "Default"
 msgstr "Па змаўчанні"
+
+msgid "Neural"
+msgstr "Нейрасеткі"
+
+msgid "Utilities"
+msgstr "Утыліты"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Нічога не знойдзена"
 
 msgid "Play"
 msgstr "Гуляць"
@@ -199,9 +167,6 @@ msgstr "Кадавальнік"
 msgid "What to Export"
 msgstr "Што экспартаваць"
 
-msgid "All Settings…"
-msgstr "Усе налады…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Такі файл тут не зрабіць: няма патрэбнага кадавальніка"
 
@@ -224,6 +189,87 @@ msgstr "Сярэдняя"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Малы файл"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Замяніць"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Разрозненне"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Працягласць"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Файл"
+
+msgid "Effects"
+msgstr "Эфекты"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Хатняя папка"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Відэа"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Выявы"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Музыка"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Спампоўкі"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Працоўны стол"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Дыскі"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Назад"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Свой выбар"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Скінуць"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Шырыня"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Па гарызанталі"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Па вертыкалі"
+
+msgid "Rotation"
+msgstr "Паварот"
+
+msgid "Opacity"
+msgstr "Непразрыстасць"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Акно"
 
 msgctxt "settings"
 msgid "Processor"
@@ -284,18 +330,18 @@ msgstr "Вымярэнне…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "Асобная відэакарта · %1 ГБ уласнай памяці"
+msgstr "Асобная відэакарта · уласнай памяці %1 ГБ"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
-msgstr "Убудавана ў працэсар"
+msgstr "Убудаваная ў працэсар"
 
 msgid "%1 · takes neural effects, the graphics cards stay free"
 msgstr "%1 · бярэ нейраэфекты на сябе, відэакарты застаюцца свабоднымі"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Разумнае павелічэнне з 360p да 1440p: %1 кадраў за секунду · бярэ %2% работы"
+msgstr "Павелічэнне з 360p да 1440p: %1 кадраў у секунду · займае %2% працы"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -315,7 +361,7 @@ msgstr "Нейраэфекты працуюць на гэтай відэакар
 
 msgctxt "pixels, a unit"
 msgid "px"
-msgstr "пкс"
+msgstr "пікс."
 
 msgctxt "inspector"
 msgid "Transform"
@@ -408,12 +454,16 @@ msgctxt "inspector"
 msgid "Clean Up"
 msgstr "Ачыстка"
 
-msgid "Volume"
-msgstr "Гучнасць"
-
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "дБ"
+
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "мс"
+
+msgid "Volume"
+msgstr "Гучнасць"
 
 msgctxt "inspector"
 msgid "Pan"
@@ -421,6 +471,77 @@ msgstr "Панарама"
 
 msgid "Left / Right"
 msgstr "Лева / права"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Эквалайзер"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Гатовыя наборы"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Голас"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Цёплы"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Тэлефон"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Выпуск"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Назва"
+
+msgid "Font"
+msgstr "Шрыфт"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Памер"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Злева"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Па цэнтры"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Справа"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Колер"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Звычайная"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Экран"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Дадаць"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Паверх гульні"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Іншае"
 
 msgid "Select a clip to change it"
 msgstr "Выберыце кліп, каб змяніць яго"
@@ -431,8 +552,29 @@ msgstr "Відэа"
 msgid "Audio"
 msgstr "Аўдыя"
 
-msgid "Effects"
-msgstr "Эфекты"
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Гістаграма"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Перайменаваць…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Скінуць"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Выдаліць"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Сакавіты"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Паказаць у папцы"
 
 msgctxt "page"
 msgid "Media"
@@ -459,6 +601,31 @@ msgstr "Экспарт"
 
 msgid "Untitled"
 msgstr "Без назвы"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Выключыць гук"
+
+msgid "dB"
+msgstr "дБ"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Мякка"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Увод тэксту"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Назва"
+
+msgid "Stop"
+msgstr "Спыніць"
+
+msgid "Pause"
+msgstr "Прыпыніць"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -512,7 +679,7 @@ msgstr "Слізганне"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "Пракрутка"
+msgstr "Пракатка"
 
 msgid "Scopes"
 msgstr "Прыборы"
@@ -539,14 +706,47 @@ msgstr "Крыніца"
 msgid "Save zone"
 msgstr "Захаваць зону"
 
-msgid "Neural"
-msgstr "Нейрасеткі"
+msgid "Minimize"
+msgstr "Згарнуць"
+
+msgid "Unmute"
+msgstr "Уключыць гук"
+
+msgid "Mute"
+msgstr "Выключыць гук"
+
+msgid "Show"
+msgstr "Паказаць"
+
+msgid "Hide"
+msgstr "Схаваць"
+
+msgid "Strength"
+msgstr "Сіла"
+
+msgid "Warmth"
+msgstr "Цеплыня"
+
+msgid "Size"
+msgstr "Памер"
 
 msgid "Smooth Motion"
 msgstr "Плаўны рух"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Нейрасетка дамалёўвае кадры, якіх не хапае ў запаволеным кліпе або ў кліпе з нізкай частатой кадраў."
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Light"
+msgstr "Светлая"
+
+msgid "Sound"
+msgstr "Гук"
+
+msgid "Title"
+msgstr "Назва"
 
 msgid "Super Scale"
 msgstr "Разумнае павелічэнне"
@@ -562,3 +762,1039 @@ msgstr "Ачыстка"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Аўтаматычна,Лёгкая,Хуткая,Найлепшая"
+
+msgid "Glow"
+msgstr "Свячэнне"
+
+msgid "Flash"
+msgstr "Успышка"
+
+msgid "Prism"
+msgstr "Прызма"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut абноўлены"
+
+msgid "New Project"
+msgstr "Новы праект"
+
+msgid "Projects"
+msgstr "Праекты"
+
+msgid "The file is not there"
+msgstr "Файла няма на месцы"
+
+msgid "No project with such a name"
+msgstr "Няма праекта з такой назвай"
+
+msgid "Welcome! What is your first film?"
+msgstr "Вітаем! Якім будзе ваш першы фільм?"
+
+msgid "Wide"
+msgstr "Шырокі"
+
+msgid "Computer and TV"
+msgstr "Камп'ютар і тэлевізар"
+
+msgid "Posts"
+msgstr "Публікацыі"
+
+msgid "Cinema"
+msgstr "Кіно"
+
+msgid "Extra wide"
+msgstr "Звышшырокі"
+
+msgid "OSS with DMA access"
+msgstr "OSS з прамым доступам да памяці"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Усе праекты"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Уставіць"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Перазапісаць"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Пакласці зверху"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Дадаць у канец"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Пад указальнікам прайгравання няма кліпа, які можна замяніць"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Новы кліп карацейшы за той, што замяняецца"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Не ўдалося паставіць кліп на таймлайн"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Спачатку выберыце кліп у медыятэцы"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Старонка: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Дадаць вузел"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Выключыць або ўключыць вузел"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Выключыць або ўключыць усе вузлы"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Кадраў у секунду"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Відэакодэк"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 біт"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Каляровая прастора"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Аўдыякодэк"
+
+msgid "Mono"
+msgstr "Мона"
+
+msgid "Stereo"
+msgstr "Стэрэа"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 кГц"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Каналы"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Памер файла"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "На таймлайне"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Пад рукой"
+
+msgid "Do Not Keep at Hand"
+msgstr "Прыбраць з-пад рукі"
+
+msgid "Add to Media Pool"
+msgstr "Дадаць у медыятэку"
+
+msgid "Keep Folder at Hand"
+msgstr "Трымаць папку пад рукой"
+
+msgid "No films, sounds or pictures here"
+msgstr "Тут няма відэа, гукаў і выяў"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Уверх"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Змяніць вузел колеру"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Дадаць вузел колеру"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Пераключыць вузел колеру"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Скінуць усе вузлы колеру"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Сачыць можа толькі акно відэа, якое ідзе наперад"
+
+msgid "The film could not be read"
+msgstr "Не ўдалося прачытаць відэа"
+
+msgid "What the window follows was lost"
+msgstr "Акно страціла тое, за чым сачыла"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Ужыць колеракарэкцыю"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Адценне па адценні"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Насычанасць па адценні"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Яркасць па адценні"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Насычанасць па яркасці"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Насычанасць па насычанасці"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Узяць колер"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Паказаць выбранае"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Інвертаваць"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Адценне"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Насычанасць"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Яркасць"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Вышыня"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Мяккасць"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Крывыя"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Выбар колеру"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Разумны кадр"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Сачыць за тварам"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Рэжым накладання"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Чысты голас"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Без шуму"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Роўная гучнасць"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Яркі"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Дынаміка"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Кампрэсар"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Ступень"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Атака"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Узмацненне"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Шумавы парог"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Лімітар"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Рух"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Тэмп"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Таўшчыня"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Выраўноўванне"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Другі колер"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Цень"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Слой"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "За чалавекам"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Тэкст цітра"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Змяніць цітр"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Сачыць за тварам можа толькі кадр відэа, якое ідзе наперад"
+
+msgid "Follow the face"
+msgstr "Кадр за тварам"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Змяніць гук"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Пошук твараў: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Змяніць рэжым накладання"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Зацямненне"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Множанне"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Выпальванне колеру"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Асвятленне"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Высвятленне колеру"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Мяккае святло"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Жорсткае святло"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Розніца"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Выключэнне"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB-парад"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Асцылаграма"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Вектараскоп"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "Файл LUT не знойдзены: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Выключыць"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Уключыць"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Прыбраць LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Скінуць усё"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Вузлы"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Пастаўце ўказальнік на кліп, каб змяніць яго колер"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Зрушце кола або крывую: першы вузел з'явіцца сам"
+
+msgid "Remove Keyframe"
+msgstr "Выдаліць ключавы кадр"
+
+msgid "Add Keyframe"
+msgstr "Дадаць ключавы кадр"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Сачыць назад"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Спыніць сачэнне"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Сачыць наперад"
+
+msgid "First put a window on what is to be followed"
+msgstr "Спачатку навядзіце акно на тое, за чым трэба сачыць"
+
+msgid "Remove All Keyframes"
+msgstr "Выдаліць усе ключавыя кадры"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Скінуць сачэнне"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Ужыць колер гэтага кліпа"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Кіно"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Цёплы вечар"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Халодная ноч"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Выцвілая стужка"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Серабро"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Чорна-белы"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Ружа"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Лес"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Неон"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Старое фота"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Чыстая скура"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Гэта не табліца колераў: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Дадаць файлы LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Табліцы колераў"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Захаваць гэты кадр і яго колер"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Двайны клік ужывае колер"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Ужыць колер"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Дадаць да вузлоў"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Выдаліць стоп-кадр"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Стылі"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Стоп-кадры"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Перацягніце сюды файлы .cube або націсніце плюс вышэй"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Камера вышэй захоўвае кадр разам з яго колерам"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Цітры"
+
+msgid "No face was found in the clip"
+msgstr "У кліпе не знойдзена ніводнага твару"
+
+msgid "%1 fps"
+msgstr "%1 к/с"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Уздым"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Прастор"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Рыса"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Плашкі"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Неон"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Скачкі"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Палавіны"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Збой"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Бляск"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Рамка"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Заліўка"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Хваля"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Удар"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Фінальныя цітры"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Шкло"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Дадаць цітр"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Рухомыя цітры"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Ніжнія цітры"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Яркія"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Канец фільма"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Ваш цітр"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Другі радок"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Рэжысёр\nВаша імя\n\nМузыка\nВаша імя\n\nДзякуй за прагляд"
+
+msgid "Timeline View Options"
+msgstr "Выгляд таймлайна"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Падрэзка"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Лязо"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Дадаць пераход"
+
+msgid "Jump to Start"
+msgstr "У пачатак"
+
+msgid "Play Reverse"
+msgstr "Прайграць назад"
+
+msgid "Jump to End"
+msgstr "У канец"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Тэмпература"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Адлівак"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Кантраст"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Апорны пункт"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Выразнасць дэталей"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Узмацненне колеру"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Цені"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Светлыя ўчасткі"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Доля яркасці"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Зрушэнне"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Крывыя, выбар, акно"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Кліпы"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Галерэя"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Кліпы"
+
+msgid "Audio Waveforms"
+msgstr "Гукавыя хвалі"
+
+msgid "Insert"
+msgstr "Уставіць"
+
+msgid "Overwrite"
+msgstr "Перазапісаць"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Гук %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Відэа %1"
+
+msgid "Blend Mode"
+msgstr "Рэжым накладання"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Як выява кладзецца на дарожкі ніжэй. Змяняецца ў інспектары."
+
+msgid "Bring Back Color"
+msgstr "Вярнуць колер"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Расфарбоўвае чорна-белы фільм: нейрасетка ведае, якога колеру скура, неба, трава і дрэва."
+
+msgid "Saturation"
+msgstr "Насычанасць"
+
+msgid "Steadiness"
+msgstr "Сталасць колеру"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Пакідае толькі тое, што бліжэй за зададзеную адлегласць, або паказвае карту адлегласцей."
+
+msgid "Only what is near,Map of distances"
+msgstr "Толькі блізкае,Карта адлегласцей"
+
+msgid "Result"
+msgstr "Вынік"
+
+msgid "Nearness"
+msgstr "Блізкасць"
+
+msgid "Softness"
+msgstr "Мяккасць"
+
+msgid "Hide Faces"
+msgstr "Схаваць твары"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Знаходзіць твары і закрывае іх, пакуль яны рухаюцца."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Размыццё,Мазаіка,Чорны"
+
+msgid "Cover"
+msgstr "Чым закрыць"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Усе,Усе акрамя галоўнага,Толькі галоўны"
+
+msgid "Whose"
+msgstr "Чые твары"
+
+msgid "Color in Focus"
+msgstr "Колер у фокусе"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Колер і святло застаюцца толькі ў таго, што ў фокусе."
+
+msgid "What stands at the point,A distance"
+msgstr "Тое што стаіць у пункце,Адлегласць"
+
+msgid "Focus On"
+msgstr "Фокус на"
+
+msgid "Point X"
+msgstr "Пункт X"
+
+msgid "Point Y"
+msgstr "Пункт Y"
+
+msgid "Depth in Focus"
+msgstr "Глыбіня рэзкасці"
+
+msgid "Fog"
+msgstr "Туман"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Дадае ў кадр туман: чым далей прадмет, тым горш яго відаць."
+
+msgid "Density"
+msgstr "Шчыльнасць"
+
+msgid "Clear Near the Camera"
+msgstr "Чыста каля камеры"
+
+msgid "Color Node"
+msgstr "Вузел колеру"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Адзін вузел старонкі «Колер»: колы, крывыя, выбар колеру і акно. Змяняецца на гэтай старонцы."
+
+msgid "Grade"
+msgstr "Колеракарэкцыя"
+
+msgid "Lens Blur"
+msgstr "Размыццё аб'ектыва"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Размывае ўсё, што бліжэй ці далей за фокус, як дарагі аб'ектыў. Адлегласці знаходзіць нейрасетка."
+
+msgid "Light in the Dark"
+msgstr "Святло ў цемры"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Высвятляе цені ў цёмным фільме. Неба і лямпы не выгараюць, а шум не расце."
+
+msgid "Deep Black"
+msgstr "Глыбіня чорнага"
+
+msgid "Against Noise"
+msgstr "Супраць шуму"
+
+msgid "Person and Background"
+msgstr "Чалавек і фон"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Выразае людзей з фону без зялёнага экрана. Фон знікае, размываецца, заліваецца колерам або замяняецца."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Прыбраць,Замяніць,Колер,Пакінуць толькі фон"
+
+msgid "Blur of the Background"
+msgstr "Размыццё фону"
+
+msgid "Light of the Background"
+msgstr "Яркасць фону"
+
+msgid "Background without Color"
+msgstr "Фон без колеру"
+
+msgid "Hardness of the Edge"
+msgstr "Жорсткасць краю"
+
+msgid "Skin Retouch"
+msgstr "Рэтуш скуры"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Робіць скуру твару гладкай і роўнай, а вочы ясней. Валасы, вусны і бровы застаюцца рэзкімі."
+
+msgid "Pores"
+msgstr "Поры"
+
+msgid "Even Tone"
+msgstr "Роўны тон"
+
+msgid "Eyes"
+msgstr "Вочы"
+
+msgid "Equalizer and Dynamics"
+msgstr "Эквалайзер і дынаміка"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Эквалайзер на шэсць палос, шумавы парог, кампрэсар і лімітар. Змяняецца ў інспектары."
+
+msgid "Moving Title"
+msgstr "Рухомы цітр"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Тэкст, які з'яўляецца, рухаецца і знікае. Змяняецца ў інспектары."
+
+msgid "Alone"
+msgstr "Без выявы"
+
+msgid "Clear Voice"
+msgstr "Чысты голас"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Пакідае голас і прыбірае шум вакол: вецер, машыны, вентылятар, натоўп. Гэта робіць нейрасетка, у тым ліку падчас прайгравання."
+
+msgid "Without Noise"
+msgstr "Без шуму"
+
+msgid "Even Loudness"
+msgstr "Роўная гучнасць"
+
+msgid "Burn Away"
+msgstr "Выгаранне"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Кадр згарае, і пад ім адкрываецца наступны."
+
+msgid "Size of the Pieces"
+msgstr "Драбнасць кавалкаў"
+
+msgid "Depth Reveal"
+msgstr "Праяўленне па глыбіні"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Новы кадр праступае ад самага далёкага да самага блізкага са святлівым краем. Адлегласці знаходзіць нейрасетка."
+
+msgid "A flash of a camera."
+msgstr "Успышка фотаапарата."
+
+msgid "Rack Focus"
+msgstr "Перавод фокуса"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Фокус сыходзіць з аднаго кадра і наводзіцца на наступны, як у аб'ектыва. Адлегласці знаходзіць нейрасетка."
+
+msgid "Light Leak"
+msgstr "Засветка"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Цёплае святло залівае камеру і пакідае пасля сябе наступны кадр."
+
+msgid "Right,Left"
+msgstr "Управа,Улева"
+
+msgid "Person Stays"
+msgstr "Чалавек застаецца"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Спачатку вакол чалавека змяняецца месца, сам чалавек знікае апошнім. Людзей знаходзіць нейрасетка."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Колеры разыходзяцца і зноў сыходзяцца ў наступным кадры."
+
+msgid "Glitch"
+msgstr "Перашкоды"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Сігнал збіваецца і вяртаецца ўжо з наступным кадрам."
+
+msgid "Smooth Cut"
+msgstr "Плаўная склейка"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Злучае два падобныя кадры: нейрасетка знаходзіць, што паміж імі зрушылася, і пераводзіць адзін у другі, быццам склейкі не было."
+
+msgid "Soft start and end"
+msgstr "Мяккія пачатак і канец"
+
+msgid "Large,Usual,Small"
+msgstr "Буйныя,Звычайныя,Дробныя"
+
+msgid "Movements"
+msgstr "Рухі"
+
+msgid "Fly Through"
+msgstr "Пралёт скрозь кадр"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Камера пралятае скрозь кадр міма блізкіх прадметаў у наступны. Адлегласці знаходзіць нейрасетка."
+
+msgid "Spin"
+msgstr "Кручэнне"
+
+msgid "The camera turns over into the next shot."
+msgstr "Камера пераварочваецца ў наступны кадр."
+
+msgid "Whip Pan"
+msgstr "Рывок камеры"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Камера рэзка сыходзіць убок і спыняецца ўжо ў наступным кадры."
+
+msgid "Right,Left,Up,Down"
+msgstr "Управа,Улева,Уверх,Уніз"
+
+msgid "Zoom Through"
+msgstr "Наезд"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Хуткі наезд з аднаго кадра ў наступны."
+
+msgid "In,Out"
+msgstr "Бліжэй,Далей"

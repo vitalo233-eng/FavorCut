@@ -43137,6 +43137,38 @@ msgctxt "encoder"
 msgid "Automatic"
 msgstr "स्वयंचलित"
 
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "घनता"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "कालावधी"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "फाईल"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "ऐच्छिक"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "रंगछटा"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "संपृक्तता"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "उंची"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "चौकट"
+
 msgctxt "processor cores"
 msgid "Custom"
 msgstr "ऐच्छिक"
@@ -43153,6 +43185,30 @@ msgctxt "inspector"
 msgid "Reverse"
 msgstr "मागे"
 
+msgctxt "inspector"
+msgid "Title"
+msgstr "शिर्षक"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "आकार"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "रंग"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "जोडा"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "शिर्षक"
+
 msgctxt "color wheel"
 msgid "Gamma"
 msgstr "गॅमा"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "ऑफसेट"

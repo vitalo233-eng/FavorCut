@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_depth" id="favor_focuscolor" type="video">
+    <name>Color in Focus</name>
+    <description>Only what is in focus keeps its color and light.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="mode" min="4" max="4" default="4"/>
+    <parameter type="animated" name="amount" default="90" min="0" max="100" decimals="0" suffix="%">
+        <name>Strength</name>
+    </parameter>
+    <parameter type="list" name="follow" default="1" paramlist="1;0">
+        <paramlistdisplay>What stands at the point,A distance</paramlistdisplay>
+        <name>Focus On</name>
+    </parameter>
+    <parameter type="animated" name="x" default="50" min="0" max="100" decimals="0" suffix="%">
+        <name>Point X</name>
+    </parameter>
+    <parameter type="animated" name="y" default="50" min="0" max="100" decimals="0" suffix="%">
+        <name>Point Y</name>
+    </parameter>
+    <parameter type="animated" name="distance" default="80" min="0" max="100" decimals="0" suffix="%">
+        <name>Nearness</name>
+    </parameter>
+    <parameter type="animated" name="zone" default="10" min="0" max="70" decimals="0" suffix="%">
+        <name>Depth in Focus</name>
+    </parameter>
+</effect>

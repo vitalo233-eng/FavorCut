@@ -12,6 +12,8 @@
 #include <memory>
 
 class AssetIconProvider;
+class EffectCards;
+class QScrollArea;
 class AssetFilter;
 class AssetTreeModel;
 class QSplitter;
@@ -120,6 +122,10 @@ private:
 
 protected:
     QTreeView *m_effectsTree;
+    /// The same list as cards with pictures.
+    QScrollArea *m_cardsArea{nullptr};
+    EffectCards *m_cards{nullptr};
+    void openMenu(const QModelIndex &index, const QPoint &global);
     AssetListView *m_effectsIcon;
     QToolBar *m_toolbar;
     QStackedWidget *m_effectsView;

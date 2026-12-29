@@ -5,11 +5,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Made from Kdenlive"
-msgstr "Kdenlive негізінде жасалған"
-
 msgid "Favor Cut"
 msgstr "Favor Cut"
+
+msgid "Starting…"
+msgstr "Іске қосылуда…"
 
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut соңғы іске қосылғанда апатты түрде жабылды."
@@ -17,74 +17,35 @@ msgstr "Favor Cut соңғы іске қосылғанда апатты түрд
 msgid "Reset Configuration"
 msgstr "Баптауларды бастапқы күйге қайтару"
 
-msgid "Starting…"
-msgstr "Іске қосылуда…"
+msgid "What's New"
+msgstr "Не жаңалық"
 
 msgid "Start Normally"
 msgstr "Қалыпты іске қосу"
 
-msgid "What's New"
-msgstr "Не жаңалық"
-
 msgid "Continue"
 msgstr "Жалғастыру"
+
+msgid "Made from Kdenlive"
+msgstr "Kdenlive негізінде жасалған"
 
 msgid "Open Project…"
 msgstr "Жобаны ашу…"
 
-msgid "Open Recent"
-msgstr "Соңғыларын ашу"
+msgid "Show on Startup"
+msgstr "Іске қосылғанда көрсету"
 
-msgid "Clear History of Recent Projects"
-msgstr "Соңғы жобалар тарихын тазалау"
+msgid "Search"
+msgstr "Іздеу"
 
 msgid "Remove file from list"
 msgstr "Файлды тізімнен алып тастау"
 
-msgid "New Project…"
-msgstr "Жаңа жоба…"
-
-msgid "New From Profile"
-msgstr "Профильден жаңа"
-
-msgid "Clear History of Recent Profiles"
-msgstr "Соңғы профильдер тарихын тазалау"
-
-msgid "Remove profile from list"
-msgstr "Профильді тізімнен алып тастау"
-
-msgid "Show on Startup"
-msgstr "Іске қосылғанда көрсету"
-
-msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr "Favor Cut соңғы іске қосылғанда апатты түрде жабылды. Баптауларды бастапқы күйге қайтарып, қайта іске қосу керек пе?"
-
-msgid "Reset"
-msgstr "Бастапқы күйге қайтару"
-
-msgid "Help us make Favor Cut even better"
-msgstr "Favor Cut бағдарламасын одан әрі жақсартуға көмектесіңіз"
-
-msgid "Contribute…"
-msgstr "Үлес қосу…"
-
-msgid "Donate…"
-msgstr "Қаржылай қолдау…"
-
-msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Favor Cut жылдам баптауына қош келдіңіз</h3>"
-
-msgid "Always Use Dark Color Theme"
-msgstr "Әрқашан қараңғы түс тақырыбын пайдалану"
-
-msgid "<b>Default Project Profile</b>"
-msgstr "<b>Әдепкі жоба профилі</b>"
-
-msgid "Horizontal"
-msgstr "Көлденең"
-
 msgid "Vertical"
 msgstr "Тігінен"
+
+msgid "Phone"
+msgstr "Телефон"
 
 msgid "Resolution"
 msgstr "Ажыратымдылық"
@@ -92,23 +53,20 @@ msgstr "Ажыратымдылық"
 msgid "Frame Rate"
 msgstr "Кадр жиілігі"
 
-msgid "Interlaced"
-msgstr "Жоларалық"
-
-msgid "Video Tracks"
-msgstr "Бейнежолдар"
-
-msgid "Audio Tracks"
-msgstr "Дыбыс жолдары"
-
-msgid "This can always be changed later in the Settings."
-msgstr "Мұны кейін кез келген уақытта баптауларда өзгертуге болады."
-
-msgid "Check Online Documentation"
-msgstr "Онлайн құжаттаманы қарау"
+msgid "All Settings…"
+msgstr "Барлық баптаулар…"
 
 msgid "Start Editing"
 msgstr "Монтаждауды бастау"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut соңғы іске қосылғанда апатты түрде жабылды. Баптауларды бастапқы күйге қайтарып, қайта іске қосу керек пе?"
+
+msgid "Reset"
+msgstr "Бастапқы күйге қайтару"
+
+msgid "Close"
+msgstr "Жабу"
 
 msgctxt "settings"
 msgid "Hardware"
@@ -122,6 +80,16 @@ msgstr "Автоматты"
 
 msgid "Default"
 msgstr "Әдепкі"
+
+msgid "Neural"
+msgstr "Нейрожелі"
+
+msgid "Utilities"
+msgstr "Утилиталар"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Ештеңе табылмады"
 
 msgid "Play"
 msgstr "Ойнау"
@@ -199,9 +167,6 @@ msgstr "Кодтауыш"
 msgid "What to Export"
 msgstr "Нені экспорттау керек"
 
-msgid "All Settings…"
-msgstr "Барлық баптаулар…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Мұндай файлды бұл жерде жасау мүмкін емес: қажетті кодтауыш жоқ"
 
@@ -224,6 +189,87 @@ msgstr "Орташа"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Шағын файл"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Ауыстыру"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Ажыратымдылық"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Ұзақтығы"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Файл"
+
+msgid "Effects"
+msgstr "Әсерлер"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Үй бумасы"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Бейнелер"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Суреттер"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Музыка"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Жүктемелер"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Жұмыс үстелі"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Дискілер"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Артқа"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Өз таңдауым"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Бастапқы күйге қайтару"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Ені"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Көлденең"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Тігінен"
+
+msgid "Rotation"
+msgstr "Бұру"
+
+msgid "Opacity"
+msgstr "Мөлдірсіздік"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Терезе"
 
 msgctxt "settings"
 msgid "Processor"
@@ -284,7 +330,7 @@ msgstr "Өлшенуде…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "Жеке бейнекарта · өз жады %1 ГБ"
+msgstr "Бөлек карта · өз жады %1 ГБ"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
@@ -295,7 +341,7 @@ msgstr "%1 · нейроэффектілерді өзіне алады, бейн
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "360p-ден 1440p-ге ақылды үлкейту: секундына %1 кадр · жұмыстың %2% бөлігін алады"
+msgstr "360p-ден 1440p-ге Super Scale: секундына %1 кадр · жұмыстың %2% алады"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -315,7 +361,7 @@ msgstr "Нейроэффектілер осы бейнекартада жұмы�
 
 msgctxt "pixels, a unit"
 msgid "px"
-msgstr "пкс"
+msgstr "пикс."
 
 msgctxt "inspector"
 msgid "Transform"
@@ -408,12 +454,16 @@ msgctxt "inspector"
 msgid "Clean Up"
 msgstr "Тазарту"
 
-msgid "Volume"
-msgstr "Дыбыс деңгейі"
-
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "дБ"
+
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "мс"
+
+msgid "Volume"
+msgstr "Дыбыс деңгейі"
 
 msgctxt "inspector"
 msgid "Pan"
@@ -421,6 +471,77 @@ msgstr "Дыбыс балансы"
 
 msgid "Left / Right"
 msgstr "Сол / Оң"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Эквалайзер"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Дайын баптаулар"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Дауыс"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Жылы"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Телефон"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Шығарылым"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Атауы"
+
+msgid "Font"
+msgstr "Қаріп"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Өлшемі"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Сол жақта"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Ортасынан"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Оң жақта"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Түс"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Қалыпты"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Экран"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Қосу"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Үстіңгі қабат"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Басқа"
 
 msgid "Select a clip to change it"
 msgstr "Өзгерту үшін клипті таңдаңыз"
@@ -431,8 +552,29 @@ msgstr "Бейне"
 msgid "Audio"
 msgstr "Аудио"
 
-msgid "Effects"
-msgstr "Әсерлер"
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Гистограмма"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Атын өзгерту…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Бастапқы күйге қайтару"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Жою"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Қанық"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Қалтада көрсету"
 
 msgctxt "page"
 msgid "Media"
@@ -459,6 +601,31 @@ msgstr "Экспорт"
 
 msgid "Untitled"
 msgstr "Атаусыз"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Дыбысты өшіру"
+
+msgid "dB"
+msgstr "дБ"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Жұмсақ"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Теру"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Атауы"
+
+msgid "Stop"
+msgstr "Тоқтату"
+
+msgid "Pause"
+msgstr "Кідірту"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -508,11 +675,11 @@ msgstr "Таңдау"
 
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Клипті сырғыту"
+msgstr "Сырғыту"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "Шекараны жылжыту"
+msgstr "Домалату"
 
 msgid "Scopes"
 msgstr "Бейнескоптар"
@@ -539,14 +706,47 @@ msgstr "Көзі"
 msgid "Save zone"
 msgstr "Аймақты сақтау"
 
-msgid "Neural"
-msgstr "Нейрожелі"
+msgid "Minimize"
+msgstr "Жию"
+
+msgid "Unmute"
+msgstr "Дыбысты қосу"
+
+msgid "Mute"
+msgstr "Дыбысты өшіру"
+
+msgid "Show"
+msgstr "Көрсету"
+
+msgid "Hide"
+msgstr "Жасыру"
+
+msgid "Strength"
+msgstr "Күші"
+
+msgid "Warmth"
+msgstr "Жылулық"
+
+msgid "Size"
+msgstr "Өлшемі"
 
 msgid "Smooth Motion"
 msgstr "Бірқалыпты қозғалыс"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Баяулатылған немесе кадр жиілігі төмен клиптің жетіспейтін кадрларын нейрондық желі арқылы салады."
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Light"
+msgstr "Ашық"
+
+msgid "Sound"
+msgstr "Дыбыс"
+
+msgid "Title"
+msgstr "Атауы"
 
 msgid "Super Scale"
 msgstr "Ақылды үлкейту"
@@ -562,3 +762,1039 @@ msgstr "Тазарту"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Автоматты,Жеңіл,Жылдам,Ең жақсы"
+
+msgid "Glow"
+msgstr "Жарқырау"
+
+msgid "Flash"
+msgstr "Жарқыл"
+
+msgid "Prism"
+msgstr "Призма"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut жаңартылды"
+
+msgid "New Project"
+msgstr "Жаңа жоба"
+
+msgid "Projects"
+msgstr "Жобалар"
+
+msgid "The file is not there"
+msgstr "Файл орнында жоқ"
+
+msgid "No project with such a name"
+msgstr "Мұндай атаумен жоба жоқ"
+
+msgid "Welcome! What is your first film?"
+msgstr "Қош келдіңіз! Алғашқы фильміңіз қандай болады?"
+
+msgid "Wide"
+msgstr "Кең"
+
+msgid "Computer and TV"
+msgstr "Компьютер мен теледидар"
+
+msgid "Posts"
+msgstr "Жарияланымдар"
+
+msgid "Cinema"
+msgstr "Кино"
+
+msgid "Extra wide"
+msgstr "Өте кең"
+
+msgid "OSS with DMA access"
+msgstr "DMA қатынасы бар OSS"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Барлық жобалар"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Кірістіру"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Үстінен жазу"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Үстіне қою"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Соңына қосу"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Ойнату басының астында ауыстыратын клип жоқ"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Жаңа клип ауыстырылатын клиптен қысқа"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Клипті уақыт шкаласына қою мүмкін болмады"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Алдымен медиақордан клип таңдаңыз"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Бет: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Түйін қосу"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Түйінді өшіру немесе қосу"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Барлық түйінді өшіру немесе қосу"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Секундтағы кадр саны"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Бейне кодегі"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 бит"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Түс кеңістігі"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Дыбыс кодегі"
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 кГц"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Арналар"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Файл өлшемі"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Уақыт шкаласында"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Сақталған бумалар"
+
+msgid "Do Not Keep at Hand"
+msgstr "Қол астынан алып тастау"
+
+msgid "Add to Media Pool"
+msgstr "Медиақорға қосу"
+
+msgid "Keep Folder at Hand"
+msgstr "Буманы қол астында ұстау"
+
+msgid "No films, sounds or pictures here"
+msgstr "Мұнда фильм, дыбыс не сурет жоқ"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Жоғары"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Түс түйінін өзгерту"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Түс түйінін қосу"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Түс түйінін ауыстыру"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Барлық түс түйінін ысыру"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Терезе тек алға ойнайтын фильмде ғана ілесе алады"
+
+msgid "The film could not be read"
+msgstr "Фильмді оқу мүмкін болмады"
+
+msgid "What the window follows was lost"
+msgstr "Терезе ілескен нысанынан айырылып қалды"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Түс түзетуін қолдану"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Реңк бойынша реңк"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Реңк бойынша қанықтық"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Реңк бойынша жарықтық"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Жарықтық бойынша қанықтық"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Қанықтық бойынша қанықтық"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Түс алу"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Таңдауды көрсету"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Керісінше"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Реңк"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Қанықтық"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Жарықтық"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Биіктігі"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Жұмсақтық"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Қисықтар"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Түс таңдағыш"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Ақылды кадрлау"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Бетке ілесу"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Араластыру режимі"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Таза дауыс"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Шусыз"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Біркелкі қаттылық"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Ашық"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Динамика"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Компрессор"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Қатынас"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Шабуыл"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Өтемдік күшейту"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Шу қақпасы"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Шектегіш"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Қозғалыс"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Қарқын"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Қалыңдық"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Туралау"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Екінші түс"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Көлеңке"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Қабат"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Адамның артында"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Титр мәтіні"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Титрді өзгерту"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Кадр тек алға ойнайтын фильмде ғана бетке ілесе алады"
+
+msgid "Follow the face"
+msgstr "Кадр бетке ілессін"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Дыбысты өзгерту"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Беттер ізделуде: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Араластыру режимін өзгерту"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Қараңғылау"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Көбейту"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Түсті күйдіру"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Ағарту"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Түсті ашықтау"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Жұмсақ жарық"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Қатты жарық"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Айырма"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Шығарып тастау"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB парады"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Толқын пішіні"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Вектороскоп"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT файлы табылмады: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Өшіру"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Қосу"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "LUT алып тастау"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Бәрін ысыру"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Түйіндер"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Түсін түзету үшін ойнату басын клипке апарыңыз"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Дөңгелекті не қисықты жылжытыңыз: бірінші түйін өзі пайда болады"
+
+msgid "Remove Keyframe"
+msgstr "Негізгі кадрды жою"
+
+msgid "Add Keyframe"
+msgstr "Негізгі кадр қосу"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Артқа қарай бақылау"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Бақылауды тоқтату"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Алға қарай бақылау"
+
+msgid "First put a window on what is to be followed"
+msgstr "Алдымен ілесетін нысанға терезе қойыңыз"
+
+msgid "Remove All Keyframes"
+msgstr "Барлық негізгі кадрды жою"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Бақылауды тазалау"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Осы клиптің түсін қолдану"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Кино"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Жылы кеш"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Суық түн"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Оңған таспа"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Күміс"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Ақ-қара"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Раушан"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Орман"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Неон"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Ескі фото"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Таза тері"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Бұл түс кестесі емес: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "LUT файлдарын қосу"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Түс кестелері"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Осы кадрды түсімен бірге сақтау"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Қос шерту түсті қолданады"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Түсті қолдану"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Түйіндерге қосу"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Стоп-кадрды жою"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Стильдер"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Стоп-кадрлар"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr ".cube файлдарын осында тастаңыз не жоғарыдағы плюсті басыңыз"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Жоғарыдағы камера кадрды түсімен бірге сақтайды"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Титрлер"
+
+msgid "No face was found in the clip"
+msgstr "Клипте бірде-бір бет табылмады"
+
+msgid "%1 fps"
+msgstr "%1 кадр/с"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Көтерілу"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Кеңдік"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Сызық"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Тақташалар"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Неон"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Секіру"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Жартылар"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Глитч"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Жылтыр"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Жиек"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Толтыру"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Толқын"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Соққы"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Соңғы титрлер"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Шыны"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Титр қосу"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Титрлер"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Төменгі титрлер"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Ашық түсті"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Фильмнің соңы"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Сіздің титр"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Екінші жол"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Режиссер\nСіздің атыңыз\n\nМузыка\nСіздің атыңыз\n\nКөргеніңізге рақмет"
+
+msgid "Timeline View Options"
+msgstr "Уақыт шкаласының көрініс параметрлері"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Қию"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Ұстара"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Ауысу қосу"
+
+msgid "Jump to Start"
+msgstr "Басына өту"
+
+msgid "Play Reverse"
+msgstr "Кері ойнату"
+
+msgid "Jump to End"
+msgstr "Соңына өту"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Температура"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Реңк ығысуы"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Контраст"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Тірек нүктесі"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Орта бөлшектер"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Түсті күшейту"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Көлеңкелер"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Жарық аймақтар"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Жарықтық үлесі"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Ығысу"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Қисықтар, кілт, терезе"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Клиптер"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Галерея"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Клиптер"
+
+msgid "Audio Waveforms"
+msgstr "Дыбыс толқындары"
+
+msgid "Insert"
+msgstr "Кірістіру"
+
+msgid "Overwrite"
+msgstr "Үстінен жазу"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Дыбыс %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Бейне %1"
+
+msgid "Blend Mode"
+msgstr "Араластыру режимі"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Кадр астыңғы жолдарға қалай түсетіні. Инспекторда өзгертіледі."
+
+msgid "Bring Back Color"
+msgstr "Түсті қайтару"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Ақ-қара фильмді бояйды: нейрожелі тері, аспан, шөп пен ағаштың түсі қандай екенін біледі."
+
+msgid "Saturation"
+msgstr "Қанықтық"
+
+msgid "Steadiness"
+msgstr "Түс тұрақтылығы"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Тек белгілі қашықтықтан жақын тұрғанды қалдырады немесе қашықтық картасын көрсетеді."
+
+msgid "Only what is near,Map of distances"
+msgstr "Тек жақын тұрғандар,Қашықтық картасы"
+
+msgid "Result"
+msgstr "Нәтиже"
+
+msgid "Nearness"
+msgstr "Жақындық"
+
+msgid "Softness"
+msgstr "Жұмсақтық"
+
+msgid "Hide Faces"
+msgstr "Беттерді жасыру"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Беттерді тауып, қозғалған кезде жауып тұрады."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Бұлдырату,Мозаика,Қара"
+
+msgid "Cover"
+msgstr "Немен жабу"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Барлығы,Басты адамнан басқасы,Тек басты адам"
+
+msgid "Whose"
+msgstr "Кімнің беті"
+
+msgid "Color in Focus"
+msgstr "Фокустағы түс"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Тек фокустағы нәрсе түсі мен жарығын сақтайды."
+
+msgid "What stands at the point,A distance"
+msgstr "Нүктеде тұрған нысан,Қашықтық"
+
+msgid "Focus On"
+msgstr "Фокус нысаны"
+
+msgid "Point X"
+msgstr "X нүктесі"
+
+msgid "Point Y"
+msgstr "Y нүктесі"
+
+msgid "Depth in Focus"
+msgstr "Анықтық тереңдігі"
+
+msgid "Fog"
+msgstr "Тұман"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Кадрға тұман қосады: нәрсе неғұрлым алыс болса, соғұрлым аз көрінеді."
+
+msgid "Density"
+msgstr "Тығыздық"
+
+msgid "Clear Near the Camera"
+msgstr "Камера маңы таза"
+
+msgid "Color Node"
+msgstr "Түс түйіні"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Түс бетінің бір түйіні: дөңгелектер, қисықтар, түс таңдағыш және терезе. Сол бетте өзгертіледі."
+
+msgid "Grade"
+msgstr "Түс түзету"
+
+msgid "Lens Blur"
+msgstr "Объектив бұлдыры"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Қымбат объектив сияқты фокустан жақын не алыс нәрсені бұлдыратады. Қашықтықты нейрожелі табады."
+
+msgid "Light in the Dark"
+msgstr "Қараңғыдағы жарық"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Қараңғы фильмнің көлеңкелерін ашады. Аспан мен шамдар күйіп кетпейді, шу көбеймейді."
+
+msgid "Deep Black"
+msgstr "Қара түс тереңдігі"
+
+msgid "Against Noise"
+msgstr "Шуға қарсы"
+
+msgid "Person and Background"
+msgstr "Адам мен фон"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Адамдарды жасыл экрансыз фоннан бөліп алады. Фон жойылады, бұлдыратылады, боялады не ауыстырылады."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Жою,Ауыстыру,Түс,Тек фонды қалдыру"
+
+msgid "Blur of the Background"
+msgstr "Фонның бұлдырлығы"
+
+msgid "Light of the Background"
+msgstr "Фонның жарығы"
+
+msgid "Background without Color"
+msgstr "Түссіз фон"
+
+msgid "Hardness of the Edge"
+msgstr "Жиектің қаттылығы"
+
+msgid "Skin Retouch"
+msgstr "Теріні ретуштеу"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Бет терісін тегіс әрі біркелкі, көзді айқынырақ етеді. Шаш, ерін мен қас анық күйінде қалады."
+
+msgid "Pores"
+msgstr "Тері тесіктері"
+
+msgid "Even Tone"
+msgstr "Біркелкі реңк"
+
+msgid "Eyes"
+msgstr "Көз"
+
+msgid "Equalizer and Dynamics"
+msgstr "Эквалайзер және динамика"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Алты жолақты эквалайзер, қақпа, компрессор және шектегіш. Инспекторда өзгертіледі."
+
+msgid "Moving Title"
+msgstr "Қозғалмалы титр"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Келіп, қозғалып, кететін мәтін. Инспекторда өзгертіледі."
+
+msgid "Alone"
+msgstr "Бейнесіз"
+
+msgid "Clear Voice"
+msgstr "Таза дауыс"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Дауысты қалдырып, айналадағы шуды кетіреді: жел, көлік, желдеткіш, топ. Мұны нейрожелі жасайды, фильм ойнап тұрғанда да."
+
+msgid "Without Noise"
+msgstr "Шусыз"
+
+msgid "Even Loudness"
+msgstr "Біркелкі қаттылық"
+
+msgid "Burn Away"
+msgstr "Өртеніп өту"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Кадр өртеніп, келесісін көрсетеді."
+
+msgid "Size of the Pieces"
+msgstr "Бөліктердің ұсақтығы"
+
+msgid "Depth Reveal"
+msgstr "Тереңдік бойынша ашылу"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Келесі план ең алыс нәрседен ең жақынына қарай жарқыраған жиекпен келеді. Қашықтықты нейрожелі табады."
+
+msgid "A flash of a camera."
+msgstr "Фотоаппарат жарқылы."
+
+msgid "Rack Focus"
+msgstr "Фокусты көшіру"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Фокус объективтегідей бір планнан келесісіне көшіріледі. Қашықтықты нейрожелі табады."
+
+msgid "Light Leak"
+msgstr "Жарық өту"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Камераға жылы жарық түсіп, артында келесі планды қалдырады."
+
+msgid "Right,Left"
+msgstr "Оңға,Солға"
+
+msgid "Person Stays"
+msgstr "Адам қалады"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Алдымен адамның айналасындағы орын өзгереді; адам ең соңында кетеді. Адамдарды нейрожелі табады."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Түстер ажырап, келесі планда қайта тоғысады."
+
+msgid "Glitch"
+msgstr "Бөгеуіл"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Сигнал бұзылып, келесі планмен қайта оралады."
+
+msgid "Smooth Cut"
+msgstr "Бірқалыпты қию"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Ұқсас екі планды біріктіреді: нейрожелі олардың арасында не қозғалғанын тауып, қию болмағандай бірінен екіншісіне өткізеді."
+
+msgid "Soft start and end"
+msgstr "Жұмсақ бастау мен аяқтау"
+
+msgid "Large,Usual,Small"
+msgstr "Ірі,Әдеттегі,Ұсақ"
+
+msgid "Movements"
+msgstr "Қозғалыстар"
+
+msgid "Fly Through"
+msgstr "Кадр ішімен ұшу"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Камера кадр ішімен, жақын тұрғандардың жанынан өтіп, келесі планға ұшады. Қашықтықты нейрожелі табады."
+
+msgid "Spin"
+msgstr "Айналу"
+
+msgid "The camera turns over into the next shot."
+msgstr "Камера аударылып, келесі планға өтеді."
+
+msgid "Whip Pan"
+msgstr "Шұғыл панорама"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Камера шетке лақтырылып, келесі планға қонады."
+
+msgid "Right,Left,Up,Down"
+msgstr "Оңға,Солға,Жоғары,Төмен"
+
+msgid "Zoom Through"
+msgstr "Өтпелі зум"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Бір планнан келесісіне жылдам зум."
+
+msgid "In,Out"
+msgstr "Ішке,Сыртқа"

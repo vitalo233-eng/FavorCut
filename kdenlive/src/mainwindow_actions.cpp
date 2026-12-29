@@ -547,20 +547,8 @@ void MainWindow::setupActions()
     m_trimLabel->setMinimumWidth(m_trimLabel->fontMetrics().boundingRect(i18n("Multicam")).width() + 8);
     m_trimLabel->setToolTip(i18n("Active tool and editing mode"));
 
-    toolbar->addWidget(m_trimLabel);
-    toolbar->addSeparator();
-    toolbar->addAction(m_buttonMouseZoomOnPlayhead);
-    toolbar->addAction(m_buttonTimelineTags);
-    toolbar->addAction(m_buttonVideoThumbs);
-    toolbar->addAction(audioThumbsButtonAction);
-    toolbar->addAction(m_buttonShowMarkers);
-    toolbar->addAction(m_buttonHideClipOverlays);
-    toolbar->addAction(m_buttonSnap);
-    toolbar->addSeparator();
-    toolbar->addAction(m_buttonFitZoom);
-    toolbar->addAction(m_zoomOut);
-    toolbar->addWidget(m_zoomSlider);
-    toolbar->addAction(m_zoomIn);
+    m_trimLabel->hide(); // the strip above the timeline shows it
+    m_zoomSlider->hide(); // and the scale
 
     int small = style()->pixelMetric(QStyle::PM_SmallIconSize);
     statusBar()->setFixedHeight(50);

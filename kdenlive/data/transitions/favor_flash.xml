@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_way" id="favor_flash" type="videotransition">
+    <name>Flash</name>
+    <description>A flash of a camera.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="kind" min="9" max="9" default="9"/>
+    <parameter type="constant" name="amount" max="100" min="0" default="60" suffix="%">
+        <name>Strength</name>
+    </parameter>
+    <parameter type="fixedcolor" name="colour" default="0xffffffff">
+        <name>Color</name>
+    </parameter>
+</transition>

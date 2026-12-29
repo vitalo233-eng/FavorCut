@@ -97,7 +97,12 @@ int mlt_service_init(mlt_service self, void *child)
         mlt_events_init(&self->parent);
         mlt_events_register(&self->parent, "service-changed");
         mlt_events_register(&self->parent, "property-changed");
-        pthread_mutex_init(&((mlt_service_base *) self->local)->mutex, NULL);
+        // Recursive: who holds a tractor may still change its tracks and its field
+        pthread_mutexattr_t attr;
+        pthread_mutexattr_init(&attr);
+        pthread_mutexattr_settype(&attr, PTHREAD_MUTEX_RECURSIVE);
+        pthread_mutex_init(&((mlt_service_base *) self->local)->mutex, &attr);
+        pthread_mutexattr_destroy(&attr);
     }
 
     return error;

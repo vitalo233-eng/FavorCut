@@ -220,8 +220,6 @@ bool MonitorManager::activateMonitor(Kdenlive::MonitorId name, bool raiseMonitor
                 // Set guides list to show guides
                 m_clipMonitor->updateGuidesList();
                 if (pCore->window()->isVisible() && !clipMonitorVisible()) {
-                    pCore->displayMessage(i18n("Do you want to <a href=\"#clipmonitor\">show the clip monitor</a> to view timeline?"),
-                                          MessageType::InformationMessage);
                     m_activeMonitor = m_projectMonitor;
                     if (stopCurrent) {
                         m_switchMutex.unlock();
@@ -252,8 +250,6 @@ bool MonitorManager::activateMonitor(Kdenlive::MonitorId name, bool raiseMonitor
             }
             if (!quickSwitch) {
                 if (pCore->window()->isVisible() && !projectMonitorVisible()) {
-                    pCore->displayMessage(i18n("Do you want to <a href=\"#projectmonitor\">show the project monitor</a> to view timeline?"),
-                                          MessageType::InformationMessage);
                     m_activeMonitor = m_clipMonitor;
                     if (stopCurrent) {
                         m_switchMutex.unlock();

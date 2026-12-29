@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_way" id="favor_farfirst" type="videotransition">
+    <name>Depth Reveal</name>
+    <description>The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="kind" min="3" max="3" default="3"/>
+    <parameter type="constant" name="amount" max="100" min="0" default="60" suffix="%">
+        <name>Glow</name>
+    </parameter>
+    <parameter type="fixedcolor" name="colour" default="0xff9a3cff">
+        <name>Color</name>
+    </parameter>
+</transition>

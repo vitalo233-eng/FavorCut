@@ -30,7 +30,7 @@ namespace ClipCreator {
 */
 QString createColorClip(
     const QString &color, int duration, const QString &name, const QString &parentFolder, const std::shared_ptr<ProjectItemModel> &model,
-    const std::function<void(const QString &)> &readyCallBack = [](const QString &) {});
+    const std::function<void(const QString &)> &readyCallBack = [](const QString &) {}, bool select = true);
 
 /** @brief Create a title clip
    @param properties : title properties (xmldata, etc)

@@ -5,11 +5,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Made from Kdenlive"
-msgstr "ساخته‌شده بر پایهٔ Kdenlive"
-
 msgid "Favor Cut"
 msgstr "Favor Cut"
+
+msgid "Starting…"
+msgstr "در حال شروع…"
 
 msgid "Favor Cut crashed on last start."
 msgstr "Favor Cut در آخرین اجرا از کار افتاد."
@@ -17,74 +17,35 @@ msgstr "Favor Cut در آخرین اجرا از کار افتاد."
 msgid "Reset Configuration"
 msgstr "بازنشانی پیکربندی"
 
-msgid "Starting…"
-msgstr "در حال شروع…"
+msgid "What's New"
+msgstr "تازه‌ها"
 
 msgid "Start Normally"
 msgstr "اجرای عادی"
 
-msgid "What's New"
-msgstr "تازه‌ها"
-
 msgid "Continue"
 msgstr "ادامه"
+
+msgid "Made from Kdenlive"
+msgstr "ساخته‌شده بر پایهٔ Kdenlive"
 
 msgid "Open Project…"
 msgstr "باز کردن پروژه…"
 
-msgid "Open Recent"
-msgstr "باز کردن موارد اخیر"
+msgid "Show on Startup"
+msgstr "نمایش هنگام شروع"
 
-msgid "Clear History of Recent Projects"
-msgstr "پاک کردن تاریخچهٔ پروژه‌های اخیر"
+msgid "Search"
+msgstr "جستجو"
 
 msgid "Remove file from list"
 msgstr "حذف فایل از فهرست"
 
-msgid "New Project…"
-msgstr "پروژهٔ جدید…"
-
-msgid "New From Profile"
-msgstr "جدید از روی پروفایل"
-
-msgid "Clear History of Recent Profiles"
-msgstr "پاک کردن تاریخچهٔ پروفایل‌های اخیر"
-
-msgid "Remove profile from list"
-msgstr "حذف پروفایل از فهرست"
-
-msgid "Show on Startup"
-msgstr "نمایش هنگام شروع"
-
-msgid "Favor Cut crashed on last start. Reset config and restart?"
-msgstr "Favor Cut در آخرین اجرا از کار افتاد. پیکربندی بازنشانی و برنامه دوباره اجرا شود؟"
-
-msgid "Reset"
-msgstr "بازنشانی"
-
-msgid "Help us make Favor Cut even better"
-msgstr "کمک کنید Favor Cut را باز هم بهتر کنیم"
-
-msgid "Contribute…"
-msgstr "مشارکت…"
-
-msgid "Donate…"
-msgstr "کمک مالی…"
-
-msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>به راه‌اندازی سریع Favor Cut خوش آمدید</h3>"
-
-msgid "Always Use Dark Color Theme"
-msgstr "همیشه از پوستهٔ رنگی تیره استفاده شود"
-
-msgid "<b>Default Project Profile</b>"
-msgstr "<b>پروفایل پیش‌فرض پروژه</b>"
-
-msgid "Horizontal"
-msgstr "افقی"
-
 msgid "Vertical"
 msgstr "عمودی"
+
+msgid "Phone"
+msgstr "تلفن"
 
 msgid "Resolution"
 msgstr "وضوح تصویر"
@@ -92,23 +53,20 @@ msgstr "وضوح تصویر"
 msgid "Frame Rate"
 msgstr "نرخ فریم"
 
-msgid "Interlaced"
-msgstr "درهم‌تنیده"
-
-msgid "Video Tracks"
-msgstr "ترک‌های ویدیو"
-
-msgid "Audio Tracks"
-msgstr "ترک‌های صدا"
-
-msgid "This can always be changed later in the Settings."
-msgstr "این را بعداً همیشه می‌توان در تنظیمات تغییر داد."
-
-msgid "Check Online Documentation"
-msgstr "مشاهدهٔ مستندات برخط"
+msgid "All Settings…"
+msgstr "همهٔ تنظیمات…"
 
 msgid "Start Editing"
 msgstr "شروع تدوین"
+
+msgid "Favor Cut crashed on last start. Reset config and restart?"
+msgstr "Favor Cut در آخرین اجرا از کار افتاد. پیکربندی بازنشانی و برنامه دوباره اجرا شود؟"
+
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgid "Close"
+msgstr "بستن"
 
 msgctxt "settings"
 msgid "Hardware"
@@ -122,6 +80,16 @@ msgstr "خودکار"
 
 msgid "Default"
 msgstr "پیش‌فرض"
+
+msgid "Neural"
+msgstr "شبکهٔ عصبی"
+
+msgid "Utilities"
+msgstr "ابزارهای کاربردی"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "چیزی پیدا نشد"
 
 msgid "Play"
 msgstr "بازی"
@@ -199,9 +167,6 @@ msgstr "رمزگذار"
 msgid "What to Export"
 msgstr "چه چیزی برون‌بری شود"
 
-msgid "All Settings…"
-msgstr "همهٔ تنظیمات…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "این نوع فایل را نمی‌توان اینجا ساخت: رمزگذار لازم موجود نیست"
 
@@ -223,7 +188,88 @@ msgstr "متوسط"
 
 msgctxt "quality"
 msgid "Small File"
-msgstr "فایل کوچک"
+msgstr "فایل کم‌حجم"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "جایگزینی"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "وضوح تصویر"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "مدت‌زمان"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "فایل"
+
+msgid "Effects"
+msgstr "جلوه‌ها"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "پوشهٔ خانگی"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "ویدیوها"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "تصاویر"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "موسیقی"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "بارگیری‌ها"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "میز کار"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "دیسک‌ها"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "بازگشت"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "سفارشی"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "پهنا"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "افقی"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "عمودی"
+
+msgid "Rotation"
+msgstr "چرخش"
+
+msgid "Opacity"
+msgstr "ماتی"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "پنجره"
 
 msgctxt "settings"
 msgid "Processor"
@@ -288,14 +334,14 @@ msgstr "کارت مجزا · %1 گیگابایت حافظهٔ اختصاصی"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
-msgstr "یکپارچه با پردازنده"
+msgstr "مجتمع در پردازنده"
 
 msgid "%1 · takes neural effects, the graphics cards stay free"
 msgstr "%1 · جلوه‌های عصبی را بر عهده می‌گیرد و کارت‌های گرافیک آزاد می‌مانند"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "بزرگ‌نمایی هوشمند از 360p به 1440p: %1 فریم در ثانیه · %2٪ از کار را بر عهده می‌گیرد"
+msgstr "ابرمقیاس از 360p به 1440p: ‏%1 فریم در ثانیه · %2% از توان را می‌گیرد"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -408,12 +454,16 @@ msgctxt "inspector"
 msgid "Clean Up"
 msgstr "پاک‌سازی"
 
-msgid "Volume"
-msgstr "بلندی صدا"
-
 msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
+
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "م‌ث"
+
+msgid "Volume"
+msgstr "بلندی صدا"
 
 msgctxt "inspector"
 msgid "Pan"
@@ -421,6 +471,77 @@ msgstr "توازن صدا"
 
 msgid "Left / Right"
 msgstr "چپ / راست"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "اکولایزر"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "پیش‌تنظیم‌ها"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "صدا"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "گرم"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "تلفن"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "نسخه انتشار"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Font"
+msgstr "قلم"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "اندازه"
+
+msgctxt "align"
+msgid "Left"
+msgstr "چپ"
+
+msgctxt "align"
+msgid "Center"
+msgstr "مرکز"
+
+msgctxt "align"
+msgid "Right"
+msgstr "راست"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "رنگ"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "معمولی"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "صفحه"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "افزودن"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "رولی"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "دیگر"
 
 msgid "Select a clip to change it"
 msgstr "برای تغییر، یک کلیپ انتخاب کنید"
@@ -431,8 +552,29 @@ msgstr "ویدیو"
 msgid "Audio"
 msgstr "صدا"
 
-msgid "Effects"
-msgstr "جلوه‌ها"
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "هیستوگرام"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "تغییر نام…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "بازنشانی"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "حذف"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "پررنگ"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "نمایش در پوشه"
 
 msgctxt "page"
 msgid "Media"
@@ -459,6 +601,31 @@ msgstr "برون‌بری"
 
 msgid "Untitled"
 msgstr "بدون عنوان"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "بی‌صدا کردن"
+
+msgid "dB"
+msgstr "dB"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "نرم"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "تایپ"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Stop"
+msgstr "توقف"
+
+msgid "Pause"
+msgstr "توقف موقت"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -508,11 +675,11 @@ msgstr "انتخاب"
 
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "لغزاندن"
+msgstr "لغزاندن کلیپ"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
-msgstr "غلتاندن"
+msgstr "غلتاندن برش"
 
 msgid "Scopes"
 msgstr "اسکوپ‌ها"
@@ -539,14 +706,47 @@ msgstr "مبدأ"
 msgid "Save zone"
 msgstr "ذخیرهٔ ناحیه"
 
-msgid "Neural"
-msgstr "شبکهٔ عصبی"
+msgid "Minimize"
+msgstr "کوچک کردن"
+
+msgid "Unmute"
+msgstr "باصدا کردن"
+
+msgid "Mute"
+msgstr "بی‌صدا کردن"
+
+msgid "Show"
+msgstr "نمایش"
+
+msgid "Hide"
+msgstr "پنهان کردن"
+
+msgid "Strength"
+msgstr "شدت"
+
+msgid "Warmth"
+msgstr "گرمی"
+
+msgid "Size"
+msgstr "اندازه"
 
 msgid "Smooth Motion"
 msgstr "حرکت روان"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "فریم‌های جاافتادهٔ کلیپ کندشده یا کلیپی با نرخ فریم پایین را با شبکهٔ عصبی ترسیم می‌کند."
+
+msgid "Background"
+msgstr "پس‌زمینه"
+
+msgid "Light"
+msgstr "روشن"
+
+msgid "Sound"
+msgstr "صدا"
+
+msgid "Title"
+msgstr "عنوان"
 
 msgid "Super Scale"
 msgstr "بزرگ‌نمایی هوشمند"
@@ -562,3 +762,1039 @@ msgstr "پاک‌سازی"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "خودکار,سبک,سریع,بهترین"
+
+msgid "Glow"
+msgstr "درخشش"
+
+msgid "Flash"
+msgstr "فلاش"
+
+msgid "Prism"
+msgstr "منشور"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut به‌روز شد"
+
+msgid "New Project"
+msgstr "پروژهٔ جدید"
+
+msgid "Projects"
+msgstr "پروژه‌ها"
+
+msgid "The file is not there"
+msgstr "فایل سر جایش نیست"
+
+msgid "No project with such a name"
+msgstr "پروژه‌ای با چنین نامی نیست"
+
+msgid "Welcome! What is your first film?"
+msgstr "خوش آمدید! اولین فیلمتان چیست؟"
+
+msgid "Wide"
+msgstr "عریض"
+
+msgid "Computer and TV"
+msgstr "رایانه و تلویزیون"
+
+msgid "Posts"
+msgstr "پست‌ها"
+
+msgid "Cinema"
+msgstr "سینما"
+
+msgid "Extra wide"
+msgstr "بسیار عریض"
+
+msgid "OSS with DMA access"
+msgstr "OSS با دسترسی مستقیم به حافظه (DMA)"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "همهٔ پروژه‌ها"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "درج"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "بازنویسی"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "قرار دادن در بالا"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "افزودن به انتها"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "کلیپی زیر نشانگر پخش برای جایگزینی نیست"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "کلیپ جدید کوتاه‌تر از کلیپی است که باید جایگزین شود"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "کلیپ روی خط زمان قرار نگرفت"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "ابتدا کلیپی را در مخزن رسانه انتخاب کنید"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "صفحه: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "افزودن گره"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "خاموش یا روشن کردن گره"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "خاموش یا روشن کردن همهٔ گره‌ها"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "فریم در ثانیه"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "کدک ویدیو"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 بیت"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "فضای رنگی"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "کدک صدا"
+
+msgid "Mono"
+msgstr "مونو"
+
+msgid "Stereo"
+msgstr "استریو"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 کیلوهرتز"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "کانال‌ها"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "اندازهٔ فایل"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "روی خط زمان"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "پوشه‌های دم‌دست"
+
+msgid "Do Not Keep at Hand"
+msgstr "برداشتن از دم‌دست"
+
+msgid "Add to Media Pool"
+msgstr "افزودن به مخزن رسانه"
+
+msgid "Keep Folder at Hand"
+msgstr "نگه داشتن پوشه دم دست"
+
+msgid "No films, sounds or pictures here"
+msgstr "اینجا فیلم، صدا یا تصویری نیست"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "بالا"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "تغییر گرهٔ رنگ"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "افزودن گرهٔ رنگ"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "تعویض گرهٔ رنگ"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "بازنشانی همهٔ گره‌های رنگ"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "پنجره فقط در فیلمی که رو به جلو پخش می‌شود می‌تواند دنبال کند"
+
+msgid "The film could not be read"
+msgstr "فیلم خوانده نشد"
+
+msgid "What the window follows was lost"
+msgstr "پنجره آنچه را دنبال می‌کرد گم کرد"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "اعمال اصلاح رنگ"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "فام نسبت به فام"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "فام نسبت به اشباع"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "فام نسبت به درخشندگی"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "درخشندگی نسبت به اشباع"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "اشباع نسبت به اشباع"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "برداشتن رنگ"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "نمایش انتخاب"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "وارونه"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "فام"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "اشباع"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "درخشندگی"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "ارتفاع"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "نرمی"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "منحنی‌ها"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "گزینشگر رنگ"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "کادر هوشمند"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "دنبال کردن چهره"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "حالت ترکیب"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "صدای واضح"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "بدون نویز"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "بلندی یکنواخت"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "روشن"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "دینامیک"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "کمپرسور"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "نسبت"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "اتک"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "جبران بهره"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "گیت نویز"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "لیمیتر"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "حرکت"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "ضرباهنگ"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "ضخامت"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "تراز"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "رنگ دوم"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "سایه"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "لایه"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "پشت شخص"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "متن عنوان"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "تغییر عنوان"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "کادر فقط در فیلمی که رو به جلو پخش می‌شود می‌تواند چهره را دنبال کند"
+
+msgid "Follow the face"
+msgstr "کادر دنبال چهره"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "تغییر صدا"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "در حال جستجوی چهره‌ها: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "تغییر حالت ترکیب"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "تیره‌سازی"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "ضرب"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "سوزاندن رنگ"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "روشن‌سازی"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "روشن‌کردن رنگ"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "نور ملایم"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "نور شدید"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "تفاضل"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "استثنا"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB پاراد"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "شکل موج"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "وکتوراسکوپ"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "فایل LUT پیدا نشد: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "خاموش کردن"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "روشن کردن"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "برداشتن LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "بازنشانی همه"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "گره‌ها"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "برای اصلاح رنگ، نشانگر پخش را روی یک کلیپ ببرید"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "یک چرخ یا منحنی را حرکت دهید: اولین گره خودبه‌خود پیدا می‌شود"
+
+msgid "Remove Keyframe"
+msgstr "حذف فریم کلیدی"
+
+msgid "Add Keyframe"
+msgstr "افزودن فریم کلیدی"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "رهگیری به عقب"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "توقف رهگیری"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "رهگیری به جلو"
+
+msgid "First put a window on what is to be followed"
+msgstr "ابتدا روی آنچه باید دنبال شود پنجره‌ای بگذارید"
+
+msgid "Remove All Keyframes"
+msgstr "حذف همهٔ فریم‌های کلیدی"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "پاک کردن رهگیری"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "اعمال رنگ این کلیپ"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "سینما"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "غروب گرم"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "شب سرد"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "فیلم رنگ‌باخته"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "نقره‌ای"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "سیاه‌وسفید"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "گل سرخ"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "جنگل"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "نئون"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "عکس قدیمی"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "پوست صاف"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "این جدول رنگ نیست: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "افزودن فایل‌های LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "جدول‌های رنگ"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "نگه داشتن این تصویر و رنگ آن"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "دوبار کلیک رنگ را اعمال می‌کند"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "اعمال رنگ"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "افزودن به گره‌ها"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "حذف فریم ثابت"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "جلوه‌های ظاهری"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "فریم‌های ثابت"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "فایل‌های ‎.cube را اینجا رها کنید یا دکمهٔ به‌علاوهٔ بالا را بزنید"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "دوربین بالا تصویر را همراه با رنگ آن نگه می‌دارد"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "عنوان‌ها"
+
+msgid "No face was found in the clip"
+msgstr "در کلیپ هیچ چهره‌ای پیدا نشد"
+
+msgid "%1 fps"
+msgstr "%1 فریم/ثانیه"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "برخاستن"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "گستره"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "نوار"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "صفحه‌ها"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "نئون"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "جهنده"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "دو نیمه"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "گلیچ"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "درخشش"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "کادر"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "پر شدن"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "موج"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "ضربه"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "تیتراژ پایانی"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "شیشه"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "افزودن عنوان"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "عنوان‌ها"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "زیرنویس‌های معرفی"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "درخشان"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "پایان فیلم"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "عنوان شما"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "سطر دوم"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "کارگردان\nنام شما\n\nموسیقی\nنام شما\n\nاز تماشای شما سپاسگزاریم"
+
+msgid "Timeline View Options"
+msgstr "گزینه‌های نمای خط زمان"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "تریم"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "تیغ"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "افزودن ترنزیشن"
+
+msgid "Jump to Start"
+msgstr "پرش به ابتدا"
+
+msgid "Play Reverse"
+msgstr "پخش معکوس"
+
+msgid "Jump to End"
+msgstr "پرش به انتها"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "دمای رنگ"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "ته‌رنگ"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "کنتراست"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "نقطهٔ محور"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "وضوح جزئیات میانی"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "تقویت رنگ"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "سایه‌ها"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "روشنی‌ها"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "سهم درخشندگی"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "افست"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "منحنی‌ها، کلید، پنجره"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "کلیپ‌ها"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "گالری"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "کلیپ‌ها"
+
+msgid "Audio Waveforms"
+msgstr "شکل موج صدا"
+
+msgid "Insert"
+msgstr "درج"
+
+msgid "Overwrite"
+msgstr "بازنویسی"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "صدای %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "ویدیوی %1"
+
+msgid "Blend Mode"
+msgstr "حالت ترکیب"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "چگونگی قرار گرفتن تصویر روی تراک‌های زیرین. در بازرس تغییر داده می‌شود."
+
+msgid "Bring Back Color"
+msgstr "بازگرداندن رنگ"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "فیلم سیاه‌وسفید را رنگی می‌کند: شبکهٔ عصبی رنگ پوست، آسمان، چمن و چوب را می‌شناسد."
+
+msgid "Saturation"
+msgstr "اشباع"
+
+msgid "Steadiness"
+msgstr "پایداری رنگ"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "فقط آنچه از فاصله‌ای معین نزدیک‌تر است را نگه می‌دارد، یا نقشهٔ فاصله‌ها را نشان می‌دهد."
+
+msgid "Only what is near,Map of distances"
+msgstr "فقط نزدیک‌ها,نقشهٔ فاصله‌ها"
+
+msgid "Result"
+msgstr "نتیجه"
+
+msgid "Nearness"
+msgstr "نزدیکی"
+
+msgid "Softness"
+msgstr "نرمی"
+
+msgid "Hide Faces"
+msgstr "پنهان کردن چهره‌ها"
+
+msgid "Finds faces and covers them while they move."
+msgstr "چهره‌ها را می‌یابد و هنگام حرکت می‌پوشاند."
+
+msgid "Blur,Mosaic,Black"
+msgstr "تاری,موزاییک,سیاه"
+
+msgid "Cover"
+msgstr "پوشش با"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "همه,همه به‌جز چهرهٔ اصلی,فقط چهرهٔ اصلی"
+
+msgid "Whose"
+msgstr "چهرهٔ چه کسانی"
+
+msgid "Color in Focus"
+msgstr "رنگ در ناحیهٔ فوکوس"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "فقط آنچه در فوکوس است رنگ و نورش را نگه می‌دارد."
+
+msgid "What stands at the point,A distance"
+msgstr "آنچه در آن نقطه است,یک فاصلهٔ معین"
+
+msgid "Focus On"
+msgstr "فوکوس روی"
+
+msgid "Point X"
+msgstr "نقطهٔ X"
+
+msgid "Point Y"
+msgstr "نقطهٔ Y"
+
+msgid "Depth in Focus"
+msgstr "عمق میدان"
+
+msgid "Fog"
+msgstr "مه"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "در تصویر مه می‌اندازد: هرچه چیزی دورتر باشد کمتر دیده می‌شود."
+
+msgid "Density"
+msgstr "تراکم"
+
+msgid "Clear Near the Camera"
+msgstr "شفاف در نزدیکی دوربین"
+
+msgid "Color Node"
+msgstr "گرهٔ رنگ"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "یک گره از صفحهٔ رنگ: چرخ‌ها، منحنی‌ها، گزینشگر رنگ و پنجره. در همان صفحه تغییر داده می‌شود."
+
+msgid "Grade"
+msgstr "اصلاح رنگ"
+
+msgid "Lens Blur"
+msgstr "تاری لنز"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "آنچه نزدیک‌تر یا دورتر از فوکوس است را مانند یک لنز گران‌قیمت تار می‌کند. فاصله‌ها را شبکهٔ عصبی می‌یابد."
+
+msgid "Light in the Dark"
+msgstr "نور در تاریکی"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "سایه‌های فیلم تاریک را باز می‌کند. آسمان و چراغ‌ها نمی‌سوزند و نویز بیشتر نمی‌شود."
+
+msgid "Deep Black"
+msgstr "عمق سیاهی"
+
+msgid "Against Noise"
+msgstr "مقابله با نویز"
+
+msgid "Person and Background"
+msgstr "شخص و پس‌زمینه"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "آدم‌ها را بدون پردهٔ سبز از پس‌زمینه جدا می‌کند. پس‌زمینه حذف، تار، رنگی یا عوض می‌شود."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "حذف,تعویض,رنگ,فقط پس‌زمینه بماند"
+
+msgid "Blur of the Background"
+msgstr "تاری پس‌زمینه"
+
+msgid "Light of the Background"
+msgstr "روشنایی پس‌زمینه"
+
+msgid "Background without Color"
+msgstr "پس‌زمینهٔ بی‌رنگ"
+
+msgid "Hardness of the Edge"
+msgstr "تیزی لبه"
+
+msgid "Skin Retouch"
+msgstr "روتوش پوست"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "پوست چهره را صاف و یکدست و چشم‌ها را شفاف‌تر می‌کند. مو، لب و ابرو تیز می‌مانند."
+
+msgid "Pores"
+msgstr "منافذ"
+
+msgid "Even Tone"
+msgstr "یکدستی رنگ"
+
+msgid "Eyes"
+msgstr "چشم‌ها"
+
+msgid "Equalizer and Dynamics"
+msgstr "اکولایزر و دینامیک"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "اکولایزر شش‌بانده، گیت، کمپرسور و لیمیتر. در بازرس تغییر داده می‌شود."
+
+msgid "Moving Title"
+msgstr "عنوان متحرک"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "متنی که می‌آید، حرکت می‌کند و می‌رود. در بازرس تغییر داده می‌شود."
+
+msgid "Alone"
+msgstr "بدون تصویر"
+
+msgid "Clear Voice"
+msgstr "صدای واضح"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "صدای گفتار را نگه می‌دارد و سروصدای اطراف را می‌گیرد: باد، ترافیک، پنکه، جمعیت. این کار را شبکهٔ عصبی انجام می‌دهد، حتی هنگام پخش فیلم."
+
+msgid "Without Noise"
+msgstr "بدون نویز"
+
+msgid "Even Loudness"
+msgstr "بلندی یکنواخت"
+
+msgid "Burn Away"
+msgstr "سوختن"
+
+msgid "The picture burns away and shows the next one."
+msgstr "تصویر می‌سوزد و تصویر بعدی را نشان می‌دهد."
+
+msgid "Size of the Pieces"
+msgstr "ریزی تکه‌ها"
+
+msgid "Depth Reveal"
+msgstr "آشکارسازی بر پایهٔ عمق"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "نمای بعدی از دورترین چیز تا نزدیک‌ترین با لبه‌ای درخشان می‌آید. فاصله‌ها را شبکهٔ عصبی می‌یابد."
+
+msgid "A flash of a camera."
+msgstr "فلاش دوربین عکاسی."
+
+msgid "Rack Focus"
+msgstr "انتقال فوکوس"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "فوکوس مانند لنز از یک نما برداشته و به نمای بعدی برده می‌شود. فاصله‌ها را شبکهٔ عصبی می‌یابد."
+
+msgid "Light Leak"
+msgstr "نشت نور"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "نوری گرم به دوربین می‌افتد و نمای بعدی را بر جا می‌گذارد."
+
+msgid "Right,Left"
+msgstr "راست,چپ"
+
+msgid "Person Stays"
+msgstr "شخص می‌ماند"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "ابتدا مکان دور شخص عوض می‌شود و شخص آخر از همه می‌رود. آدم‌ها را شبکهٔ عصبی می‌یابد."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "رنگ‌ها از هم جدا می‌شوند و در نمای بعدی دوباره به هم می‌رسند."
+
+msgid "Glitch"
+msgstr "پارازیت"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "سیگنال از هم می‌پاشد و با نمای بعدی برمی‌گردد."
+
+msgid "Smooth Cut"
+msgstr "برش نرم"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "دو نمای مشابه را به هم وصل می‌کند: شبکهٔ عصبی آنچه بین آن‌ها جابه‌جا شده را می‌یابد و یکی را به دیگری می‌رساند، گویی برشی نبوده است."
+
+msgid "Soft start and end"
+msgstr "آغاز و پایان نرم"
+
+msgid "Large,Usual,Small"
+msgstr "بزرگ,معمولی,کوچک"
+
+msgid "Movements"
+msgstr "حرکت‌ها"
+
+msgid "Fly Through"
+msgstr "پرواز از میان تصویر"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "دوربین از میان تصویر و از کنار اشیای نزدیک به نمای بعدی پرواز می‌کند. فاصله‌ها را شبکهٔ عصبی می‌یابد."
+
+msgid "Spin"
+msgstr "چرخش"
+
+msgid "The camera turns over into the next shot."
+msgstr "دوربین می‌چرخد و به نمای بعدی می‌رسد."
+
+msgid "Whip Pan"
+msgstr "پن شلاقی"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "دوربین به کنار پرتاب می‌شود و در نمای بعدی فرود می‌آید."
+
+msgid "Right,Left,Up,Down"
+msgstr "راست,چپ,بالا,پایین"
+
+msgid "Zoom Through"
+msgstr "زوم عبوری"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "زومی سریع از یک نما به نمای بعدی."
+
+msgid "In,Out"
+msgstr "نزدیک‌تر,دورتر"

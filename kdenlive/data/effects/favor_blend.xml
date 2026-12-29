@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="qtblend_mode" id="favor_blend" type="video">
+    <name>Blend Mode</name>
+    <description>How the picture lies on the tracks below. It is changed in the Inspector.</description>
+    <author>FavorOS</author>
+    <parameter type="hidden" name="mode" default="0">
+        <name>Blend Mode</name>
+    </parameter>
+</effect>

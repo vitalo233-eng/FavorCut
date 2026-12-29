@@ -4,7 +4,9 @@
 */
 
 #include "favor/favortheme.h"
+#include "favor/start.h"
 #include "uiutils.h"
+#include "favor/favortheme.h"
 #include "kdenlivesettings.h"
 
 #include <KConfig>
@@ -79,6 +81,16 @@ QFont UiUtils::getFixedFont()
 QFont UiUtils::getSmallestReadableFont()
 {
     return Favor::smallFont();
+}
+
+QVariantMap UiUtils::theme() const
+{
+    return Favor::colours();
+}
+
+bool UiUtils::animations() const
+{
+    return Favor::tokens().animations;
 }
 
 qreal UiUtils::getBaseSizeMedium()

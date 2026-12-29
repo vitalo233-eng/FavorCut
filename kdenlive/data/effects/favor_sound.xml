@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_sound" id="favor_sound" type="audio">
+    <name>Equalizer and Dynamics</name>
+    <description>An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector.</description>
+    <author>FavorOS</author>
+    <parameter type="hidden" name="sound" default="">
+        <name>Sound</name>
+    </parameter>
+</effect>

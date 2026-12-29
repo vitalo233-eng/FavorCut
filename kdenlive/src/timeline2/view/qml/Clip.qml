@@ -117,6 +117,22 @@ Rectangle {
     readonly property bool hideDecorations: !K.KdenliveSettings.showClipOverlays || !visible || trimInMouseArea.drag.active || trimOutMouseArea.drag.active || fadeInMouseArea.drag.active || fadeOutMouseArea.drag.active
     width : Math.round(clipDuration * timeScale)
     opacity: clipDragInProgress ? 0.8 : 1.0
+    transform: Scale {
+        id: arrival
+        origin.x: 0
+        origin.y: clipRoot.height / 2
+    }
+    // A new clip opens on its track. One that is only drawn again after a move does not.
+    ParallelAnimation {
+        id: arrive
+        NumberAnimation { target: arrival; property: "yScale"; from: 0.55; to: 1; duration: 260; easing.type: Easing.OutBack }
+        NumberAnimation { target: container; property: "opacity"; from: 0; to: 1; duration: 200; easing.type: Easing.OutCubic }
+    }
+    Component.onCompleted: {
+        if (K.UiUtils.animations && !clipDragInProgress && clipRoot.visible) {
+            arrive.start()
+        }
+    }
 
     signal trimmingIn(var clip, real newDuration, bool shiftTrim, bool controlTrim)
     signal trimmedIn(var clip, bool shiftTrim, bool controlTrim)
@@ -536,7 +552,21 @@ Rectangle {
                 return clipRoot.borderColor
             }
             border.width: clipRoot.isGrabbed ? 8 : clipRoot.selected ? 2 : 1
-            radius: 4
+            radius: 5
+            Behavior on border.color { enabled: K.UiUtils.animations; ColorAnimation { duration: 130 } }
+            Rectangle {
+                // Light along the upper edge, and more of it on the clip under the pointer and on the chosen one
+                anchors.fill: parent
+                anchors.margins: 1
+                radius: 4
+                gradient: Gradient {
+                    GradientStop { position: 0.0; color: Qt.rgba(1, 1, 1, 0.20) }
+                    GradientStop { position: 0.12; color: Qt.rgba(1, 1, 1, 0.05) }
+                    GradientStop { position: 1.0; color: Qt.rgba(1, 1, 1, 0.0) }
+                }
+                opacity: clipRoot.selected ? 1 : mouseArea.containsMouse ? 0.8 : 0.35
+                Behavior on opacity { enabled: K.UiUtils.animations; NumberAnimation { duration: 140 } }
+            }
             Rectangle {
                 id: trimOut
                 anchors.right: itemBorder.right

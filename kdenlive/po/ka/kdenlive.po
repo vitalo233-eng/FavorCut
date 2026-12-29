@@ -11667,15 +11667,8 @@ msgid "If normal dimming does not look natural enough, try this one."
 msgstr ""
 "თუ ნორმალური დაბნელება საკმარისად ბუნებრივად არ გამოიყურება, სცადეთ ეს."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
-msgstr "თავიდან ჩართვა"
+msgstr "განულება"
 
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:73
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:145
@@ -21282,10 +21275,6 @@ msgstr "არხ"
 msgid "No audio"
 msgstr "ხმის გარეშე"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "დბ"
 
@@ -22904,8 +22893,6 @@ msgstr "მედიის დაკვრა"
 msgid "Unmute"
 msgstr "დადუმების გამორთვა"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
 msgstr "დადუმება"
 
@@ -26199,24 +26186,36 @@ msgstr "60 კადრი/წმ"
 msgid "Open Project…"
 msgstr "პროექტის გახსნა…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
 msgstr "ბოლოს გახსნილი ფაილების გახსნა"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "უახლოესი პროექტების ისტორიის გაწმენდა"
 
 msgid "Remove file from list"
 msgstr "ფაილის წაშლა სიიდან"
 
+#: src/dialogs/Splash.qml:477
+#, kde-format
 msgid "New Project…"
 msgstr "ახალი პროექტი…"
 
+#: src/dialogs/Splash.qml:505
+#, kde-format
 msgid "New From Profile"
 msgstr "ახალი პროფილიდან"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "უახლოესი პროფილების ისტორიის გაწმენდა"
 
+#: src/dialogs/Splash.qml:607
+#, kde-format
 msgid "Remove profile from list"
 msgstr "პროფილის წაშლა სიიდან"
 
@@ -26226,23 +26225,35 @@ msgstr "გაშვებისას ჩვენება"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut ბოლო გაშვებისას ავარიულად დასრულდა. გნებავთ ჩამოყაროთ კონფიგურაციის ფაილები და გადატვირთოთ პროგრამა?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "დაგვეხმარეთ, Favor Cut უკეთესი გავხადოთ"
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
-msgstr "მონაწილეობის მიღება…"
+msgstr "შემოწირულობა…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
 msgstr "შეწირვა…"
 
+#: src/dialogs/Splash.qml:824
+#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
 msgstr "<h3>მოგესალმებათ Favor Cut-ის სწრაფი მორგება</h3>"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "მუქი თემის გამოყენება ყოველთვის"
 
+#: src/dialogs/Splash.qml:842
+#, kde-format
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>პროექტის ნაგულისხმევი პროფილი</b>"
+msgstr "<b>ნაგულისხმევი პროექტის პროფილის</b>"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -26253,20 +26264,36 @@ msgstr "გარჩევადობა"
 msgid "Frame Rate"
 msgstr "კადრების სიხშირე"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "ხაზგამოტოვებით"
 
+#: src/dialogs/Splash.qml:1028
+#, kde-format
 msgid "Video Tracks"
 msgstr "ვიდეობილიკები"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
 msgstr "აუდიობილიკები"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "ამის შეცვლა მოგვიანებით პარამეტრებში ყოველთვის შეგიძლიათ."
+msgstr "ამისი შეცვლა გარეგნობის პარამეტრებში ყოველთვის შეგიძლიათ."
 
+#: src/dialogs/Splash.qml:1089
+#, kde-format
 msgid "Check Online Documentation"
-msgstr "ონლაინ-დოკუმენტაციის ნახვა"
+msgstr "ონლაინ-დოკუმენტაციის შემოწმება"
 
 msgid "Start Editing"
 msgstr "მონტაჟის დაწყება"
@@ -43062,9 +43089,26 @@ msgstr "%1სთ"
 msgid "Made from Kdenlive"
 msgstr "შექმნილია Kdenlive-ის საფუძველზე"
 
+msgid "Phone"
+msgstr "ტელეფონი"
+
+msgid "All Settings…"
+msgstr "ყველა პარამეტრი…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "აპარატურა"
+
+msgid "Neural"
+msgstr "ნეიროქსელი"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "ვერაფერი მოიძებნა"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "ყველა პროექტები"
 
 msgid "Show in Folder"
 msgstr "საქაღალდეში ჩვენება"
@@ -43124,9 +43168,6 @@ msgstr "ფაილის სახელი"
 msgid "What to Export"
 msgstr "რისი ექსპორტი"
 
-msgid "All Settings…"
-msgstr "ყველა პარამეტრი…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "ასეთი ფაილის შექმნა აქ შეუძლებელია: საჭირო კოდერი არ არის"
 
@@ -43148,7 +43189,131 @@ msgstr "საშუალო"
 
 msgctxt "quality"
 msgid "Small File"
-msgstr "მცირე ფაილი"
+msgstr "პატარა ფაილი"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "ჩასმა"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "თავზე გადაწერა"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "ჩანაცვლება"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "გარჩევადობა"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "ხანგრძლივობა"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "ფერის სივრცე"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 კჰც"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "არხები"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "ფაილის ზომა"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "ფაილი"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "საშინაო საქაღალდე"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "ვიდეოები"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "სურათები"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "მუსიკა"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "ჩამოტვირთვები"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "სამუშაო მაგიდა"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "დისკები"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "უკან"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "მაღლა"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "საკუთარი"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "ინვერსია"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "განულება"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "ტონი"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "გაჯერებულობა"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "სიგანე"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "სიმაღლე"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "ჰორიზონტალური"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "ვერტიკალური"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "სირბილე"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "მრუდები"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "ფანჯარა"
 
 msgctxt "settings"
 msgid "Processor"
@@ -43213,14 +43378,14 @@ msgstr "ცალკე ვიდეობარათი · საკუთა�
 
 msgctxt "graphics card"
 msgid "Built into the processor"
-msgstr "ჩაშენებულია პროცესორში"
+msgstr "პროცესორში ჩაშენებული"
 
 msgid "%1 · takes neural effects, the graphics cards stay free"
 msgstr "%1 · ნეიროეფექტებს თავის თავზე იღებს, ვიდეობარათები თავისუფალი რჩება"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "ჭკვიანი გადიდება 360p-დან 1440p-მდე: %1 კადრი წამში · იღებს სამუშაოს %2%-ს"
+msgstr "Super Scale 360p-დან 1440p-ზე: %1 კადრი წამში · იკავებს სამუშაოს %2%-ს"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -43292,6 +43457,10 @@ msgid "Opacity"
 msgstr "გაუმჭვირვალობა"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "შერევის რეჟიმი"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "უკუღმა დაკვრა"
 
@@ -43322,6 +43491,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "დბ"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "მწმ"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "ხმის ბალანსი"
@@ -43329,8 +43502,152 @@ msgstr "ხმის ბალანსი"
 msgid "Left / Right"
 msgstr "მარცხნივ / მარჯვნივ"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "ეკვალაიზერი"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "პრესეტები"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "ხმა"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "თბილი"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "ტელეფონი"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "თანაფარდობა"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "შეტევა"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "გამოშვება"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "შემზღუდველი"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "სათაური"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "წონა"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "ზომა"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "სწორება"
+
+msgctxt "align"
+msgid "Left"
+msgstr "მარცხნივ"
+
+msgctxt "align"
+msgid "Center"
+msgstr "ცენტრი"
+
+msgctxt "align"
+msgid "Right"
+msgstr "მარჯვნივ"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "ფერი"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "ჩრდილი"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "შრე"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "ჩვეულებრივი"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "გამუქება"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "გამრავლება"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "გაღიავება"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "ეკრანი"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "დამატება"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "გადაფარვა"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "სხვაობა"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "სხვა"
+
 msgid "Select a clip to change it"
 msgstr "შესაცვლელად აირჩიეთ კლიპი"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "ტალღოვანი"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "ვექტოროსკოპი"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "ჰისტოგრამა"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "გადარქმევა…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "განულება"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "წაშლა"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "ხასხასა"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "საქაღალდეში ჩვენება"
 
 msgctxt "page"
 msgid "Media"
@@ -43349,6 +43666,42 @@ msgstr "ინსპექტორი"
 msgid "Export"
 msgstr "ექსპორტი"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "მარჯ"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "შ"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "დადუმება"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "რბილი"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "აკრეფა"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "საზღვარი"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "სათაური"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "გადასვლის დამატება"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "კონტრასტი"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "ჩრდილები"
@@ -43360,6 +43713,10 @@ msgstr "გამა"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "გაძლიერება"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "წანაცვლება"
 
 msgctxt "page"
 msgid "Edit"
@@ -43375,9 +43732,17 @@ msgstr "FavorOS-ის ვიდეორედაქტორი, შექმ�
 msgid "Color Wheels"
 msgstr "ფერის წრეები"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "კლიპები"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "კლიპები"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "გასრიალება"
+msgstr "სრიალი"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -43392,14 +43757,17 @@ msgstr "გასრიალების ხელსაწყო"
 msgid "Save zone"
 msgstr "ზონის შენახვა"
 
-msgid "Neural"
-msgstr "ნეიროქსელი"
+msgid "Warmth"
+msgstr "სითბო"
 
 msgid "Smooth Motion"
 msgstr "მდორე მოძრაობა"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "შენელებული ან დაბალი კადრების სიხშირის მქონე კლიპის ნაკლულ კადრებს ნეირონული ქსელით ხატავს."
+
+msgid "Light"
+msgstr "ღია"
 
 msgid "Super Scale"
 msgstr "ჭკვიანი გადიდება"
@@ -43412,3 +43780,888 @@ msgstr "დეტალურობა"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "ავტომატური,მსუბუქი,სწრაფი,საუკეთესო"
+
+msgid "Glow"
+msgstr "ნათება"
+
+msgid "Flash"
+msgstr "ციმციმა"
+
+msgid "Prism"
+msgstr "პრიზმა"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut განახლდა"
+
+msgid "New Project"
+msgstr "ახალი პროექტი"
+
+msgid "Projects"
+msgstr "პროექტები"
+
+msgid "The file is not there"
+msgstr "ფაილი ადგილზე არ არის"
+
+msgid "No project with such a name"
+msgstr "ასეთი სახელის პროექტი არ არის"
+
+msgid "Welcome! What is your first film?"
+msgstr "მოგესალმებით! რომელი იქნება თქვენი პირველი ფილმი?"
+
+msgid "Wide"
+msgstr "ფართო"
+
+msgid "Computer and TV"
+msgstr "კომპიუტერი და ტელევიზორი"
+
+msgid "Posts"
+msgstr "პოსტები"
+
+msgid "Cinema"
+msgstr "კინო"
+
+msgid "Extra wide"
+msgstr "ზეფართო"
+
+msgid "OSS with DMA access"
+msgstr "OSS DMA წვდომით"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "ზემოდან მოთავსება"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "ბოლოში დამატება"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "დაკვრის მაჩვენებლის ქვეშ ჩასანაცვლებელი კლიპი არ არის"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "ახალი კლიპი ჩასანაცვლებელზე მოკლეა"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "კლიპი თაიმლაინზე ვერ მოთავსდა"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "ჯერ აირჩიეთ კლიპი მედიათეკაში"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "გვერდი: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "კვანძის დამატება"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "კვანძის გამორთვა ან ჩართვა"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "ყველა კვანძის გამორთვა ან ჩართვა"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "კადრი წამში"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "ვიდეო კოდეკი"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 ბიტი"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "აუდიო კოდეკი"
+
+msgid "Mono"
+msgstr "მონო"
+
+msgid "Stereo"
+msgstr "სტერეო"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "თაიმლაინზე"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "შენახული საქაღალდეები"
+
+msgid "Do Not Keep at Hand"
+msgstr "ხელთ აღარ იყოს"
+
+msgid "Add to Media Pool"
+msgstr "მედიათეკაში დამატება"
+
+msgid "Keep Folder at Hand"
+msgstr "საქაღალდის ხელთ შენახვა"
+
+msgid "No films, sounds or pictures here"
+msgstr "აქ ფილმები, ხმები და სურათები არ არის"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "ფერის კვანძის შეცვლა"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "ფერის კვანძის დამატება"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "ფერის კვანძის გადართვა"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "ფერის ყველა კვანძის ჩამოყრა"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "თვალის დევნება მხოლოდ წინ მიმავალი ფილმის ფანჯარას შეუძლია"
+
+msgid "The film could not be read"
+msgstr "ფილმი ვერ წაიკითხა"
+
+msgid "What the window follows was lost"
+msgstr "ფანჯარამ დაკარგა ის, რასაც მიჰყვებოდა"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "ფერის კორექციის გამოყენება"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "ტონი ტონის მიხედვით"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "გაჯერება ტონის მიხედვით"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "სიკაშკაშე ტონის მიხედვით"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "გაჯერება სიკაშკაშის მიხედვით"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "გაჯერება გაჯერების მიხედვით"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "ფერის აღება"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "შერჩეულის ჩვენება"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "სიკაშკაშე"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "ფერის შემრჩევი"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "ჭკვიანი კადრირება"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "სახეზე თვალის დევნება"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "სუფთა ხმა"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "ხმაურის გარეშე"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "თანაბარი ხმის სიმაღლე"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "ნათელი"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "დინამიკა"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "კომპრესორი"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "გაძლიერება"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "ხმაურის ზღურბლი"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "მოძრაობა"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "ტემპი"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "მეორე ფერი"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "ადამიანის უკან"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "ტიტრის ტექსტი"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "ტიტრის შეცვლა"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "სახეზე თვალის დევნება მხოლოდ წინ მიმავალი ფილმის კადრს შეუძლია"
+
+msgid "Follow the face"
+msgstr "კადრი სახეს მიჰყვეს"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "ხმის შეცვლა"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "სახეების ძებნა: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "შერევის რეჟიმის შეცვლა"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "ფერის ამოწვა"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "ფერის გაღიავება"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "რბილი სინათლე"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "ხისტი სინათლე"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "გამორიცხვა"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB აღლუმი"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT ფაილი ვერ მოიძებნა: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "გამორთვა"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "ჩართვა"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "LUT-ის მოხსნა"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "ყველაფრის ჩამოყრა"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "კვანძები"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "ფერის კორექციისთვის მიიტანეთ დაკვრის მაჩვენებელი კლიპზე"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "გადაადგილეთ ბორბალი ან მრუდი: პირველი კვანძი თავისით გაჩნდება"
+
+msgid "Remove Keyframe"
+msgstr "საკვანძო კადრის წაშლა"
+
+msgid "Add Keyframe"
+msgstr "საკვანძო კადრის დამატება"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "უკან თვალის დევნება"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "თვალის დევნების შეჩერება"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "წინ თვალის დევნება"
+
+msgid "First put a window on what is to be followed"
+msgstr "ჯერ ფანჯარა მოათავსეთ იმაზე, რასაც თვალი უნდა ადევნოს"
+
+msgid "Remove All Keyframes"
+msgstr "ყველა საკვანძო კადრის წაშლა"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "თვალის დევნების გასუფთავება"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "ამ კლიპის ფერის გამოყენება"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "კინო"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "თბილი საღამო"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "ცივი ღამე"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "გახუნებული ფირი"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "ვერცხლი"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "შავ-თეთრი"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "ვარდი"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "ტყე"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "ნეონი"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "ძველი ფოტო"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "სუფთა კანი"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "ეს ფერის ცხრილი არ არის: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "LUT ფაილების დამატება"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "ფერის ცხრილები"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "ამ კადრისა და მისი ფერის შენახვა"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "ორმაგი დაწკაპუნება იყენებს ფერს"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "ფერის გამოყენება"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "კვანძებზე დამატება"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "კადრის წაშლა"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "სტილები"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "შენახული კადრები"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "ჩააგდეთ აქ .cube ფაილები ან დააჭირეთ ზემოთ პლუსს"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "ზემოთ არსებული კამერა კადრს მის ფერთან ერთად ინახავს"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "ტიტრები"
+
+msgid "No face was found in the clip"
+msgstr "კლიპში სახე ვერ მოიძებნა"
+
+msgid "%1 fps"
+msgstr "%1 კ/წმ"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "ამოსვლა"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "სივრცე"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "ხაზი"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "ფირფიტები"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "ნეონი"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "ხტუნვა"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "ნახევრები"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "გლიჩი"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "ბზინვარება"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "შევსება"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "ტალღა"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "დარტყმა"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "დასკვნითი ტიტრები"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "მინა"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "ტიტრის დამატება"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "მოძრავი ტიტრები"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "ქვედა ტიტრები"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "კაშკაშა"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "ფილმის დასასრული"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "თქვენი სათაური"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "მეორე სტრიქონი"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "რეჟისორი\nთქვენი სახელი\n\nმუსიკა\nთქვენი სახელი\n\nმადლობა ყურებისთვის"
+
+msgid "Timeline View Options"
+msgstr "თაიმლაინის ხედის პარამეტრები"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "შემოჭრა"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "საჭრელი პირი"
+
+msgid "Jump to Start"
+msgstr "დასაწყისში გადასვლა"
+
+msgid "Play Reverse"
+msgstr "უკუღმა დაკვრა"
+
+msgid "Jump to End"
+msgstr "ბოლოში გადასვლა"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "ტემპერატურა"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "ელფერი"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "საყრდენი წერტილი"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "საშუალო დეტალები"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "ფერის გაძლიერება"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "ჩრდილები"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "ნათელი ადგილები"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "სიკაშკაშის წილი"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "მრუდები, შერჩევა, ფანჯარა"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "გალერეა"
+
+msgid "Audio Waveforms"
+msgstr "ხმის ტალღები"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "აუდიო %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "ვიდეო %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "როგორ ედება გამოსახულება ქვემოთა ტრეკებს. იცვლება ინსპექტორში."
+
+msgid "Bring Back Color"
+msgstr "ფერის დაბრუნება"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "აფერადებს შავ-თეთრ ფილმს: ნეირონულმა ქსელმა იცის, რა ფერისაა კანი, ცა, ბალახი და ხე."
+
+msgid "Steadiness"
+msgstr "ფერის მდგრადობა"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "ტოვებს მხოლოდ იმას, რაც მითითებულ მანძილზე ახლოსაა, ან აჩვენებს მანძილების რუკას."
+
+msgid "Only what is near,Map of distances"
+msgstr "მხოლოდ ახლოს მყოფი,მანძილების რუკა"
+
+msgid "Result"
+msgstr "შედეგი"
+
+msgid "Nearness"
+msgstr "სიახლოვე"
+
+msgid "Hide Faces"
+msgstr "სახეების დამალვა"
+
+msgid "Finds faces and covers them while they move."
+msgstr "პოულობს სახეებს და ფარავს მათ მოძრაობისას."
+
+msgid "Blur,Mosaic,Black"
+msgstr "გაბუნდოვნება,მოზაიკა,შავი"
+
+msgid "Cover"
+msgstr "რით დაიფაროს"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "ყველა,ყველა მთავარის გარდა,მხოლოდ მთავარი"
+
+msgid "Whose"
+msgstr "ვისი სახეები"
+
+msgid "Color in Focus"
+msgstr "ფერი ფოკუსში"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "ფერსა და სინათლეს მხოლოდ ფოკუსში მყოფი ინარჩუნებს."
+
+msgid "What stands at the point,A distance"
+msgstr "რაც წერტილში დგას,მანძილი"
+
+msgid "Focus On"
+msgstr "ფოკუსი რაზე"
+
+msgid "Point X"
+msgstr "წერტილი X"
+
+msgid "Point Y"
+msgstr "წერტილი Y"
+
+msgid "Depth in Focus"
+msgstr "სიმკვეთრის სიღრმე"
+
+msgid "Fog"
+msgstr "ნისლი"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "კადრში ნისლს ამატებს: რაც უფრო შორსაა საგანი, მით უფრო ნაკლებად ჩანს."
+
+msgid "Density"
+msgstr "სიმკვრივე"
+
+msgid "Clear Near the Camera"
+msgstr "კამერასთან სუფთაა"
+
+msgid "Color Node"
+msgstr "ფერის კვანძი"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "„ფერის“ გვერდის ერთი კვანძი: ბორბლები, მრუდები, ფერის შემრჩევი და ფანჯარა. იცვლება იმ გვერდზე."
+
+msgid "Grade"
+msgstr "ფერის კორექცია"
+
+msgid "Lens Blur"
+msgstr "ობიექტივის გაბუნდოვნება"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "აბუნდოვნებს ყველაფერს, რაც ფოკუსზე ახლოს ან შორსაა, როგორც ძვირი ობიექტივი. მანძილებს ნეირონული ქსელი ადგენს."
+
+msgid "Light in the Dark"
+msgstr "სინათლე სიბნელეში"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "ხსნის ბნელი ფილმის ჩრდილებს. ცა და ნათურები არ იწვება, ხმაური კი არ იზრდება."
+
+msgid "Deep Black"
+msgstr "ღრმა შავი"
+
+msgid "Against Noise"
+msgstr "ხმაურის წინააღმდეგ"
+
+msgid "Person and Background"
+msgstr "ადამიანი და ფონი"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "ამოჭრის ადამიანებს ფონიდან მწვანე ეკრანის გარეშე. ფონი ქრება, ბუნდოვანდება, იღებს ფერს ან იცვლება."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "მოცილება,შეცვლა,ფერი,მხოლოდ ფონის დატოვება"
+
+msgid "Blur of the Background"
+msgstr "ფონის გაბუნდოვნება"
+
+msgid "Light of the Background"
+msgstr "ფონის სიკაშკაშე"
+
+msgid "Background without Color"
+msgstr "ფონი ფერის გარეშე"
+
+msgid "Hardness of the Edge"
+msgstr "კიდის სიხისტე"
+
+msgid "Skin Retouch"
+msgstr "კანის რეტუში"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "სახის კანს გლუვს და თანაბარს ხდის, თვალებს კი უფრო ნათელს. თმა, ტუჩები და წარბები მკვეთრი რჩება."
+
+msgid "Pores"
+msgstr "ფორები"
+
+msgid "Even Tone"
+msgstr "თანაბარი ტონი"
+
+msgid "Eyes"
+msgstr "თვალები"
+
+msgid "Equalizer and Dynamics"
+msgstr "ეკვალაიზერი და დინამიკა"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "ექვსზოლიანი ეკვალაიზერი, ხმაურის ზღურბლი, კომპრესორი და ლიმიტერი. იცვლება ინსპექტორში."
+
+msgid "Moving Title"
+msgstr "მოძრავი ტიტრი"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "ტექსტი, რომელიც ჩნდება, მოძრაობს და ქრება. იცვლება ინსპექტორში."
+
+msgid "Alone"
+msgstr "გამოსახულების გარეშე"
+
+msgid "Clear Voice"
+msgstr "სუფთა ხმა"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "ტოვებს საუბრის ხმას და აშორებს გარშემო ხმაურს: ქარს, მანქანებს, ვენტილატორს, ბრბოს. ამას ნეირონული ქსელი აკეთებს, დაკვრის დროსაც."
+
+msgid "Without Noise"
+msgstr "ხმაურის გარეშე"
+
+msgid "Even Loudness"
+msgstr "თანაბარი ხმის სიმაღლე"
+
+msgid "Burn Away"
+msgstr "გადაწვა"
+
+msgid "The picture burns away and shows the next one."
+msgstr "გამოსახულება იწვის და მის ქვეშ შემდეგი ჩნდება."
+
+msgid "Size of the Pieces"
+msgstr "ნატეხების ზომა"
+
+msgid "Depth Reveal"
+msgstr "სიღრმით გამოჩენა"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "შემდეგი კადრი ყველაზე შორეული საგნიდან ყველაზე ახლომდე ჩნდება, მანათობელი კიდით. მანძილებს ნეირონული ქსელი ადგენს."
+
+msgid "A flash of a camera."
+msgstr "ფოტოაპარატის განათება."
+
+msgid "Rack Focus"
+msgstr "ფოკუსის გადატანა"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "ფოკუსი ერთი კადრიდან გადადის შემდეგზე, როგორც ობიექტივში. მანძილებს ნეირონული ქსელი ადგენს."
+
+msgid "Light Leak"
+msgstr "სინათლის გაჟონვა"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "თბილი სინათლე იღვრება კამერაში და თავის შემდეგ შემდეგ კადრს ტოვებს."
+
+msgid "Right,Left"
+msgstr "მარჯვნივ,მარცხნივ"
+
+msgid "Person Stays"
+msgstr "ადამიანი რჩება"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "ჯერ ადამიანის გარშემო ადგილი იცვლება, ადამიანი კი ბოლოს ქრება. ადამიანებს ნეირონული ქსელი პოულობს."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "ფერები იშლება და შემდეგ კადრში ისევ ერთდება."
+
+msgid "Glitch"
+msgstr "ხარვეზები"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "სიგნალი ირღვევა და უკვე შემდეგი კადრით ბრუნდება."
+
+msgid "Smooth Cut"
+msgstr "გლუვი გადაბმა"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "აერთებს ორ მსგავს კადრს: ნეირონული ქსელი პოულობს, რა გადაადგილდა მათ შორის, და ერთი მეორეში გადაჰყავს, თითქოს გადაბმა არც ყოფილა."
+
+msgid "Soft start and end"
+msgstr "რბილი დასაწყისი და დასასრული"
+
+msgid "Large,Usual,Small"
+msgstr "დიდი,ჩვეულებრივი,პატარა"
+
+msgid "Movements"
+msgstr "მოძრაობები"
+
+msgid "Fly Through"
+msgstr "გაფრენა კადრში"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "კამერა კადრში გაფრინდება ახლო საგნების გვერდით შემდეგ კადრში. მანძილებს ნეირონული ქსელი ადგენს."
+
+msgid "Spin"
+msgstr "ტრიალი"
+
+msgid "The camera turns over into the next shot."
+msgstr "კამერა გადატრიალდება შემდეგ კადრში."
+
+msgid "Whip Pan"
+msgstr "კამერის სწრაფი მოქნევა"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "კამერა მკვეთრად გადაიხრება გვერდზე და უკვე შემდეგ კადრში ჩერდება."
+
+msgid "Right,Left,Up,Down"
+msgstr "მარჯვნივ,მარცხნივ,ზემოთ,ქვემოთ"
+
+msgid "Zoom Through"
+msgstr "გავლა ზუმით"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "სწრაფი ზუმი ერთი კადრიდან შემდეგში."
+
+msgid "In,Out"
+msgstr "შიგნით,გარეთ"

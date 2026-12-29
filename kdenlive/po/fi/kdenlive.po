@@ -1526,23 +1526,8 @@ msgstr ""
 msgid "Apply Contrast Adaptive Sharpen filter to video stream."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_cas.xml:8
-#: data/effects/avfilter/avfilter_crossfeed.xml:10
-#: data/effects/avfilter/avfilter_fspp.xml:15
-#: data/effects/avfilter/avfilter_gradfun.xml:11
-#: data/effects/avfilter/avfilter_histeq.xml:8
-#: data/effects/avfilter/avfilter_huesaturation.xml:26
-#: data/effects/avfilter/avfilter_noise.xml:11
-#: data/effects/avfilter/avfilter_noise.xml:39
-#: data/effects/avfilter/avfilter_noise.xml:53
-#: data/effects/avfilter/avfilter_noise.xml:67
-#: data/effects/avfilter/avfilter_normalize.xml:24
-#: data/effects/frei0r/frei0r_normaliz0r.xml:24
-#: data/effects/frei0r/frei0r_squigglevision.xml:8
-#, fuzzy, kde-format
-#| msgid "Stretch"
 msgid "Strength"
-msgstr "Venytä"
+msgstr "Voimakkuus"
 
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
@@ -2093,19 +2078,6 @@ msgstr "Korosta piikit"
 msgid "Blue highlight spot"
 msgstr "Sininen korostuspiste"
 
-#: data/effects/avfilter/avfilter_colorcorrect.xml:20
-#: data/effects/avfilter/avfilter_colorize.xml:11
-#: data/effects/avfilter/avfilter_colortemperature.xml:14
-#: data/effects/avfilter/avfilter_eq.xml:14
-#: data/effects/avfilter/avfilter_hsvhold.xml:13
-#: data/effects/avfilter/avfilter_hsvkey.xml:13
-#: data/effects/frei0r/frei0r_colorize.xml:12
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:49
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:121
-#: data/effects/frei0r/frei0r_saturat0r.xml:8
-#: data/transitions/frei0r/frei0r_saturation.xml:4
-#, fuzzy, kde-format
-#| msgid "Saturation"
 msgid "Saturation"
 msgstr "Kylläisyys"
 
@@ -10056,12 +10028,8 @@ msgstr "Päätä voimakkuuteen"
 msgid "Offset"
 msgstr "Siirtymä"
 
-#: data/effects/frei0r/frei0r_cairogradient.xml:39
-#: data/effects/frei0r/frei0r_softglow.xml:9
-#, fuzzy, kde-format
-#| msgid "Title module"
 msgid "Blend Mode"
-msgstr "Tekstimoduuli"
+msgstr "Sekoitustila"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:40
 #: data/transitions/frei0r/frei0r_cairoaffineblend.xml:26
@@ -12299,13 +12267,6 @@ msgid "If normal dimming does not look natural enough, try this one."
 msgstr ""
 "Ellei tavallinen himmennys näytä tarpeeksi luonnolliselta, kokeile tätä."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "Nollaa"
 
@@ -20126,11 +20087,8 @@ msgstr "Muuntaminen, vääristäminen ja katselukulma"
 msgid "Grain and Noise"
 msgstr "Rakeisuus ja kohina"
 
-#: data/kdenliveeffectscategory.rc:22
-#, fuzzy, kde-format
-#| msgid "Utility"
 msgid "Utilities"
-msgstr "Apuohjelma"
+msgstr "Apuohjelmat"
 
 #: data/kdenliveeffectscategory.rc:26
 #, kde-format
@@ -22375,10 +22333,6 @@ msgstr "C"
 msgid "No audio"
 msgstr "Nauhoita ääntä"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -22430,9 +22384,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "V"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -24022,10 +23973,8 @@ msgstr "Toista media"
 msgid "Unmute"
 msgstr "Poista vaimennus"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "Vaimenna"
+msgstr "Mykistä"
 
 #: src/bin/previewpanel.cpp:72
 #, kde-format
@@ -27359,24 +27308,36 @@ msgstr "60 fps"
 msgid "Open Project…"
 msgstr "Avaa projekti…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
 msgstr "Avaa viimeaikainen"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "Tyhjennä viimeaikaisten projektien historia"
 
 msgid "Remove file from list"
 msgstr "Poista tiedosto luettelosta"
 
+#: src/dialogs/Splash.qml:477
+#, kde-format
 msgid "New Project…"
 msgstr "Uusi projekti…"
 
+#: src/dialogs/Splash.qml:505
+#, kde-format
 msgid "New From Profile"
 msgstr "Uusi profiilista"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "Tyhjennä viimeaikaisten profiilien historia"
 
+#: src/dialogs/Splash.qml:607
+#, kde-format
 msgid "Remove profile from list"
 msgstr "Poista profiili luettelosta"
 
@@ -27386,21 +27347,34 @@ msgstr "Näytä käynnistettäessä"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Viime käynnistyskerralla Favor Cut kaatui. Palautetaanko asetukset ja käynnistetään uudelleen?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr "Auta meitä tekemään Favor Cutista vielä parempi"
+msgstr "Auta meitä tekemään Kdenlivesta parempi"
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
 msgstr "Avusta…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
 msgstr "Lahjoita…"
 
+#: src/dialogs/Splash.qml:824
+#, fuzzy, kde-format
+#| msgid "<b>Welcome to Kdenlive Quick Setup</b>"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Tervetuloa Favor Cutin pika-asetukseen</h3>"
+msgstr "<b>Tervetuloa Kdenliven pika-asetukseen</b>"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Käytä aina tummaa väriteemaa"
 
+#: src/dialogs/Splash.qml:842
+#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Projektin oletusprofiili</b>"
 
@@ -27413,18 +27387,34 @@ msgstr "Tarkkuus"
 msgid "Frame Rate"
 msgstr "Kuvanopeus"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Lomitettu"
 
+#: src/dialogs/Splash.qml:1028
+#, kde-format
 msgid "Video Tracks"
 msgstr "Videoraitoja"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
 msgstr "Ääniraitoja"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "Tämän voi muuttaa myöhemmin asetuksista."
 
+#: src/dialogs/Splash.qml:1089
+#, kde-format
 msgid "Check Online Documentation"
 msgstr "Katso verkon ohjeet"
 
@@ -44420,9 +44410,26 @@ msgstr "%1 t"
 msgid "Made from Kdenlive"
 msgstr "Kdenliven pohjalta tehty"
 
+msgid "Phone"
+msgstr "Puhelin"
+
+msgid "All Settings…"
+msgstr "Kaikki asetukset…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Laitteisto"
+
+msgid "Neural"
+msgstr "Neuroverkot"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Mitään ei löytynyt"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Kaikki projektit"
 
 msgid "Show in Folder"
 msgstr "Näytä kansiossa"
@@ -44482,9 +44489,6 @@ msgstr "Tiedostonimi"
 msgid "What to Export"
 msgstr "Mitä viedään"
 
-msgid "All Settings…"
-msgstr "Kaikki asetukset…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Tällaista tiedostoa ei voi luoda täällä: koodaaja puuttuu"
 
@@ -44502,11 +44506,131 @@ msgstr "Korkea"
 
 msgctxt "quality"
 msgid "Medium"
-msgstr "Keski"
+msgstr "Keskitaso"
 
 msgctxt "quality"
 msgid "Small File"
 msgstr "Pieni tiedosto"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Lisää"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Korvaa"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Korvaa"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Tarkkuus"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Kesto"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Väriavaruus"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanavat"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Tiedostokoko"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Tiedosto"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Kotikansio"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Videot"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Kuvat"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Musiikki"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Lataukset"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Työpöytä"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Levyt"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Takaisin"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Ylös"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Oma valinta"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Negatiivi"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Nollaa"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Sävy"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Leveys"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Korkeus"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Vaakasuunnassa"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Pystysuunnassa"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Pehmeys"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Käyrät"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Ikkuna"
 
 msgctxt "settings"
 msgid "Processor"
@@ -44571,14 +44695,14 @@ msgstr "Erillinen näytönohjain · %1 Gt omaa muistia"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
-msgstr "Suorittimeen sisäänrakennettu"
+msgstr "Suorittimeen integroitu"
 
 msgid "%1 · takes neural effects, the graphics cards stay free"
 msgstr "%1 · hoitaa neurotehosteet, näytönohjaimet pysyvät vapaina"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Älykäs skaalaus 360p:stä 1440p:hen: %1 kuvaa sekunnissa · tekee %2 % työstä"
+msgstr "Super Scale 360p → 1440p: %1 ruutua sekunnissa · vie %2% tehosta"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -44680,6 +44804,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panorointi"
@@ -44687,8 +44815,124 @@ msgstr "Panorointi"
 msgid "Left / Right"
 msgstr "Vasen / oikea"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Taajuuskorjain"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Esiasetukset"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Ääni"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Lämmin"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Puhelin"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Julkaisu"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Rajoitin"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Otsikko"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Koko"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Tasaus"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Vasemmalla"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Keskellä"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Oikealla"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Väri"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Varjo"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Taso"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normaali"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Näyttö"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Lisää"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Peitto"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Muu"
+
 msgid "Select a clip to change it"
 msgstr "Muuta leikettä valitsemalla se"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Ääniaalto"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorialue"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogrammi"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Nimeä uudelleen…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Nollaa"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Poista"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Eloisa"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Näytä kansiossa"
 
 msgctxt "page"
 msgid "Media"
@@ -44707,6 +44951,42 @@ msgstr "Tarkastin"
 msgid "Export"
 msgstr "Vienti"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Mykistä"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Pehmeä"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Kirjoittaminen"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Reuna"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Otsikko"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Lisää siirtymä"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrasti"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Varjot"
@@ -44718,6 +44998,10 @@ msgstr "Gamma"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Vahvistus"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Siirtymä"
 
 msgctxt "page"
 msgid "Edit"
@@ -44733,9 +45017,17 @@ msgstr "FavorOS:n videoeditori, tehty Kdenliven pohjalta."
 msgid "Color Wheels"
 msgstr "Väripyörät"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Leikkeet"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Leikkeet"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Työntö"
+msgstr "Liuku"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -44750,14 +45042,17 @@ msgstr "Työntötyökalu"
 msgid "Save zone"
 msgstr "Tallenna alue"
 
-msgid "Neural"
-msgstr "Neuroverkot"
+msgid "Warmth"
+msgstr "Lämpö"
 
 msgid "Smooth Motion"
 msgstr "Sulava liike"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Piirtää hidastetun tai kuvataajuudeltaan matalan leikkeen puuttuvat kuvat neuroverkolla."
+
+msgid "Light"
+msgstr "Vaalea"
 
 msgid "Super Scale"
 msgstr "Älykäs skaalaus"
@@ -44770,3 +45065,924 @@ msgstr "Yksityiskohdat"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automaattinen,Kevyt,Nopea,Hieno"
+
+msgid "Glow"
+msgstr "Hehku"
+
+msgid "Flash"
+msgstr "Salama"
+
+msgid "Prism"
+msgstr "Prisma"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut on päivitetty"
+
+msgid "New Project"
+msgstr "Uusi projekti"
+
+msgid "Projects"
+msgstr "Projektit"
+
+msgid "The file is not there"
+msgstr "Tiedostoa ei ole paikallaan"
+
+msgid "No project with such a name"
+msgstr "Sen nimistä projektia ei ole"
+
+msgid "Welcome! What is your first film?"
+msgstr "Tervetuloa! Mikä on ensimmäinen elokuvasi?"
+
+msgid "Wide"
+msgstr "Leveä"
+
+msgid "Computer and TV"
+msgstr "Tietokone ja TV"
+
+msgid "Posts"
+msgstr "Julkaisut"
+
+msgid "Cinema"
+msgstr "Elokuva"
+
+msgid "Extra wide"
+msgstr "Erittäin leveä"
+
+msgid "OSS with DMA access"
+msgstr "OSS DMA-käytöllä"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Sijoita päälle"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Lisää loppuun"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Toistopään alla ei ole korvattavaa leikettä"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Uusi leike on lyhyempi kuin korvattava"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Leikettä ei voitu sijoittaa aikajanalle"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Valitse ensin leike mediavarastosta"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Sivu: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Lisää solmu"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Solmu pois tai päälle"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Kaikki solmut pois tai päälle"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Ruutua sekunnissa"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Videokoodekki"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bittiä"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Äänikoodekki"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Aikajanalla"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Kiinnitetyt kansiot"
+
+msgid "Do Not Keep at Hand"
+msgstr "Poista kiinnitys"
+
+msgid "Add to Media Pool"
+msgstr "Lisää mediavarastoon"
+
+msgid "Keep Folder at Hand"
+msgstr "Kiinnitä kansio"
+
+msgid "No films, sounds or pictures here"
+msgstr "Täällä ei ole videoita, ääniä eikä kuvia"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Muuta värisolmua"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Lisää värisolmu"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Värisolmu pois/päälle"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Nollaa kaikki värisolmut"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Ikkuna voi seurata vain eteenpäin kulkevassa videossa"
+
+msgid "The film could not be read"
+msgstr "Videota ei voitu lukea"
+
+msgid "What the window follows was lost"
+msgstr "Ikkunan seuraama kohde katosi"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Käytä värimäärittelyä"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Sävy/sävy"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Sävy/kylläisyys"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Sävy/luminanssi"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Luminanssi/kylläisyys"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Kylläisyys/kylläisyys"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Poimi väri"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Näytä valinta"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Kylläisyys"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Luminanssi"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Värivalitsin"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Älykäs rajaus"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Seuraa kasvoja"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Sekoitustila"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Selkeä puhe"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Ilman kohinaa"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Tasainen äänekkyys"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Kirkas"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dynamiikka"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Kompressori"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Suhde"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Nousuaika"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Korjausvahvistus"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Kohinaportti"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Liike"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Tahti"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Paksuus"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Toinen väri"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Henkilön takana"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Otsikon teksti"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Muuta otsikkoa"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Rajaus voi seurata kasvoja vain eteenpäin kulkevassa videossa"
+
+msgid "Follow the face"
+msgstr "Seuraa kasvoja"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Muuta ääntä"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Etsitään kasvoja: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Muuta sekoitustilaa"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Tummenna"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Kerro"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Värin varjostus"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Vaalenna"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Värin vaalennus"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Pehmeä valo"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Kova valo"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Erotus"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Poissulkeva"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "Paraati"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT-tiedostoa ei löydy: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Poista käytöstä"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Ota käyttöön"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Poista LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Nollaa kaikki"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Solmut"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Siirrä toistopää leikkeelle määritelläksesi sen värit"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Liikuta pyörää tai käyrää: ensimmäinen solmu syntyy itsestään"
+
+msgid "Remove Keyframe"
+msgstr "Poista avainruutu"
+
+msgid "Add Keyframe"
+msgstr "Lisää avainruutu"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Seuraa taaksepäin"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Lopeta seuranta"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Seuraa eteenpäin"
+
+msgid "First put a window on what is to be followed"
+msgstr "Aseta ensin ikkuna seurattavan kohteen päälle"
+
+msgid "Remove All Keyframes"
+msgstr "Poista kaikki avainruudut"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Tyhjennä seuranta"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Käytä tämän leikkeen värimäärittelyä"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Elokuva"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Lämmin ilta"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Kylmä yö"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Haalistunut filmi"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Hopea"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Mustavalkoinen"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Ruusu"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Metsä"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Vanha valokuva"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Puhdas iho"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Ei ole väritaulukko: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Lisää LUT-tiedostoja"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Väritaulukot"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Säilytä tämä kuva ja sen värimäärittely"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Kaksoisnapsautus käyttää värimäärittelyä"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Käytä värimäärittelyä"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Lisää solmuihin"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Poista pysäytyskuva"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Tyylit"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Pysäytyskuvat"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Pudota .cube-tiedostot tähän tai paina yllä olevaa plussaa"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Yllä oleva kamera säilyttää kuvan värimäärittelyineen"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Otsikot"
+
+msgid "No face was found in the clip"
+msgstr "Leikkeestä ei löytynyt kasvoja"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Nousu"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Avaruus"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Viiva"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Laatat"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Hypyt"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Puolikkaat"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Häiriö"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Kiilto"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Täyttö"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Aalto"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Isku"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Lopputekstit"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Lasi"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Lisää otsikko"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Otsikot"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Nimiplanssit"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Kirkkaat"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Elokuvan loppu"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Otsikkosi"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Toinen rivi"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Ohjaus\nNimesi\n\nMusiikki\nNimesi\n\nKiitos katsomisesta"
+
+msgid "Timeline View Options"
+msgstr "Aikajanan näkymäasetukset"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Trimmaus"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Terä"
+
+msgid "Jump to Start"
+msgstr "Siirry alkuun"
+
+msgid "Play Reverse"
+msgstr "Toista takaperin"
+
+msgid "Jump to End"
+msgstr "Siirry loppuun"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Lämpö"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Vivahde"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Kääntöpiste"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Keskiyksityiskohdat"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Väritehostus"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Varjot"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Vaaleat alueet"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Lum-seos"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Käyrät, avainnus, ikkuna"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galleria"
+
+msgid "Audio Waveforms"
+msgstr "Äänen aaltomuodot"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Ääni %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Miten kuva asettuu alempien raitojen päälle. Sitä muutetaan Tarkastelijassa."
+
+msgid "Bring Back Color"
+msgstr "Palauta värit"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Värittää mustavalkofilmin: neuroverkko tietää, minkä väriset ovat iho, taivas, ruoho ja puu."
+
+msgid "Steadiness"
+msgstr "Värin vakaus"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Säilyttää vain tiettyä etäisyyttä lähempänä olevan tai näyttää etäisyyskartan."
+
+msgid "Only what is near,Map of distances"
+msgstr "Vain lähellä oleva,Etäisyyskartta"
+
+msgid "Result"
+msgstr "Tulos"
+
+msgid "Nearness"
+msgstr "Läheisyys"
+
+msgid "Hide Faces"
+msgstr "Piilota kasvot"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Etsii kasvot ja peittää ne niiden liikkuessa."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Sumennus,Mosaiikki,Musta"
+
+msgid "Cover"
+msgstr "Peite"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Kaikki,Kaikki paitsi päähenkilö,Vain päähenkilö"
+
+msgid "Whose"
+msgstr "Kenen"
+
+msgid "Color in Focus"
+msgstr "Väri tarkennuksessa"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Vain tarkennettu alue säilyttää värinsä ja valonsa."
+
+msgid "What stands at the point,A distance"
+msgstr "Pisteessä oleva kohde,Etäisyys"
+
+msgid "Focus On"
+msgstr "Tarkennuskohde"
+
+msgid "Point X"
+msgstr "Piste X"
+
+msgid "Point Y"
+msgstr "Piste Y"
+
+msgid "Depth in Focus"
+msgstr "Syväterävyys"
+
+msgid "Fog"
+msgstr "Sumu"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Lisää kuvaan sumua: mitä kauempana jokin on, sitä vähemmän siitä näkyy."
+
+msgid "Density"
+msgstr "Tiheys"
+
+msgid "Clear Near the Camera"
+msgstr "Kirkasta kameran lähellä"
+
+msgid "Color Node"
+msgstr "Värisolmu"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Yksi Väri-sivun solmu: pyörät, käyrät, värivalitsin ja ikkuna. Sitä muutetaan sillä sivulla."
+
+msgid "Grade"
+msgstr "Värimäärittely"
+
+msgid "Lens Blur"
+msgstr "Objektiivisumennus"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Sumentaa tarkennusta lähempänä tai kauempana olevan kuin kallis objektiivi. Neuroverkko määrittää etäisyydet."
+
+msgid "Light in the Dark"
+msgstr "Valo pimeässä"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Avaa tumman videon varjot. Taivas ja lamput eivät pala puhki, eikä kohina lisäänny."
+
+msgid "Deep Black"
+msgstr "Syvä musta"
+
+msgid "Against Noise"
+msgstr "Kohinaa vastaan"
+
+msgid "Person and Background"
+msgstr "Henkilö ja tausta"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Irrottaa ihmiset taustasta ilman vihreää kangasta. Tausta poistetaan, sumennetaan, värjätään tai vaihdetaan."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Poista,Vaihda,Väri,Säilytä vain tausta"
+
+msgid "Blur of the Background"
+msgstr "Taustan sumennus"
+
+msgid "Light of the Background"
+msgstr "Taustan valoisuus"
+
+msgid "Background without Color"
+msgstr "Tausta ilman väriä"
+
+msgid "Hardness of the Edge"
+msgstr "Reunan kovuus"
+
+msgid "Skin Retouch"
+msgstr "Ihon retusointi"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Tekee kasvojen ihosta sileän ja tasaisen ja silmistä kirkkaammat. Hiukset, huulet ja kulmakarvat pysyvät terävinä."
+
+msgid "Pores"
+msgstr "Ihohuokoset"
+
+msgid "Even Tone"
+msgstr "Tasainen sävy"
+
+msgid "Eyes"
+msgstr "Silmät"
+
+msgid "Equalizer and Dynamics"
+msgstr "Taajuuskorjain ja dynamiikka"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Kuuden kaistan taajuuskorjain, portti, kompressori ja rajoitin. Sitä muutetaan Tarkastelijassa."
+
+msgid "Moving Title"
+msgstr "Liikkuva otsikko"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Teksti, joka tulee, liikkuu ja poistuu. Sitä muutetaan Tarkastelijassa."
+
+msgid "Alone"
+msgstr "Ilman kuvaa"
+
+msgid "Clear Voice"
+msgstr "Selkeä puhe"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Säilyttää äänen ja poistaa ympäröivän melun: tuulen, liikenteen, tuulettimen, väkijoukon. Sen tekee neuroverkko, myös toiston aikana."
+
+msgid "Without Noise"
+msgstr "Ilman kohinaa"
+
+msgid "Even Loudness"
+msgstr "Tasainen äänekkyys"
+
+msgid "Burn Away"
+msgstr "Palaminen"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Kuva palaa pois ja paljastaa seuraavan."
+
+msgid "Size of the Pieces"
+msgstr "Palojen koko"
+
+msgid "Depth Reveal"
+msgstr "Syvyyspaljastus"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Seuraava otos tulee esiin kauimmaisesta lähimpään hehkuvan reunan kanssa. Neuroverkko määrittää etäisyydet."
+
+msgid "A flash of a camera."
+msgstr "Kameran salama."
+
+msgid "Rack Focus"
+msgstr "Tarkennuksen siirto"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Tarkennus siirtyy otoksesta seuraavaan kuten objektiivilla. Neuroverkko määrittää etäisyydet."
+
+msgid "Light Leak"
+msgstr "Valovuoto"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Lämmin valo tulvii kameraan ja jättää jälkeensä seuraavan otoksen."
+
+msgid "Right,Left"
+msgstr "Oikealle,Vasemmalle"
+
+msgid "Person Stays"
+msgstr "Henkilö jää"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Ensin paikka henkilön ympärillä vaihtuu, henkilö katoaa viimeisenä. Neuroverkko löytää ihmiset."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Värit erkanevat ja kohtaavat taas seuraavassa otoksessa."
+
+msgid "Glitch"
+msgstr "Häiriö"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Signaali hajoaa ja palaa seuraavan otoksen kanssa."
+
+msgid "Smooth Cut"
+msgstr "Sulava leikkaus"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Yhdistää kaksi samannäköistä otosta: neuroverkko löytää, mikä niiden välillä on liikkunut, ja vie toisen toiseen kuin leikkausta ei olisi."
+
+msgid "Soft start and end"
+msgstr "Pehmeä alku ja loppu"
+
+msgid "Large,Usual,Small"
+msgstr "Suuret,Tavalliset,Pienet"
+
+msgid "Movements"
+msgstr "Liikkeet"
+
+msgid "Fly Through"
+msgstr "Läpilento"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Kamera lentää kuvan läpi, lähellä olevien ohi, seuraavaan otokseen. Neuroverkko määrittää etäisyydet."
+
+msgid "Spin"
+msgstr "Pyöritys"
+
+msgid "The camera turns over into the next shot."
+msgstr "Kamera kääntyy ympäri seuraavaan otokseen."
+
+msgid "Whip Pan"
+msgstr "Sivupyyhkäisy"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Kamera heilahtaa sivuun ja päätyy seuraavaan otokseen."
+
+msgid "Right,Left,Up,Down"
+msgstr "Oikealle,Vasemmalle,Ylös,Alas"
+
+msgid "Zoom Through"
+msgstr "Läpizoomaus"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Nopea zoomaus otoksesta seuraavaan."
+
+msgid "In,Out"
+msgstr "Lähemmäs,Kauemmas"

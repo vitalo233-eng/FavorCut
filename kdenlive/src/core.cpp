@@ -10,7 +10,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include "assets/keyframes/model/keyframemodel.hpp"
 #include "audiomixer/mixermanager.hpp"
 #include "bin/bin.h"
-#include "bin/mediabrowser.h"
+#include "favor/finder.h"
 #include "bin/model/subtitlemodel.hpp"
 #include "bin/projectitemmodel.h"
 #include "capture/mediacapture.h"
@@ -563,8 +563,12 @@ void Core::startFromGuessedProfile(QString descriptiveString, QString fps, bool 
         qDebug() << "=============\n\nFOUND MATCHING PROFILE: " << matchingProfile << "FROM DATA: " << descriptiveString << ", " << fps;
         KdenliveSettings::setDefault_profile(matchingProfile);
     } else {
-        qDebug() << "=================\n\nCOULD NOT FIND PROFILE BASED ON STRING: " << descriptiveString << ", FRAME RATE: " << fps
-                 << ", INTERLACED: " << interlaced;
+        // No such one yet: make it, and not quietly take another.
+        guessProfile.m_description = QStringLiteral("%1 × %2, %3 fps").arg(width).arg(height).arg(QLocale::c().toString(double(fpsNum) / fpsDen, 'g', 4));
+        const QString made = ProfileRepository::get()->saveProfile(&guessProfile);
+        if (!made.isEmpty()) {
+            KdenliveSettings::setDefault_profile(made);
+        }
     }
 
     KdenliveSettings::setVideotracks(vTracks);
@@ -600,7 +604,7 @@ void Core::buildDocks()
     connect(m_mixerWidget, &MixerManager::showEffectStack, m_projectManager, &ProjectManager::showTrackEffectStack);
 
     // Media Browser
-    m_mediaBrowser = new MediaBrowser(m_mainWindow);
+    m_mediaBrowser = new Finder(m_mainWindow);
 
     // Library
     m_library = new LibraryWidget(m_projectManager, m_mainWindow);
@@ -908,7 +912,7 @@ void Core::setMonitorZone(int id, QPoint zone)
     }
 }
 
-MediaBrowser *Core::mediaBrowser()
+Finder *Core::mediaBrowser()
 {
     if (!m_mainWindow) {
         return nullptr;

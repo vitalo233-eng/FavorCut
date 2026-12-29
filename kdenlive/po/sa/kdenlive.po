@@ -22430,9 +22430,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "ल"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "आर"
@@ -44469,6 +44466,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1ह"
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "सर्वाणि परियोजनानि"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "स्वतः"
@@ -44480,6 +44481,82 @@ msgstr "युक्त"
 msgctxt "quality"
 msgid "High"
 msgstr "उच्चैः"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "युज्"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "अधिलेखनम्"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "प्रस्ताव"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "अवधि"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "वर्णस्थानम्"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 किलोहर्ट्ज"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "चैनल्स्"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "सञ्चिकायाः आकारः"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "सञ्चिका"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "उपरि"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "आचारः"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "विपर्ययम्"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "पुनः सेट् करें"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "विस्तार"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "औनत्यम्‌"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "क्षैतिज"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "ऊर्ध्वाधर"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "मृदुता"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "कोष्ठ"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -44521,9 +44598,105 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "पूर्वनिर्धारित"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "शीर्षक"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "आकृति"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "संरेखणं कुर्वन्तु"
+
+msgctxt "align"
+msgid "Left"
+msgstr "वामः"
+
+msgctxt "align"
+msgid "Center"
+msgstr "केंद्र"
+
+msgctxt "align"
+msgid "Right"
+msgstr "दक्षिणः"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "वर्ण"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "छाया"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "स्तर"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "संयोजयति"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "इतर"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "तरङ्गरूप"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "सदिशदर्शन"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "हिस्टोग्राम"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "पुनः सेट् करें"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "लुप्"
+
 msgctxt "panel"
 msgid "Scopes"
 msgstr "व्याप्तयः"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "आर"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "स"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "मूक"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "शीर्षक"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "संक्रमणं योजयतु"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "विप्रकर्ष"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44537,6 +44710,18 @@ msgctxt "color wheel"
 msgid "Gain"
 msgstr "प्राप्ति"
 
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "ऑफसेट्"
+
 msgctxt "page"
 msgid "Edit"
 msgstr "सम्पादन"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "क्लिप्स्"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "क्लिप्स्"

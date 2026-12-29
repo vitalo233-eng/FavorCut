@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_way" id="favor_burn" type="videotransition">
+    <name>Burn Away</name>
+    <description>The picture burns away and shows the next one.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="kind" min="10" max="10" default="10"/>
+    <parameter type="constant" name="amount" max="100" min="0" default="60" suffix="%">
+        <name>Size of the Pieces</name>
+    </parameter>
+    <parameter type="fixedcolor" name="colour" default="0xff9a3cff">
+        <name>Color</name>
+    </parameter>
+</transition>

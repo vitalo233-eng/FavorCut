@@ -12229,15 +12229,8 @@ msgstr "Atenuació no lineal"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr "Si l'atenuació normal no es veu prou natural, proveu aquesta."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
-msgstr "Reinicialitza"
+msgstr "Restableix"
 
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:73
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:145
@@ -22328,10 +22321,6 @@ msgstr "C"
 msgid "No audio"
 msgstr "Sense àudio"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -23969,10 +23958,8 @@ msgstr "Reprodueix els elements multimèdia"
 msgid "Unmute"
 msgstr "Activa el so"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "Silenci"
+msgstr "Silencia"
 
 #: src/bin/previewpanel.cpp:72
 #, kde-format
@@ -27289,26 +27276,38 @@ msgstr "60 fps"
 msgid "Open Project…"
 msgstr "Obre un projecte…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
-msgstr "Obre’n un de recent"
+msgstr "Obre'n un de recent"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr "Neteja l’historial de projectes recents"
+msgstr "Neteja l'historial de projectes recents"
 
 msgid "Remove file from list"
 msgstr "Elimina el fitxer de la llista"
 
+#: src/dialogs/Splash.qml:477
+#, kde-format
 msgid "New Project…"
 msgstr "Projecte nou…"
 
+#: src/dialogs/Splash.qml:505
+#, kde-format
 msgid "New From Profile"
 msgstr "Nou a partir del perfil"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Neteja l’historial de perfils recents"
+msgstr "Neteja l'historial de perfils recents"
 
+#: src/dialogs/Splash.qml:607
+#, kde-format
 msgid "Remove profile from list"
-msgstr "Elimina el perfil de la llista"
+msgstr "Elimina un perfil de la llista"
 
 msgid "Show on Startup"
 msgstr "Mostra en iniciar"
@@ -27316,21 +27315,33 @@ msgstr "Mostra en iniciar"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "El Favor Cut va fallar en l’últim inici. Voleu reiniciar la configuració i tornar a iniciar?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Ajudeu-nos a fer encara millor el Favor Cut"
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
 msgstr "Col·laboreu…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
 msgstr "Donació…"
 
+#: src/dialogs/Splash.qml:824
+#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
 msgstr "<h3>Us donem la benvinguda a la configuració ràpida del Favor Cut</h3>"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Fes servir sempre el tema de color fosc"
 
+#: src/dialogs/Splash.qml:842
+#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Perfil predeterminat del projecte</b>"
 
@@ -27343,18 +27354,34 @@ msgstr "Resolució"
 msgid "Frame Rate"
 msgstr "Velocitat dels fotogrames"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Entrellaçat"
 
+#: src/dialogs/Splash.qml:1028
+#, kde-format
 msgid "Video Tracks"
 msgstr "Pistes de vídeo"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
-msgstr "Pistes d’àudio"
+msgstr "Pistes d'àudio"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "Això sempre es pot canviar més tard a la configuració."
 
+#: src/dialogs/Splash.qml:1089
+#, kde-format
 msgid "Check Online Documentation"
 msgstr "Vegeu la documentació en línia"
 
@@ -44331,9 +44358,26 @@ msgstr "%1h"
 msgid "Made from Kdenlive"
 msgstr "Creat a partir del Kdenlive"
 
+msgid "Phone"
+msgstr "Telèfon"
+
+msgid "All Settings…"
+msgstr "Tots els ajusts…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Maquinari"
+
+msgid "Neural"
+msgstr "Neuronals"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "No s'ha trobat res"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Tots els projectes"
 
 msgid "Show in Folder"
 msgstr "Mostra a la carpeta"
@@ -44393,9 +44437,6 @@ msgstr "Nom del fitxer"
 msgid "What to Export"
 msgstr "Què s’exporta"
 
-msgid "All Settings…"
-msgstr "Tots els ajusts…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Aquí no es pot crear aquest tipus de fitxer: falta el codificador"
 
@@ -44413,11 +44454,135 @@ msgstr "Alt"
 
 msgctxt "quality"
 msgid "Medium"
-msgstr "Mitjà"
+msgstr "Mitjana"
 
 msgctxt "quality"
 msgid "Small File"
 msgstr "Fitxer petit"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Insereix"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Sobreescriu"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Substitueix"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Resolució"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Durada"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Espai de color"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Canals"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Mida del fitxer"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Fitxer"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Carpeta personal"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Vídeos"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Imatges"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Música"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Baixades"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Escriptori"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Discos"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Enrere"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Amunt"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Personalitzat"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Inverteix"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Restableix"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "To"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Saturació"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Amplada"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Altura"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horitzontal"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertical"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Suavitat"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Corbes"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Finestra"
 
 msgctxt "settings"
 msgid "Processor"
@@ -44474,7 +44639,7 @@ msgstr "No s’ha trobat en aquest dispositiu: els efectes neuronals s’execute
 
 msgctxt "@action:button"
 msgid "Measuring…"
-msgstr "S’està mesurant…"
+msgstr "S'està mesurant…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
@@ -44489,7 +44654,7 @@ msgstr "%1 · s’encarrega dels efectes neuronals, les targetes gràfiques qued
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Superresolució de 360p a 1440p: %1 fotogrames per segon · assumeix el %2% de la feina"
+msgstr "Super Scale de 360p a 1440p: %1 fotogrames per segon · fa servir el %2% de la feina"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -44561,6 +44726,10 @@ msgid "Opacity"
 msgstr "Opacitat"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Mode de barreja"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Inverteix"
 
@@ -44591,6 +44760,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panoràmica"
@@ -44598,8 +44771,152 @@ msgstr "Panoràmica"
 msgid "Left / Right"
 msgstr "Esquerra / dreta"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Equalitzador"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Predefinits"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Veu"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Càlid"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Telèfon"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Relació"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Atac"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Edició"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Limitador"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Títol"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Gruix"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Mida"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Alinea"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Esquerra"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centre"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Dreta"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Color"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Ombra"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Capa"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Enfosquit"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Multiplicació"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Aclarit"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Pantalla"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Afegeix"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Superposició"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Diferència"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Altres"
+
 msgid "Select a clip to change it"
 msgstr "Seleccioneu un clip per modificar-lo"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Forma d'ona"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vectoscopi"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histograma"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Canvia el nom…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Restableix"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Suprimeix"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Viu"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Mostra a la carpeta"
 
 msgctxt "page"
 msgid "Media"
@@ -44618,6 +44935,42 @@ msgstr "Inspector"
 msgid "Export"
 msgstr "Exporta"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Silencia"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Suau"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Escriptura"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Vora"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Títol"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Afegeix una transició"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Contrast"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Lift"
@@ -44629,6 +44982,10 @@ msgstr "Gamma"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Guany"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Desplaçament"
 
 msgctxt "page"
 msgid "Edit"
@@ -44644,9 +45001,17 @@ msgstr "L’editor de vídeo del FavorOS, creat a partir del Kdenlive."
 msgid "Color Wheels"
 msgstr "Rodes de color"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Clips"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Clips"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Desplaça"
+msgstr "Lliscament"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -44661,14 +45026,17 @@ msgstr "Eina de desplaçament"
 msgid "Save zone"
 msgstr "Desa la zona"
 
-msgid "Neural"
-msgstr "Neuronals"
+msgid "Warmth"
+msgstr "Escalfor"
 
 msgid "Smooth Motion"
 msgstr "Moviment fluid"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Una xarxa neuronal dibuixa els fotogrames que falten en un clip alentit o amb pocs fotogrames per segon."
+
+msgid "Light"
+msgstr "Clar"
 
 msgid "Super Scale"
 msgstr "Superresolució"
@@ -44681,3 +45049,888 @@ msgstr "Detall"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automàtica,Lleugera,Ràpida,Òptima"
+
+msgid "Glow"
+msgstr "Resplendor"
+
+msgid "Flash"
+msgstr "Flaix"
+
+msgid "Prism"
+msgstr "Prisma"
+
+msgid "Favor Cut has been updated"
+msgstr "El Favor Cut s'ha actualitzat"
+
+msgid "New Project"
+msgstr "Projecte nou"
+
+msgid "Projects"
+msgstr "Projectes"
+
+msgid "The file is not there"
+msgstr "El fitxer no hi és"
+
+msgid "No project with such a name"
+msgstr "No hi ha cap projecte amb aquest nom"
+
+msgid "Welcome! What is your first film?"
+msgstr "Us donem la benvinguda! Quina és la vostra primera pel·lícula?"
+
+msgid "Wide"
+msgstr "Panoràmic"
+
+msgid "Computer and TV"
+msgstr "Ordinador i TV"
+
+msgid "Posts"
+msgstr "Publicacions"
+
+msgid "Cinema"
+msgstr "Cinema"
+
+msgid "Extra wide"
+msgstr "Ultrapanoràmic"
+
+msgid "OSS with DMA access"
+msgstr "OSS amb accés DMA"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Posa a sobre"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Afegeix al final"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "No hi ha cap clip sota el capçal de reproducció per substituir"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "El clip nou és més curt que el que s'ha de substituir"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "No s'ha pogut posar el clip a la línia de temps"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Trieu primer un clip al dipòsit de mitjans"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Pàgina: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Afegeix un node"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Desactiva o activa el node"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Desactiva o activa tots els nodes"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Fotogrames per segon"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Còdec de vídeo"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bits"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Còdec d'àudio"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Estèreo"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "A la línia de temps"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Carpetes a mà"
+
+msgid "Do Not Keep at Hand"
+msgstr "No la tinguis a mà"
+
+msgid "Add to Media Pool"
+msgstr "Afegeix al dipòsit de mitjans"
+
+msgid "Keep Folder at Hand"
+msgstr "Tingues la carpeta a mà"
+
+msgid "No films, sounds or pictures here"
+msgstr "Aquí no hi ha vídeos, sons ni imatges"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Canvia el node de color"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Afegeix un node de color"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Commuta el node de color"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Reinicialitza tots els nodes de color"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "La finestra només pot seguir en un vídeo que va endavant"
+
+msgid "The film could not be read"
+msgstr "No s'ha pogut llegir el vídeo"
+
+msgid "What the window follows was lost"
+msgstr "La finestra ha perdut allò que seguia"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Aplica l'etalonatge"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "To contra to"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "To contra sat."
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "To contra llum."
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Llum. contra sat."
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Sat. contra sat."
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Agafa un color"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Ressalta"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Luminància"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Selector de color"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Enquadrament intel·ligent"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Segueix la cara"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Veu clara"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Sense soroll"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Volum uniforme"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Brillant"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dinàmica"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Compressor"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Compensació"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Porta de soroll"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Moviment"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Ritme"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Segon color"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Darrere de la persona"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Text del títol"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Canvia el títol"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "L'enquadrament només pot seguir una cara en un vídeo que va endavant"
+
+msgid "Follow the face"
+msgstr "Enquadrament sobre la cara"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Canvia el so"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "S'estan cercant cares: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Canvia el mode de fusió"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Subexposa el color"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Sobreexposa el color"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Llum suau"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Llum forta"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Exclusió"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "Parade"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "No s'ha trobat el fitxer LUT: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Desactiva"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Activa"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Suprimeix la LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Reinicialitza-ho tot"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Nodes"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Moveu el capçal a un clip per etalonar-lo"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Moveu una roda o una corba: el primer node apareix sol"
+
+msgid "Remove Keyframe"
+msgstr "Suprimeix el fotograma clau"
+
+msgid "Add Keyframe"
+msgstr "Afegeix un fotograma clau"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Segueix enrere"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Atura el seguiment"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Segueix endavant"
+
+msgid "First put a window on what is to be followed"
+msgstr "Primer poseu una finestra sobre allò que s'ha de seguir"
+
+msgid "Remove All Keyframes"
+msgstr "Suprimeix tots els fotogrames clau"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Esborra el seguiment"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Aplica l'etalonatge d'aquest clip"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Cinema"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Vespre càlid"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Nit freda"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Pel·lícula descolorida"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Plata"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Blanc i negre"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Rosa"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Bosc"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neó"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Foto antiga"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Pell neta"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "No és una taula de color: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Afegeix fitxers LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Taules de color"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Desa aquest fotograma i el seu etalonatge"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "El doble clic aplica l'etalonatge"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Aplica l'etalonatge"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Afegeix als nodes"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Suprimeix la imatge fixa"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Estils"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Imatges fixes"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Deixeu anar aquí fitxers .cube o premeu el signe més de dalt"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "La càmera de dalt desa un fotograma juntament amb el seu etalonatge"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Títols"
+
+msgid "No face was found in the clip"
+msgstr "No s'ha trobat cap cara al clip"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Ascens"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Amplitud"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Barra"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Plaques"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neó"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Salts"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Meitats"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Glitch"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Lluïssor"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Ompliment"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Ona"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Impacte"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Crèdits finals"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Vidre"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Afegeix un títol"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Títols"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Rètols inferiors"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Brillants"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Final de la pel·lícula"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "El vostre títol"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Segona línia"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Direcció\nEl vostre nom\n\nMúsica\nEl vostre nom\n\nGràcies per mirar-ho"
+
+msgid "Timeline View Options"
+msgstr "Opcions de visualització de la línia de temps"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Retall"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Fulla"
+
+msgid "Jump to Start"
+msgstr "Ves al començament"
+
+msgid "Play Reverse"
+msgstr "Reprodueix enrere"
+
+msgid "Jump to End"
+msgstr "Ves al final"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Temperatura"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Matís"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Pivot"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Detall mitjà"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Realç de color"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Ombres"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Llums altes"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Mescla de llum."
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Corbes, selector, finestra"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galeria"
+
+msgid "Audio Waveforms"
+msgstr "Formes d'ona d'àudio"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Àudio %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Vídeo %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Com se superposa la imatge a les pistes de sota. Es modifica a l'Inspector."
+
+msgid "Bring Back Color"
+msgstr "Recupera el color"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Acoloreix una pel·lícula en blanc i negre: una xarxa neuronal sap de quin color són la pell, el cel, l'herba i la fusta."
+
+msgid "Steadiness"
+msgstr "Estabilitat del color"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Conserva només allò que és més a prop que una distància, o mostra el mapa de distàncies."
+
+msgid "Only what is near,Map of distances"
+msgstr "Només el que és a prop,Mapa de distàncies"
+
+msgid "Result"
+msgstr "Resultat"
+
+msgid "Nearness"
+msgstr "Proximitat"
+
+msgid "Hide Faces"
+msgstr "Amaga les cares"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Troba les cares i les tapa mentre es mouen."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Difuminat,Mosaic,Negre"
+
+msgid "Cover"
+msgstr "Tapa amb"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Totes,Totes menys la principal,Només la principal"
+
+msgid "Whose"
+msgstr "Quines cares"
+
+msgid "Color in Focus"
+msgstr "Color al focus"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Només allò que està enfocat conserva el color i la llum."
+
+msgid "What stands at the point,A distance"
+msgstr "El que hi ha al punt,Una distància"
+
+msgid "Focus On"
+msgstr "Enfoca a"
+
+msgid "Point X"
+msgstr "Punt X"
+
+msgid "Point Y"
+msgstr "Punt Y"
+
+msgid "Depth in Focus"
+msgstr "Profunditat de camp"
+
+msgid "Fog"
+msgstr "Boira"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Afegeix boira a la imatge: com més lluny és una cosa, menys es veu."
+
+msgid "Density"
+msgstr "Densitat"
+
+msgid "Clear Near the Camera"
+msgstr "Net a prop de la càmera"
+
+msgid "Color Node"
+msgstr "Node de color"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Un node de la pàgina Color: rodes, corbes, un selector de color i una finestra. Es modifica en aquella pàgina."
+
+msgid "Grade"
+msgstr "Etalonatge"
+
+msgid "Lens Blur"
+msgstr "Desenfocament d'objectiu"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Desenfoca el que és més a prop o més lluny que el focus, com un objectiu car. Les distàncies les troba una xarxa neuronal."
+
+msgid "Light in the Dark"
+msgstr "Llum a la foscor"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Obre les ombres d'un vídeo fosc. El cel i els llums no es cremen i el soroll no augmenta."
+
+msgid "Deep Black"
+msgstr "Negre profund"
+
+msgid "Against Noise"
+msgstr "Contra el soroll"
+
+msgid "Person and Background"
+msgstr "Persona i fons"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Retalla les persones del fons sense pantalla verda. El fons desapareix, es desenfoca, s'acoloreix o es canvia."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Suprimeix,Canvia,Color,Conserva només el fons"
+
+msgid "Blur of the Background"
+msgstr "Desenfocament del fons"
+
+msgid "Light of the Background"
+msgstr "Llum del fons"
+
+msgid "Background without Color"
+msgstr "Fons sense color"
+
+msgid "Hardness of the Edge"
+msgstr "Duresa de la vora"
+
+msgid "Skin Retouch"
+msgstr "Retoc de la pell"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Deixa la pell de la cara llisa i uniforme, i els ulls més clars. Els cabells, els llavis i les celles es mantenen nítids."
+
+msgid "Pores"
+msgstr "Porus"
+
+msgid "Even Tone"
+msgstr "To uniforme"
+
+msgid "Eyes"
+msgstr "Ulls"
+
+msgid "Equalizer and Dynamics"
+msgstr "Equalitzador i dinàmica"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Un equalitzador de sis bandes, una porta de soroll, un compressor i un limitador. Es modifica a l'Inspector."
+
+msgid "Moving Title"
+msgstr "Títol animat"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Text que apareix, es mou i se'n va. Es modifica a l'Inspector."
+
+msgid "Alone"
+msgstr "Sense imatge"
+
+msgid "Clear Voice"
+msgstr "Veu clara"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Deixa la veu i treu el soroll del voltant: vent, trànsit, un ventilador, una multitud. Ho fa una xarxa neuronal, també mentre es reprodueix."
+
+msgid "Without Noise"
+msgstr "Sense soroll"
+
+msgid "Even Loudness"
+msgstr "Volum uniforme"
+
+msgid "Burn Away"
+msgstr "Crema"
+
+msgid "The picture burns away and shows the next one."
+msgstr "La imatge es crema i mostra la següent."
+
+msgid "Size of the Pieces"
+msgstr "Mida dels trossos"
+
+msgid "Depth Reveal"
+msgstr "Revelat per profunditat"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "El pla següent apareix des del més llunyà fins al més proper, amb una vora lluminosa. Les distàncies les troba una xarxa neuronal."
+
+msgid "A flash of a camera."
+msgstr "El flaix d'una càmera."
+
+msgid "Rack Focus"
+msgstr "Canvi de focus"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "El focus surt d'un pla i passa al següent, com amb un objectiu. Les distàncies les troba una xarxa neuronal."
+
+msgid "Light Leak"
+msgstr "Fuga de llum"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Una llum càlida entra a la càmera i deixa darrere seu el pla següent."
+
+msgid "Right,Left"
+msgstr "Dreta,Esquerra"
+
+msgid "Person Stays"
+msgstr "La persona es queda"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Primer canvia el lloc al voltant de la persona; la persona marxa l'última. Les persones les troba una xarxa neuronal."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Els colors se separen i es tornen a ajuntar al pla següent."
+
+msgid "Glitch"
+msgstr "Interferències"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "El senyal es trenca i torna amb el pla següent."
+
+msgid "Smooth Cut"
+msgstr "Tall suau"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Uneix dos plans semblants: una xarxa neuronal troba què s'ha mogut entre ells i porta l'un cap a l'altre, com si no hi hagués tall."
+
+msgid "Soft start and end"
+msgstr "Inici i final suaus"
+
+msgid "Large,Usual,Small"
+msgstr "Grans,Normals,Petits"
+
+msgid "Movements"
+msgstr "Moviments"
+
+msgid "Fly Through"
+msgstr "Travessa el pla"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "La càmera vola a través de la imatge, passant per allò que és a prop, fins al pla següent. Les distàncies les troba una xarxa neuronal."
+
+msgid "Spin"
+msgstr "Gir"
+
+msgid "The camera turns over into the next shot."
+msgstr "La càmera fa la volta fins al pla següent."
+
+msgid "Whip Pan"
+msgstr "Escombrada"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "La càmera es llança cap a un costat i aterra al pla següent."
+
+msgid "Right,Left,Up,Down"
+msgstr "Dreta,Esquerra,Amunt,Avall"
+
+msgid "Zoom Through"
+msgstr "Zoom de pas"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Un zoom ràpid d'un pla al següent."
+
+msgid "In,Out"
+msgstr "Apropa,Allunya"

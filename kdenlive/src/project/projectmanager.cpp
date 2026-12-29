@@ -8,6 +8,7 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include "bin/projectclip.h"
 #include "bin/projectitemmodel.h"
 #include "core.h"
+#include "favor/start.h"
 #include "doc/docundostack.hpp"
 #include "doc/kdenlivedoc.h"
 #include "jobs/cliploadtask.h"
@@ -567,6 +568,7 @@ bool ProjectManager::saveFileAs(const QString &outputFileName, bool saveOverExis
         m_project->setDocumentProperty(QStringLiteral("lastsavefolder"), lastDocumentSavePath);
         return false;
     }
+    Favor::keepCoverOfOpenFilm(outputFileName);
     // Save timeline thumbnails
     std::unordered_map<QString, std::vector<int>> thumbKeys = pCore->window()->getCurrentTimeline()->controller()->getThumbKeys();
     pCore->projectItemModel()->updateCacheThumbnail(thumbKeys);

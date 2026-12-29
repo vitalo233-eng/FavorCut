@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<transition tag="favor_way" id="favor_turn" type="videotransition">
+    <name>Spin</name>
+    <description>The camera turns over into the next shot.</description>
+    <author>FavorOS</author>
+    <parameter type="fixed" name="kind" min="2" max="2" default="2"/>
+    <parameter type="list" name="angle" default="0" paramlist="0;180">
+        <paramlistdisplay>Right,Left</paramlistdisplay>
+        <name>Direction</name>
+    </parameter>
+    <parameter type="constant" name="amount" max="100" min="0" default="60" suffix="%">
+        <name>Strength</name>
+    </parameter>
+</transition>

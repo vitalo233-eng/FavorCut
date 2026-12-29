@@ -44713,6 +44713,10 @@ msgctxt "h as hours"
 msgid "%1h"
 msgstr "%1h"
 
+msgctxt "button"
+msgid "All Projects"
+msgstr "Proiektu guztiak"
+
 msgctxt "encoder"
 msgid "Automatic"
 msgstr "Automatikoa"
@@ -44724,6 +44728,94 @@ msgstr "Finkoa"
 msgctxt "quality"
 msgid "High"
 msgstr "Altua"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Txertatu"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Gainidatzi"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Bereizmena"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Iraupena"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Kolore-eremua"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanalak"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Fitxategiaren Tamaina"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Fitxategia"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Gora"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Pertsonalizatua"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Alderantzikatu"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Berrabiarazi"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Tonua"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Saturazioa"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Zabalera"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Altuera"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horizontala"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Bertikala"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Leuntasuna"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Kurbak"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Leihoa"
 
 msgctxt "processor cores"
 msgid "Custom"
@@ -44765,9 +44857,141 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ekualizadorea"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Aurrezarpenak"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Erlazioa"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Erasoa"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Mugatzailea"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Izenburua"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Tamaina"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Lerrokatu"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Ezkerrean"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Erdian"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Eskuinean"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Kolorea"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Itzala"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Geruza"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Ilundu"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Biderkatu"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Argitu"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Gehitu"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Diferentzia"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Beste bat"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Uhin-forma"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Bektoroskopia"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histograma"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Berrabiarazi"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Ezabatu"
+
 msgctxt "panel"
 msgid "Scopes"
 msgstr "Eskopioak"
+
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Isilarazi"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Ertza"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Izenburua"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Gehitu trantsizioa"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrastea"
 
 msgctxt "color wheel"
 msgid "Lift"
@@ -44781,6 +45005,18 @@ msgctxt "color wheel"
 msgid "Gain"
 msgstr "Irabazia"
 
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Desplazamendua"
+
 msgctxt "page"
 msgid "Edit"
 msgstr "Editatu"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Klipak"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Klipak"

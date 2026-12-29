@@ -12115,13 +12115,6 @@ msgstr "Ickelinjär dämpning"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr "Om normal dämpning inte ser nog naturlig ut, prova med den här."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "Återställ"
 
@@ -22130,10 +22123,6 @@ msgstr "K"
 msgid "No audio"
 msgstr "Inget ljud"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -23753,10 +23742,8 @@ msgstr "Spela media"
 msgid "Unmute"
 msgstr "Tysta inte"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "Tyst"
+msgstr "Ljud av"
 
 #: src/bin/previewpanel.cpp:72
 #, kde-format
@@ -27064,24 +27051,36 @@ msgstr "60 bilder/s"
 msgid "Open Project…"
 msgstr "Öppna projekt…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
 msgstr "Öppna senaste"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "Rensa historik över senaste projekt"
 
 msgid "Remove file from list"
 msgstr "Ta bort fil från lista"
 
+#: src/dialogs/Splash.qml:477
+#, kde-format
 msgid "New Project…"
 msgstr "Nytt projekt…"
 
+#: src/dialogs/Splash.qml:505
+#, kde-format
 msgid "New From Profile"
 msgstr "Nytt från profil"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "Rensa historiken över senaste profiler"
 
+#: src/dialogs/Splash.qml:607
+#, kde-format
 msgid "Remove profile from list"
 msgstr "Ta bort profil från lista"
 
@@ -27091,21 +27090,33 @@ msgstr "Visa vid start"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut kraschade vid senaste start. Återställ inställningarna och starta om?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "Hjälp oss göra Favor Cut ännu bättre"
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
 msgstr "Medverka…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
 msgstr "Ge ett bidrag…"
 
+#: src/dialogs/Splash.qml:824
+#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Välkommen till snabbinställningen av Favor Cut</h3>"
+msgstr "<h3>Välkommen till Favor Cut snabbinställning</h3>"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "Använd alltid mörkt färgtema"
 
+#: src/dialogs/Splash.qml:842
+#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>Förvald projektprofil</b>"
 
@@ -27118,20 +27129,36 @@ msgstr "Upplösning"
 msgid "Frame Rate"
 msgstr "Bildfrekvens"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Inflätad"
 
+#: src/dialogs/Splash.qml:1028
+#, kde-format
 msgid "Video Tracks"
 msgstr "Videospår"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
 msgstr "Ljudspår"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "Det kan alltid ändras senare i inställningarna."
 
+#: src/dialogs/Splash.qml:1089
+#, kde-format
 msgid "Check Online Documentation"
-msgstr "Läs dokumentationen på nätet"
+msgstr "Kontrollera dokumentation på nätet"
 
 msgid "Start Editing"
 msgstr "Börja redigera"
@@ -43941,9 +43968,26 @@ msgstr "%1 t"
 msgid "Made from Kdenlive"
 msgstr "Byggd på Kdenlive"
 
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "All Settings…"
+msgstr "Alla inställningar…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Hårdvara"
+
+msgid "Neural"
+msgstr "Neuralt"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Inget hittades"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Alla projekt"
 
 msgid "Show in Folder"
 msgstr "Visa i mapp"
@@ -44003,9 +44047,6 @@ msgstr "Filnamn"
 msgid "What to Export"
 msgstr "Vad som ska exporteras"
 
-msgid "All Settings…"
-msgstr "Alla inställningar…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Den här typen av fil kan inte skapas här: kodaren saknas"
 
@@ -44028,6 +44069,130 @@ msgstr "Medel"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Liten fil"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Infoga"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Skriv över"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Ersätt"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Upplösning"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Längd"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Färgrymd"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanaler"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Filstorlek"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Fil"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Hemkatalog"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Videor"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Bilder"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Musik"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Hämtningar"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Skrivbord"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Diskar"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Tillbaka"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Upp"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Eget val"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Invertera"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Återställ"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Färgton"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Färgmättnad"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Bredd"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Höjd"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horisontellt"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertikalt"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Mjukhet"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Kurvor"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Fönster"
 
 msgctxt "settings"
 msgid "Processor"
@@ -44088,7 +44253,7 @@ msgstr "Mäter…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "Separat kort · %1 GB eget minne"
+msgstr "Separat grafikkort · %1 GB eget minne"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
@@ -44099,7 +44264,7 @@ msgstr "%1 · tar hand om neurala effekter, grafikkorten förblir lediga"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Smart uppskalning från 360p till 1440p: %1 bildrutor per sekund · tar %2 % av arbetet"
+msgstr "Super Scale från 360p till 1440p: %1 bilder per sekund · tar %2% av kapaciteten"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -44171,6 +44336,10 @@ msgid "Opacity"
 msgstr "Opacitet"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Blandningsläge"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Baklänges"
 
@@ -44201,6 +44370,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panorering"
@@ -44208,8 +44381,152 @@ msgstr "Panorering"
 msgid "Left / Right"
 msgstr "Vänster / höger"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Equalizer"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Förinställningar"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Röst"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Varm"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Telefon"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Förhållande"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Stegring"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Utgåva"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Begränsare"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Titel"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Vikt"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Storlek"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Justera"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Vänster"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centrerad"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Höger"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Färg"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Skugga"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Lager"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Gör mörkare"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Multiplicera"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Gör ljusare"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Skärm"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Lägg till"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Överlägg"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Skillnad"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Annat"
+
 msgid "Select a clip to change it"
 msgstr "Välj ett klipp för att ändra det"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Vågform"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorskop"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Byt namn…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Återställ"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Ta bort"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Livfull"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Visa i mapp"
 
 msgctxt "page"
 msgid "Media"
@@ -44228,6 +44545,42 @@ msgstr "Inspektör"
 msgid "Export"
 msgstr "Exportera"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Ljud av"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Mjuk"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Skrivning"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Kant"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Titel"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Lägg till övertoning"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrast"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Lift"
@@ -44239,6 +44592,10 @@ msgstr "Gamma"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Förstärkning"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Värde"
 
 msgctxt "page"
 msgid "Edit"
@@ -44254,9 +44611,17 @@ msgstr "Videoredigeraren i FavorOS, byggd på Kdenlive."
 msgid "Color Wheels"
 msgstr "Färghjul"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Klipp"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Klipp"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Skjut"
+msgstr "Glid"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -44271,14 +44636,17 @@ msgstr "Skjutverktyg"
 msgid "Save zone"
 msgstr "Spara zon"
 
-msgid "Neural"
-msgstr "Neuralt"
+msgid "Warmth"
+msgstr "Värme"
 
 msgid "Smooth Motion"
 msgstr "Mjuk rörelse"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Ritar de saknade bildrutorna i ett nedsaktat klipp, eller i ett klipp med låg bildfrekvens, med ett neuralt nätverk."
+
+msgid "Light"
+msgstr "Ljust"
 
 msgid "Super Scale"
 msgstr "Smart uppskalning"
@@ -44291,3 +44659,888 @@ msgstr "Detalj"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automatisk,Lätt,Snabb,Fin"
+
+msgid "Glow"
+msgstr "Sken"
+
+msgid "Flash"
+msgstr "Blixt"
+
+msgid "Prism"
+msgstr "Prisma"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut har uppdaterats"
+
+msgid "New Project"
+msgstr "Nytt projekt"
+
+msgid "Projects"
+msgstr "Projekt"
+
+msgid "The file is not there"
+msgstr "Filen finns inte kvar"
+
+msgid "No project with such a name"
+msgstr "Inget projekt med det namnet"
+
+msgid "Welcome! What is your first film?"
+msgstr "Välkommen! Vad blir din första film?"
+
+msgid "Wide"
+msgstr "Bred"
+
+msgid "Computer and TV"
+msgstr "Dator och tv"
+
+msgid "Posts"
+msgstr "Inlägg"
+
+msgid "Cinema"
+msgstr "Bio"
+
+msgid "Extra wide"
+msgstr "Extra bred"
+
+msgid "OSS with DMA access"
+msgstr "OSS med DMA-åtkomst"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Lägg överst"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Lägg till sist"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Det finns inget klipp under spelhuvudet att ersätta"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Det nya klippet är kortare än det som ska ersättas"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Klippet kunde inte läggas på tidslinjen"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Välj först ett klipp i mediepoolen"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Sida: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Lägg till nod"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Stäng av eller slå på noden"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Stäng av eller slå på alla noder"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Bilder per sekund"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Videokodek"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bitar"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Ljudkodek"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "På tidslinjen"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Fästa mappar"
+
+msgid "Do Not Keep at Hand"
+msgstr "Lossa mappen"
+
+msgid "Add to Media Pool"
+msgstr "Lägg till i mediepoolen"
+
+msgid "Keep Folder at Hand"
+msgstr "Fäst mappen"
+
+msgid "No films, sounds or pictures here"
+msgstr "Inga filmer, ljud eller bilder här"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Ändra färgnod"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Lägg till färgnod"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Växla färgnod"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Återställ alla färgnoder"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Fönstret kan bara följa med i en film som går framåt"
+
+msgid "The film could not be read"
+msgstr "Filmen kunde inte läsas"
+
+msgid "What the window follows was lost"
+msgstr "Det som fönstret följde tappades bort"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Tillämpa grade"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Nyans mot nyans"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Nyans mot mättnad"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Nyans mot luminans"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Luminans mot mättnad"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Mättnad mot mättnad"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Välj färg"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Visa urvalet"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Luminans"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Kvalificerare"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Smart beskärning"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Följ ansiktet"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Klar röst"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Utan brus"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Jämn ljudstyrka"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Ljus"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dynamik"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Kompressor"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Make-up-förstärkning"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Brusgrind"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Rörelse"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Tempo"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Andra färgen"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Bakom personen"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Titelns text"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Ändra titel"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Utsnittet kan bara följa ett ansikte i en film som går framåt"
+
+msgid "Follow the face"
+msgstr "Följ ansiktet"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Ändra ljud"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Letar efter ansikten: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Ändra blandningsläge"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Färgefterbelysning"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Färgskuggning"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Mjukt ljus"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Hårt ljus"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Uteslutning"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "Parad"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT-filen hittades inte: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Stäng av"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Slå på"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Ta bort LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Återställ allt"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Noder"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Flytta spelhuvudet till ett klipp för att färgkorrigera det"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Flytta ett hjul eller en kurva: den första noden skapas av sig själv"
+
+msgid "Remove Keyframe"
+msgstr "Ta bort nyckelbild"
+
+msgid "Add Keyframe"
+msgstr "Lägg till nyckelbild"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Spåra bakåt"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Stoppa spårningen"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Spåra framåt"
+
+msgid "First put a window on what is to be followed"
+msgstr "Sätt först ett fönster på det som ska följas"
+
+msgid "Remove All Keyframes"
+msgstr "Ta bort alla nyckelbilder"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Rensa spårningen"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Tillämpa det här klippets grade"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Bio"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Varm kväll"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Kall natt"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Blekt film"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Silver"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Svartvitt"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Rosa"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Skog"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Gammalt foto"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Ren hy"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Inte en färgtabell: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Lägg till LUT-filer"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Färgtabeller"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Spara den här bilden med dess grade"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Dubbelklick tillämpar graden"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Tillämpa grade"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Lägg till bland noderna"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Ta bort stillbild"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Looks"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Stillbilder"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Släpp .cube-filer här eller tryck på plustecknet ovan"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Kameran ovan sparar en bild tillsammans med dess grade"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Titlar"
+
+msgid "No face was found in the clip"
+msgstr "Inget ansikte hittades i klippet"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Stigande"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Rymd"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Streck"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Plattor"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Hoppande"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Halvor"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Glitch"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Glans"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Fyllning"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Våg"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Nedslag"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Eftertexter"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Glas"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Lägg till titel"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Titlar"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Namnskyltar"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Starka färger"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Filmens slut"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Din titel"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Andra raden"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Regi\nDitt namn\n\nMusik\nDitt namn\n\nTack för att du tittade"
+
+msgid "Timeline View Options"
+msgstr "Visningsalternativ för tidslinjen"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Trimma"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Rakblad"
+
+msgid "Jump to Start"
+msgstr "Gå till början"
+
+msgid "Play Reverse"
+msgstr "Spela baklänges"
+
+msgid "Jump to End"
+msgstr "Gå till slutet"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Temp."
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Färgton"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Pivot"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Mellandetaljer"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Färgförstärkning"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Skuggor"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Högdagrar"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Lum-mix"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Kurvor, key, fönster"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galleri"
+
+msgid "Audio Waveforms"
+msgstr "Ljudvågformer"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Ljud %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Hur bilden ligger på spåren under. Det ändras i Inspektören."
+
+msgid "Bring Back Color"
+msgstr "Ge tillbaka färgen"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Färglägger en svartvit film: ett neuralt nätverk vet vilken färg hud, himmel, gräs och trä har."
+
+msgid "Steadiness"
+msgstr "Färgstabilitet"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Behåller bara det som är närmare än ett visst avstånd, eller visar avståndskartan."
+
+msgid "Only what is near,Map of distances"
+msgstr "Bara det nära,Avståndskarta"
+
+msgid "Result"
+msgstr "Resultat"
+
+msgid "Nearness"
+msgstr "Närhet"
+
+msgid "Hide Faces"
+msgstr "Dölj ansikten"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Hittar ansikten och täcker dem medan de rör sig."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Oskärpa,Mosaik,Svart"
+
+msgid "Cover"
+msgstr "Täckning"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Alla,Alla utom huvudpersonen,Bara huvudpersonen"
+
+msgid "Whose"
+msgstr "Vems"
+
+msgid "Color in Focus"
+msgstr "Färg i fokus"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Bara det som är i fokus behåller sin färg och sitt ljus."
+
+msgid "What stands at the point,A distance"
+msgstr "Det som står vid punkten,Ett avstånd"
+
+msgid "Focus On"
+msgstr "Fokus på"
+
+msgid "Point X"
+msgstr "Punkt X"
+
+msgid "Point Y"
+msgstr "Punkt Y"
+
+msgid "Depth in Focus"
+msgstr "Skärpedjup"
+
+msgid "Fog"
+msgstr "Dimma"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Lägger dimma i bilden: ju längre bort något är, desto mindre syns det."
+
+msgid "Density"
+msgstr "Täthet"
+
+msgid "Clear Near the Camera"
+msgstr "Klart nära kameran"
+
+msgid "Color Node"
+msgstr "Färgnod"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "En nod från sidan Färg: hjul, kurvor, kvalificerare och fönster. Den ändras på den sidan."
+
+msgid "Grade"
+msgstr "Grade"
+
+msgid "Lens Blur"
+msgstr "Objektivoskärpa"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Gör det som är närmare eller längre bort än fokus oskarpt, som ett dyrt objektiv. Ett neuralt nätverk hittar avstånden."
+
+msgid "Light in the Dark"
+msgstr "Ljus i mörkret"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Öppnar skuggorna i en mörk film. Himmel och lampor bränner inte ut och bruset ökar inte."
+
+msgid "Deep Black"
+msgstr "Djupsvart"
+
+msgid "Against Noise"
+msgstr "Mot brus"
+
+msgid "Person and Background"
+msgstr "Person och bakgrund"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Skär ut människor ur bakgrunden utan greenscreen. Bakgrunden tas bort, görs oskarp, får en färg eller byts ut."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Ta bort,Byt ut,Färg,Behåll bara bakgrunden"
+
+msgid "Blur of the Background"
+msgstr "Bakgrundens oskärpa"
+
+msgid "Light of the Background"
+msgstr "Bakgrundens ljus"
+
+msgid "Background without Color"
+msgstr "Bakgrund utan färg"
+
+msgid "Hardness of the Edge"
+msgstr "Kantens hårdhet"
+
+msgid "Skin Retouch"
+msgstr "Hudretuschering"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Gör ansiktets hud slät och jämn och ögonen klarare. Hår, läppar och ögonbryn förblir skarpa."
+
+msgid "Pores"
+msgstr "Porer"
+
+msgid "Even Tone"
+msgstr "Jämn hudton"
+
+msgid "Eyes"
+msgstr "Ögon"
+
+msgid "Equalizer and Dynamics"
+msgstr "Equalizer och dynamik"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "En equalizer med sex band, en grind, en kompressor och en limiter. Den ändras i Inspektören."
+
+msgid "Moving Title"
+msgstr "Animerad titel"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Text som kommer, rör sig och försvinner. Den ändras i Inspektören."
+
+msgid "Alone"
+msgstr "Utan bild"
+
+msgid "Clear Voice"
+msgstr "Klar röst"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Behåller rösten och tar bort bullret runt omkring: vind, trafik, en fläkt, en folkmassa. Ett neuralt nätverk gör det, även medan filmen spelas."
+
+msgid "Without Noise"
+msgstr "Utan brus"
+
+msgid "Even Loudness"
+msgstr "Jämn ljudstyrka"
+
+msgid "Burn Away"
+msgstr "Bränn bort"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Bilden bränns bort och visar nästa."
+
+msgid "Size of the Pieces"
+msgstr "Bitarnas storlek"
+
+msgid "Depth Reveal"
+msgstr "Djupavslöjande"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Nästa tagning träder fram från det mest avlägsna till det närmaste, med en glödande kant. Ett neuralt nätverk hittar avstånden."
+
+msgid "A flash of a camera."
+msgstr "En kamerablixt."
+
+msgid "Rack Focus"
+msgstr "Fokusskifte"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Skärpan flyttas från en tagning till nästa, som med ett objektiv. Ett neuralt nätverk hittar avstånden."
+
+msgid "Light Leak"
+msgstr "Ljusläckage"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Varmt ljus faller in i kameran och lämnar nästa tagning efter sig."
+
+msgid "Right,Left"
+msgstr "Höger,Vänster"
+
+msgid "Person Stays"
+msgstr "Personen stannar kvar"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Platsen runt personen byts först; personen försvinner sist. Ett neuralt nätverk hittar människorna."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Färgerna glider isär och möts igen i nästa tagning."
+
+msgid "Glitch"
+msgstr "Störning"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Signalen bryter samman och kommer tillbaka med nästa tagning."
+
+msgid "Smooth Cut"
+msgstr "Smooth Cut"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Förenar två tagningar som liknar varandra: ett neuralt nätverk hittar vad som har flyttat sig och leder den ena över i den andra, som om det inte fanns något klipp."
+
+msgid "Soft start and end"
+msgstr "Mjuk början och slut"
+
+msgid "Large,Usual,Small"
+msgstr "Stora,Vanliga,Små"
+
+msgid "Movements"
+msgstr "Rörelser"
+
+msgid "Fly Through"
+msgstr "Genomflygning"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Kameran flyger genom bilden, förbi det nära, in i nästa tagning. Ett neuralt nätverk hittar avstånden."
+
+msgid "Spin"
+msgstr "Snurr"
+
+msgid "The camera turns over into the next shot."
+msgstr "Kameran slår runt in i nästa tagning."
+
+msgid "Whip Pan"
+msgstr "Svepande kameraryck"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Kameran kastas åt sidan och landar i nästa tagning."
+
+msgid "Right,Left,Up,Down"
+msgstr "Höger,Vänster,Upp,Ned"
+
+msgid "Zoom Through"
+msgstr "Genomzoomning"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "En snabb zoomning från en tagning in i nästa."
+
+msgid "In,Out"
+msgstr "In,Ut"

@@ -1522,23 +1522,8 @@ msgstr ""
 msgid "Apply Contrast Adaptive Sharpen filter to video stream."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_cas.xml:8
-#: data/effects/avfilter/avfilter_crossfeed.xml:10
-#: data/effects/avfilter/avfilter_fspp.xml:15
-#: data/effects/avfilter/avfilter_gradfun.xml:11
-#: data/effects/avfilter/avfilter_histeq.xml:8
-#: data/effects/avfilter/avfilter_huesaturation.xml:26
-#: data/effects/avfilter/avfilter_noise.xml:11
-#: data/effects/avfilter/avfilter_noise.xml:39
-#: data/effects/avfilter/avfilter_noise.xml:53
-#: data/effects/avfilter/avfilter_noise.xml:67
-#: data/effects/avfilter/avfilter_normalize.xml:24
-#: data/effects/frei0r/frei0r_normaliz0r.xml:24
-#: data/effects/frei0r/frei0r_squigglevision.xml:8
-#, fuzzy, kde-format
-#| msgid "Stretch"
 msgid "Strength"
-msgstr "Επιμήκυνση"
+msgstr "Ένταση"
 
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
@@ -9946,12 +9931,8 @@ msgstr "Τελική ανακλαστικότητα"
 msgid "Offset"
 msgstr "Μετατόπιση"
 
-#: data/effects/frei0r/frei0r_cairogradient.xml:39
-#: data/effects/frei0r/frei0r_softglow.xml:9
-#, fuzzy, kde-format
-#| msgid "Title module"
 msgid "Blend Mode"
-msgstr "Άρθρωμα τίτλου"
+msgstr "Λειτουργία ανάμειξης"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:40
 #: data/transitions/frei0r/frei0r_cairoaffineblend.xml:26
@@ -12095,13 +12076,6 @@ msgstr "Εκκαθάριση της λανθάνουσας μνήμης"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr ""
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "Επαναφορά"
 
@@ -19622,10 +19596,8 @@ msgstr ""
 msgid "Silent,1kHz beep before end,1kHz beep each second"
 msgstr ""
 
-#: data/generators/count.xml:18
-#, kde-format
 msgid "Sound"
-msgstr ""
+msgstr "Ήχος"
 
 #: data/generators/count.xml:21
 #, fuzzy, kde-format
@@ -19689,10 +19661,8 @@ msgstr ""
 msgid "Grain and Noise"
 msgstr ""
 
-#: data/kdenliveeffectscategory.rc:22
-#, fuzzy, kde-format
 msgid "Utilities"
-msgstr "Ποιότητα"
+msgstr "Βοηθήματα"
 
 #: data/kdenliveeffectscategory.rc:26
 #, fuzzy, kde-format
@@ -21996,10 +21966,6 @@ msgstr "C"
 msgid "No audio"
 msgstr "Εξαγωγή σε"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -22047,9 +22013,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "L"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -23721,14 +23684,9 @@ msgctxt "@info:tooltip play a video or audio file"
 msgid "Play media"
 msgstr "Αναπαραγωγή ζώνης"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, fuzzy, kde-format
-#| msgid "Switch monitor"
 msgid "Unmute"
-msgstr "Εναλλαγή επισκόπησης"
+msgstr "Κατάργηση σίγασης"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
 msgstr "Σίγαση"
 
@@ -27109,26 +27067,43 @@ msgstr ""
 msgid "Open Project…"
 msgstr "Άνοιγμα έργου…"
 
+#: src/dialogs/Splash.qml:334
+#, fuzzy, kde-format
+#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Άνοιγμα πρόσφατων"
+msgstr "Άνοιγμα εγγράφου"
 
+#: src/dialogs/Splash.qml:342
+#, fuzzy, kde-format
+#| msgid "Render Project"
 msgid "Clear History of Recent Projects"
-msgstr "Καθαρισμός ιστορικού πρόσφατων έργων"
+msgstr "Υλοποίηση βίντεο έργου"
 
 msgid "Remove file from list"
 msgstr "Αφαίρεση αρχείου από τη λίστα"
 
+#: src/dialogs/Splash.qml:477
+#, fuzzy, kde-format
+#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "Νέο έργο…"
+msgstr "Αρχειοθέτηση έργου…"
 
+#: src/dialogs/Splash.qml:505
+#, fuzzy, kde-format
+#| msgid "Video Profile"
 msgid "New From Profile"
-msgstr "Νέο από προφίλ"
+msgstr "Προφίλ βίντεο"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Καθαρισμός ιστορικού πρόσφατων προφίλ"
+msgstr ""
 
+#: src/dialogs/Splash.qml:607
+#, fuzzy, kde-format
+#| msgid "Delete transition from clip"
 msgid "Remove profile from list"
-msgstr "Αφαίρεση προφίλ από τη λίστα"
+msgstr "Διαγραφή μετάβασης από το κλιπ"
 
 msgid "Show on Startup"
 msgstr "Εμφάνιση κατά την εκκίνηση"
@@ -27136,23 +27111,37 @@ msgstr "Εμφάνιση κατά την εκκίνηση"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Το Favor Cut κατέρρευσε στην τελευταία εκκίνηση. Επαναφορά ρυθμίσεων και επανεκκίνηση;"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr "Βοηθήστε μας να κάνουμε το Favor Cut ακόμη καλύτερο"
+msgstr ""
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
-msgstr "Συνεισφορά…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
-msgstr "Δωρεά…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:824
+#, fuzzy, kde-format
+#| msgid "Required for Kdenlive"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Καλώς ορίσατε στη γρήγορη ρύθμιση του Favor Cut</h3>"
+msgstr "Απαιτείται για το Favor Cut"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "Χρήση πάντα σκούρου θέματος χρωμάτων"
+msgstr ""
 
+#: src/dialogs/Splash.qml:842
+#, fuzzy, kde-format
+#| msgid "Default Profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>Προεπιλεγμένο προφίλ έργου</b>"
+msgstr "Προκαθορισμένο προφίλ"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27163,20 +27152,39 @@ msgstr "Ανάλυση"
 msgid "Frame Rate"
 msgstr "Συχνότητα καρέ"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
-msgstr "Πεπλεγμένο"
+msgstr "Πεπλεγμένo"
 
+#: src/dialogs/Splash.qml:1028
+#, fuzzy, kde-format
+#| msgid "Video tracks"
 msgid "Video Tracks"
 msgstr "Κομμάτια βίντεο"
 
+#: src/dialogs/Splash.qml:1037
+#, fuzzy, kde-format
+#| msgid "Audio tracks"
 msgid "Audio Tracks"
-msgstr "Κομμάτια ήχου"
+msgstr "Ηχητικά κομμάτια"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "Αυτό μπορεί πάντα να αλλάξει αργότερα στις Ρυθμίσεις."
+msgstr ""
 
+#: src/dialogs/Splash.qml:1089
+#, fuzzy, kde-format
+#| msgid "Document to open"
 msgid "Check Online Documentation"
-msgstr "Προβολή τεκμηρίωσης στο διαδίκτυο"
+msgstr "Έγγραφο για άνοιγμα"
 
 msgid "Start Editing"
 msgstr "Έναρξη επεξεργασίας"
@@ -28373,11 +28381,8 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "Το αρχείο υπάρχει ήδη. Επιθυμείτε την αντικατάστασή του;"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2421
-#, fuzzy, kde-format
-#| msgid "Overwrite mode"
 msgid "Overwrite"
-msgstr "Λειτουργία αντικατάστασης"
+msgstr "Αντικατάσταση από πάνω"
 
 #: src/doc/documentvalidator.cpp:2586
 #, kde-format
@@ -30985,11 +30990,8 @@ msgstr ""
 msgid "Multicam"
 msgstr ""
 
-#: src/mainwindow.cpp:2419
-#, fuzzy, kde-format
-#| msgid "Interpolation"
 msgid "Insert"
-msgstr "Παρεμβολή"
+msgstr "Εισαγωγή"
 
 msgid "Scopes"
 msgstr "Παλμογράφοι"
@@ -38075,19 +38077,11 @@ msgstr "Χρήση φακέλου έργου"
 msgid "Speech recognition"
 msgstr "Επιλογή μετάβασης"
 
-#: src/timeline2/view/qml/SubtitleTrackHead.qml:131
-#: src/timeline2/view/qml/TrackHead.qml:413
-#, fuzzy, kde-format
-#| msgid "Show log"
 msgid "Show"
-msgstr "Προβολή καταγραφής"
+msgstr "Εμφάνιση"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_mouse)
-#: src/timeline2/view/qml/SubtitleTrackHead.qml:131
-#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:361
-#, kde-format
 msgid "Hide"
-msgstr ""
+msgstr "Απόκρυψη"
 
 #: src/timeline2/view/qml/Timeline.qml:891
 #: src/timeline2/view/qml/Timeline.qml:901
@@ -38153,10 +38147,8 @@ msgid ""
 "<b>Shift</b> to collapse/expand all tracks of the same type (audio/video)"
 msgstr ""
 
-#: src/timeline2/view/qml/TrackHead.qml:263
-#, kde-format
 msgid "Minimize"
-msgstr ""
+msgstr "Ελαχιστοποίηση"
 
 #: src/timeline2/view/qml/TrackHead.qml:263
 #, fuzzy, kde-format
@@ -44734,9 +44726,22 @@ msgstr ""
 msgid "Made from Kdenlive"
 msgstr "Βασισμένο στο Kdenlive"
 
+msgid "Phone"
+msgstr "Τηλέφωνο"
+
+msgid "All Settings…"
+msgstr "Όλες οι ρυθμίσεις…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Υλικό"
+
+msgid "Neural"
+msgstr "Νευρωνικά"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Δεν βρέθηκε τίποτα"
 
 msgid "Show in Folder"
 msgstr "Εμφάνιση στον φάκελο"
@@ -44796,9 +44801,6 @@ msgstr "Όνομα αρχείου"
 msgid "What to Export"
 msgstr "Τι θα εξαχθεί"
 
-msgid "All Settings…"
-msgstr "Όλες οι ρυθμίσεις…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Δεν είναι δυνατή η δημιουργία τέτοιου αρχείου εδώ: λείπει ο κωδικοποιητής"
 
@@ -44816,11 +44818,123 @@ msgstr "Υψηλή"
 
 msgctxt "quality"
 msgid "Medium"
-msgstr "Μεσαίο"
+msgstr "Μέτρια"
 
 msgctxt "quality"
 msgid "Small File"
 msgstr "Μικρό αρχείο"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Αντικατάσταση"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Ανάλυση"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Διάρκεια"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Χρωματικός χώρος"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Κανάλια"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Μέγεθος αρχείου"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Αρχείο"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Προσωπικός φάκελος"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Βίντεο"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Εικόνες"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Μουσική"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Λήψεις"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Επιφάνεια εργασίας"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Δίσκοι"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Πίσω"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Αντιστροφή"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Απόχρωση"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Κορεσμός"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Πλάτος"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Ύψος"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Οριζόντια"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Κατακόρυφα"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Απαλότητα"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Καμπύλες"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Παράθυρο"
 
 msgctxt "settings"
 msgid "Processor"
@@ -44892,7 +45006,7 @@ msgstr "%1 · αναλαμβάνει τα νευρωνικά εφέ, οι κάρ
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Υπερανάλυση από 360p σε 1440p: %1 καρέ ανά δευτερόλεπτο · αναλαμβάνει το %2% της εργασίας"
+msgstr "Super Scale από 360p σε 1440p: %1 καρέ ανά δευτερόλεπτο · παίρνει το %2% της εργασίας"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -44994,6 +45108,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Πανοραμική"
@@ -45001,8 +45119,116 @@ msgstr "Πανοραμική"
 msgid "Left / Right"
 msgstr "Αριστερά / δεξιά"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ισοσταθμιστής"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Προρρυθμίσεις"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Φωνή"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Θερμό"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Τηλέφωνο"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Έκδοση"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Τίτλος"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Στοίχιση"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Αριστερά"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Κέντρο"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Δεξιά"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Χρώμα"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Σκίαση"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Κανονική"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Οθόνη"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Προσθήκη"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Πάνω από το παιχνίδι"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Άλλο"
+
 msgid "Select a clip to change it"
 msgstr "Επιλέξτε ένα κλιπ για να το αλλάξετε"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Κυματομορφή"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Διανυσματοσκόπιο"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Ιστόγραμμα"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Μετονομασία…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Διαγραφή"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Ζωηρό"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Εμφάνιση στον φάκελο"
 
 msgctxt "page"
 msgid "Media"
@@ -45021,6 +45247,38 @@ msgstr "Επιθεωρητής"
 msgid "Export"
 msgstr "Εξαγωγή"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Σίγαση"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Απαλά"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Πληκτρολόγηση"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Τίτλος"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Προσθήκη μετάβασης"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Αντίθεση"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Σκιές"
@@ -45032,6 +45290,10 @@ msgstr "Γάμμα"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Ενίσχυση"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Μετατόπιση"
 
 msgctxt "page"
 msgid "Edit"
@@ -45064,14 +45326,17 @@ msgstr "Εργαλείο ολίσθησης"
 msgid "Save zone"
 msgstr "Αποθήκευση ζώνης"
 
-msgid "Neural"
-msgstr "Νευρωνικά"
+msgid "Warmth"
+msgstr "Ζεστασιά"
 
 msgid "Smooth Motion"
 msgstr "Ομαλή κίνηση"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Ένα νευρωνικό δίκτυο σχεδιάζει τα καρέ που λείπουν από ένα κλιπ σε αργή κίνηση ή με χαμηλό ρυθμό καρέ."
+
+msgid "Light"
+msgstr "Φωτεινό"
 
 msgid "Super Scale"
 msgstr "Υπερανάλυση"
@@ -45084,3 +45349,956 @@ msgstr "Λεπτομέρεια"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Αυτόματη,Ελαφριά,Γρήγορη,Βέλτιστη"
+
+msgid "Glow"
+msgstr "Λάμψη"
+
+msgid "Flash"
+msgstr "Φλας"
+
+msgid "Prism"
+msgstr "Πρίσμα"
+
+msgid "Favor Cut has been updated"
+msgstr "Το Favor Cut ενημερώθηκε"
+
+msgid "New Project"
+msgstr "Νέο έργο"
+
+msgid "Projects"
+msgstr "Έργα"
+
+msgid "The file is not there"
+msgstr "Το αρχείο δεν βρίσκεται εκεί"
+
+msgid "No project with such a name"
+msgstr "Δεν υπάρχει έργο με αυτό το όνομα"
+
+msgid "Welcome! What is your first film?"
+msgstr "Καλώς ορίσατε! Ποια είναι η πρώτη σας ταινία;"
+
+msgid "Wide"
+msgstr "Ευρεία"
+
+msgid "Computer and TV"
+msgstr "Υπολογιστής και τηλεόραση"
+
+msgid "Posts"
+msgstr "Αναρτήσεις"
+
+msgid "Cinema"
+msgstr "Κινηματογράφος"
+
+msgid "Extra wide"
+msgstr "Πολύ ευρεία"
+
+msgid "OSS with DMA access"
+msgstr "OSS με πρόσβαση DMA"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Όλα τα έργα"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Εισαγωγή"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Αντικατάσταση από πάνω"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Τοποθέτηση από πάνω"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Προσθήκη στο τέλος"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Δεν υπάρχει κλιπ κάτω από την κεφαλή αναπαραγωγής για αντικατάσταση"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Το νέο κλιπ είναι πιο σύντομο από εκείνο που θα αντικατασταθεί"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Δεν ήταν δυνατή η τοποθέτηση του κλιπ στη γραμμή χρόνου"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Επιλέξτε πρώτα ένα κλιπ στη συλλογή μέσων"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Σελίδα: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Προσθήκη κόμβου"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Απενεργοποίηση ή ενεργοποίηση του κόμβου"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Απενεργοποίηση ή ενεργοποίηση όλων των κόμβων"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Καρέ ανά δευτερόλεπτο"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Κωδικοποιητής βίντεο"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bit"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Κωδικοποιητής ήχου"
+
+msgid "Mono"
+msgstr "Μονοφωνικό"
+
+msgid "Stereo"
+msgstr "Στερεοφωνικό"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Στη γραμμή χρόνου"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Πρόχειροι φάκελοι"
+
+msgid "Do Not Keep at Hand"
+msgstr "Αφαίρεση από τους πρόχειρους"
+
+msgid "Add to Media Pool"
+msgstr "Προσθήκη στη συλλογή μέσων"
+
+msgid "Keep Folder at Hand"
+msgstr "Να μένει ο φάκελος πρόχειρος"
+
+msgid "No films, sounds or pictures here"
+msgstr "Εδώ δεν υπάρχουν ταινίες, ήχοι ή εικόνες"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Πάνω"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Αλλαγή κόμβου χρώματος"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Προσθήκη κόμβου χρώματος"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Εναλλαγή κόμβου χρώματος"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Επαναφορά όλων των κόμβων χρώματος"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Το παράθυρο μπορεί να ακολουθεί μόνο σε ταινία που παίζει προς τα εμπρός"
+
+msgid "The film could not be read"
+msgstr "Δεν ήταν δυνατή η ανάγνωση της ταινίας"
+
+msgid "What the window follows was lost"
+msgstr "Το παράθυρο έχασε αυτό που ακολουθούσε"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Εφαρμογή διόρθωσης χρώματος"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Απόχρωση προς απόχρωση"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Απόχρωση προς κορεσμό"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Απόχρωση προς φωτεινότητα"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Φωτεινότητα προς κορεσμό"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Κορεσμός προς κορεσμό"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Επιλογή χρώματος"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Επισήμανση"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Φωτεινότητα"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Προσδιοριστής χρώματος"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Έξυπνο καδράρισμα"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Παρακολούθηση προσώπου"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Λειτουργία ανάμειξης"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Καθαρή φωνή"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Χωρίς θόρυβο"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Ομοιόμορφη ένταση"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Λαμπερός"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Δυναμική"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Συμπιεστής"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Αναλογία"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Ατάκα"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Αντιστάθμιση"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Πύλη θορύβου"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Περιοριστής"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Κίνηση"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Ρυθμός"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Πάχος"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Δεύτερο χρώμα"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Επίπεδο"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Πίσω από το άτομο"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Κείμενο του τίτλου"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Αλλαγή τίτλου"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Το καδράρισμα μπορεί να ακολουθεί πρόσωπο μόνο σε ταινία που παίζει προς τα εμπρός"
+
+msgid "Follow the face"
+msgstr "Καδράρισμα στο πρόσωπο"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Αλλαγή ήχου"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Αναζήτηση προσώπων: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Αλλαγή λειτουργίας ανάμειξης"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Σκούρυνση"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Πολλαπλασιασμός"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Κάψιμο χρώματος"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Άνοιγμα"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Αποφυγή χρώματος"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Απαλό φως"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Σκληρό φως"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Διαφορά"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Αποκλεισμός"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "Parade"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "Δεν βρέθηκε το αρχείο LUT: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Απενεργοποίηση"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Ενεργοποίηση"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Αφαίρεση LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Επαναφορά όλων"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Κόμβοι"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Μετακινήστε την κεφαλή σε ένα κλιπ για να διορθώσετε το χρώμα του"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Μετακινήστε έναν τροχό ή μια καμπύλη: ο πρώτος κόμβος εμφανίζεται μόνος του"
+
+msgid "Remove Keyframe"
+msgstr "Αφαίρεση καρέ-κλειδιού"
+
+msgid "Add Keyframe"
+msgstr "Προσθήκη καρέ-κλειδιού"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Ιχνηλάτηση προς τα πίσω"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Διακοπή ιχνηλάτησης"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Ιχνηλάτηση προς τα εμπρός"
+
+msgid "First put a window on what is to be followed"
+msgstr "Πρώτα βάλτε ένα παράθυρο σε αυτό που θα ακολουθηθεί"
+
+msgid "Remove All Keyframes"
+msgstr "Αφαίρεση όλων των καρέ-κλειδιών"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Εκκαθάριση ιχνηλάτησης"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Εφαρμογή του χρώματος αυτού του κλιπ"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Κινηματογράφος"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Ζεστό απόγευμα"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Κρύα νύχτα"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Ξεθωριασμένο φιλμ"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Ασημί"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Ασπρόμαυρο"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Ροζ"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Δάσος"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Νέον"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Παλιά φωτογραφία"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Καθαρή επιδερμίδα"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Δεν είναι πίνακας χρωμάτων: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Προσθήκη αρχείων LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Πίνακες χρωμάτων"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Φύλαξη αυτού του καρέ και του χρώματός του"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Το διπλό κλικ εφαρμόζει το χρώμα"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Εφαρμογή χρώματος"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Προσθήκη στους κόμβους"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Διαγραφή στατικού καρέ"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Στυλ"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Στατικά καρέ"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Αφήστε εδώ αρχεία .cube ή πατήστε το συν πιο πάνω"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Η κάμερα πάνω φυλάει ένα καρέ μαζί με το χρώμα του"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Τίτλοι"
+
+msgid "No face was found in the clip"
+msgstr "Δεν βρέθηκε πρόσωπο στο κλιπ"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Ανύψωση"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Ευρυχωρία"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Μπάρα"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Πλακίδια"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Νέον"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Πηδήματα"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Μισά"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Glitch"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Λάμψη"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Περίγραμμα"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Γέμισμα"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Κύμα"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Πρόσκρουση"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Τίτλοι τέλους"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Γυαλί"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Προσθήκη τίτλου"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Τίτλοι"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Κάτω τίτλοι"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Ζωηροί"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Τέλος της ταινίας"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Ο τίτλος σας"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Δεύτερη γραμμή"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Σκηνοθεσία\nΤο όνομά σας\n\nΜουσική\nΤο όνομά σας\n\nΕυχαριστούμε που παρακολουθήσατε"
+
+msgid "Timeline View Options"
+msgstr "Επιλογές προβολής γραμμής χρόνου"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Ψαλίδισμα"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Λεπίδα"
+
+msgid "Jump to Start"
+msgstr "Μετάβαση στην αρχή"
+
+msgid "Play Reverse"
+msgstr "Αναπαραγωγή ανάποδα"
+
+msgid "Jump to End"
+msgstr "Μετάβαση στο τέλος"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Θερμοκρασία"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Χροιά"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Άξονας"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Μεσαία λεπτομέρεια"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Ενίσχυση χρώματος"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Σκιές"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Φωτεινά σημεία"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Μίξη φωτειν."
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Καμπύλες, επιλογή, παράθυρο"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Κλιπ"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Συλλογή"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Κλιπ"
+
+msgid "Audio Waveforms"
+msgstr "Κυματομορφές ήχου"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Ήχος %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Βίντεο %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Πώς επικάθεται η εικόνα στα κομμάτια από κάτω. Αλλάζει στον Επιθεωρητή."
+
+msgid "Bring Back Color"
+msgstr "Επαναφορά χρώματος"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Χρωματίζει ασπρόμαυρη ταινία: ένα νευρωνικό δίκτυο ξέρει τι χρώμα έχουν το δέρμα, ο ουρανός, το γρασίδι και το ξύλο."
+
+msgid "Steadiness"
+msgstr "Σταθερότητα χρώματος"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Κρατά μόνο ό,τι είναι πιο κοντά από μια απόσταση ή δείχνει τον χάρτη αποστάσεων."
+
+msgid "Only what is near,Map of distances"
+msgstr "Μόνο τα κοντινά,Χάρτης αποστάσεων"
+
+msgid "Result"
+msgstr "Αποτέλεσμα"
+
+msgid "Nearness"
+msgstr "Εγγύτητα"
+
+msgid "Hide Faces"
+msgstr "Απόκρυψη προσώπων"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Βρίσκει πρόσωπα και τα καλύπτει όσο κινούνται."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Θόλωμα,Μωσαϊκό,Μαύρο"
+
+msgid "Cover"
+msgstr "Κάλυψη με"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Όλα,Όλα εκτός από το κύριο,Μόνο το κύριο"
+
+msgid "Whose"
+msgstr "Ποια πρόσωπα"
+
+msgid "Color in Focus"
+msgstr "Χρώμα στην εστίαση"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Μόνο ό,τι είναι εστιασμένο κρατά το χρώμα και το φως του."
+
+msgid "What stands at the point,A distance"
+msgstr "Αυτό που είναι στο σημείο,Μια απόσταση"
+
+msgid "Focus On"
+msgstr "Εστίαση σε"
+
+msgid "Point X"
+msgstr "Σημείο X"
+
+msgid "Point Y"
+msgstr "Σημείο Y"
+
+msgid "Depth in Focus"
+msgstr "Βάθος πεδίου"
+
+msgid "Fog"
+msgstr "Ομίχλη"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Βάζει ομίχλη στην εικόνα: όσο πιο μακριά είναι κάτι, τόσο λιγότερο φαίνεται."
+
+msgid "Density"
+msgstr "Πυκνότητα"
+
+msgid "Clear Near the Camera"
+msgstr "Καθαρά κοντά στην κάμερα"
+
+msgid "Color Node"
+msgstr "Κόμβος χρώματος"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Ένας κόμβος της σελίδας Χρώμα: τροχοί, καμπύλες, προσδιοριστής χρώματος και παράθυρο. Αλλάζει σε εκείνη τη σελίδα."
+
+msgid "Grade"
+msgstr "Διόρθωση χρώματος"
+
+msgid "Lens Blur"
+msgstr "Θόλωμα φακού"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Θολώνει ό,τι είναι πιο κοντά ή πιο μακριά από την εστίαση, όπως ένας ακριβός φακός. Τις αποστάσεις τις βρίσκει ένα νευρωνικό δίκτυο."
+
+msgid "Light in the Dark"
+msgstr "Φως στο σκοτάδι"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Ανοίγει τις σκιές μιας σκοτεινής ταινίας. Ο ουρανός και οι λάμπες δεν καίγονται και ο θόρυβος δεν αυξάνεται."
+
+msgid "Deep Black"
+msgstr "Βαθύ μαύρο"
+
+msgid "Against Noise"
+msgstr "Κατά του θορύβου"
+
+msgid "Person and Background"
+msgstr "Άτομο και φόντο"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Αποκόπτει ανθρώπους από το φόντο χωρίς πράσινη οθόνη. Το φόντο φεύγει, θολώνει, παίρνει χρώμα ή αλλάζει."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Αφαίρεση,Αλλαγή,Χρώμα,Μόνο το φόντο"
+
+msgid "Blur of the Background"
+msgstr "Θόλωμα του φόντου"
+
+msgid "Light of the Background"
+msgstr "Φως του φόντου"
+
+msgid "Background without Color"
+msgstr "Φόντο χωρίς χρώμα"
+
+msgid "Hardness of the Edge"
+msgstr "Σκληρότητα άκρης"
+
+msgid "Skin Retouch"
+msgstr "Ρετούς δέρματος"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Κάνει το δέρμα του προσώπου λείο και ομοιόμορφο και τα μάτια πιο καθαρά. Μαλλιά, χείλη και φρύδια μένουν ευκρινή."
+
+msgid "Pores"
+msgstr "Πόροι"
+
+msgid "Even Tone"
+msgstr "Ομοιόμορφος τόνος"
+
+msgid "Eyes"
+msgstr "Μάτια"
+
+msgid "Equalizer and Dynamics"
+msgstr "Ισοσταθμιστής και δυναμική"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Ισοσταθμιστής έξι ζωνών, πύλη θορύβου, συμπιεστής και περιοριστής. Αλλάζει στον Επιθεωρητή."
+
+msgid "Moving Title"
+msgstr "Κινούμενος τίτλος"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Κείμενο που έρχεται, κινείται και φεύγει. Αλλάζει στον Επιθεωρητή."
+
+msgid "Alone"
+msgstr "Χωρίς εικόνα"
+
+msgid "Clear Voice"
+msgstr "Καθαρή φωνή"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Αφήνει τη φωνή και βγάζει τον θόρυβο γύρω της: άνεμο, κίνηση, ανεμιστήρα, πλήθος. Το κάνει ένα νευρωνικό δίκτυο, και κατά την αναπαραγωγή."
+
+msgid "Without Noise"
+msgstr "Χωρίς θόρυβο"
+
+msgid "Even Loudness"
+msgstr "Ομοιόμορφη ένταση"
+
+msgid "Burn Away"
+msgstr "Κάψιμο"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Η εικόνα καίγεται και δείχνει την επόμενη."
+
+msgid "Size of the Pieces"
+msgstr "Μέγεθος κομματιών"
+
+msgid "Depth Reveal"
+msgstr "Αποκάλυψη σε βάθος"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Το επόμενο πλάνο εμφανίζεται από το πιο μακρινό προς το πιο κοντινό, με φωτεινή άκρη. Τις αποστάσεις τις βρίσκει ένα νευρωνικό δίκτυο."
+
+msgid "A flash of a camera."
+msgstr "Το φλας μιας φωτογραφικής μηχανής."
+
+msgid "Rack Focus"
+msgstr "Μετατόπιση εστίασης"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Η εστίαση φεύγει από το ένα πλάνο και πηγαίνει στο επόμενο, όπως με φακό. Τις αποστάσεις τις βρίσκει ένα νευρωνικό δίκτυο."
+
+msgid "Light Leak"
+msgstr "Διαρροή φωτός"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Ζεστό φως μπαίνει στην κάμερα και αφήνει πίσω του το επόμενο πλάνο."
+
+msgid "Right,Left"
+msgstr "Δεξιά,Αριστερά"
+
+msgid "Person Stays"
+msgstr "Το άτομο μένει"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Πρώτα αλλάζει ο χώρος γύρω από το άτομο· το άτομο φεύγει τελευταίο. Τους ανθρώπους τους βρίσκει ένα νευρωνικό δίκτυο."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Τα χρώματα χωρίζουν και ξανασμίγουν στο επόμενο πλάνο."
+
+msgid "Glitch"
+msgstr "Παρεμβολές"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Το σήμα διαλύεται και επιστρέφει με το επόμενο πλάνο."
+
+msgid "Smooth Cut"
+msgstr "Ομαλή κοπή"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Ενώνει δύο παρόμοια πλάνα: ένα νευρωνικό δίκτυο βρίσκει τι κινήθηκε ανάμεσά τους και οδηγεί το ένα στο άλλο, σαν να μην υπήρξε κοπή."
+
+msgid "Soft start and end"
+msgstr "Απαλή αρχή και τέλος"
+
+msgid "Large,Usual,Small"
+msgstr "Μεγάλες,Κανονικές,Μικρές"
+
+msgid "Movements"
+msgstr "Κινήσεις"
+
+msgid "Fly Through"
+msgstr "Πτήση μέσα από το πλάνο"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Η κάμερα πετά μέσα από την εικόνα, πλάι σε ό,τι είναι κοντά, ως το επόμενο πλάνο. Τις αποστάσεις τις βρίσκει ένα νευρωνικό δίκτυο."
+
+msgid "Spin"
+msgstr "Περιστροφή"
+
+msgid "The camera turns over into the next shot."
+msgstr "Η κάμερα αναποδογυρίζει στο επόμενο πλάνο."
+
+msgid "Whip Pan"
+msgstr "Απότομο πανοραμίκ"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Η κάμερα τινάζεται στο πλάι και προσγειώνεται στο επόμενο πλάνο."
+
+msgid "Right,Left,Up,Down"
+msgstr "Δεξιά,Αριστερά,Πάνω,Κάτω"
+
+msgid "Zoom Through"
+msgstr "Ζουμ διαμέσου"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Ένα γρήγορο ζουμ από το ένα πλάνο στο επόμενο."
+
+msgid "In,Out"
+msgstr "Μέσα,Έξω"

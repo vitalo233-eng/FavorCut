@@ -524,7 +524,7 @@ function getTrackColor(audio, header) {
     readonly property int collapsedHeight: Math.max(28, K.UiUtils.baseSizeMedium * 1.8)
     readonly property int minHeaderWidth: Math.max(190, 6 * collapsedHeight)
     readonly property bool autoTrackHeight: root.timeline.autotrackHeight
-    readonly property color selectedTrackColor: Qt.rgba(activePalette.highlight.r, activePalette.highlight.g, activePalette.highlight.b, 0.2)
+    readonly property color selectedTrackColor: Qt.rgba(activePalette.highlight.r, activePalette.highlight.g, activePalette.highlight.b, 0.11)
     readonly property color frameColor: Qt.rgba(activePalette.shadow.r, activePalette.shadow.g, activePalette.shadow.b, 0.5)
     property int headerWidth: Math.max(minHeaderWidth, root.timeline.headerWidth())
     property bool blockAutoScroll: false
@@ -1868,7 +1868,7 @@ function getTrackColor(audio, header) {
                             id: playhead
                             height: Math.round(K.UiUtils.baseSizeMedium * .8)
                             width: Math.round(K.UiUtils.baseSizeMedium * 1.2)
-                            color: activePalette.windowText
+                            color: K.UiUtils.playhead
                             visible: cursor.visible
                             anchors.bottom: parent.bottom
                             anchors.bottomMargin: ruler.zoneHeight - 1
@@ -1878,7 +1878,7 @@ function getTrackColor(audio, header) {
                         Rectangle {
                             // Vertical line over ruler zone
                             id: rulerCursor
-                            color: root.textColor
+                            color: K.UiUtils.playhead
                             width: 1
                             height: ruler.zoneHeight - 1
                             visible: cursor.visible
@@ -2375,7 +2375,20 @@ function getTrackColor(audio, header) {
                         Rectangle {
                             id: cursor
                             visible: root.consumerPosition > -1
-                            color: root.textColor
+                            color: K.UiUtils.playhead
+                            Rectangle {
+                                // Its light
+                                anchors.horizontalCenter: parent.horizontalCenter
+                                height: parent.height
+                                width: 13
+                                opacity: 0.55
+                                gradient: Gradient {
+                                    orientation: Gradient.Horizontal
+                                    GradientStop { position: 0.0; color: "transparent" }
+                                    GradientStop { position: 0.5; color: Qt.rgba(1, 0.35, 0.31, 0.5) }
+                                    GradientStop { position: 1.0; color: "transparent" }
+                                }
+                            }
                             width: 1
                             opacity: 1
                             height: tracksContainerArea.height

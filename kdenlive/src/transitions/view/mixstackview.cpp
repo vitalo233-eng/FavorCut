@@ -24,7 +24,7 @@ MixStackView::MixStackView(QWidget *parent)
     : AssetParameterView(parent)
 {
     // Position widget
-    m_position = new PositionWidget(i18n("Position"), 0, 0, 0);
+    m_position = new PositionWidget(QString(), 0, 0, 0);
     // Duration widget
     m_durationLayout = new QHBoxLayout;
     m_duration = new TimecodeDisplay(this);

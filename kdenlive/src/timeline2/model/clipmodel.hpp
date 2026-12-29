@@ -66,6 +66,8 @@ public:
      */
     const QString getProperty(const QString &name) const override;
     int getIntProperty(const QString &name) const;
+    /** @brief The moving title this clip is, as its effect keeps it; empty for others. */
+    QString movingTitle() const;
     /** @brief returns the bin clip name
      */
     const QString clipName() const;

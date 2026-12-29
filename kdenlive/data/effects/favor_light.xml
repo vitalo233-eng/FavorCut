@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_light" id="favor_light" type="video">
+    <name>Light in the Dark</name>
+    <description>Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow.</description>
+    <author>FavorOS</author>
+    <parameter type="animated" name="amount" default="70" min="0" max="100" decimals="0" suffix="%">
+        <name>Strength</name>
+    </parameter>
+    <parameter type="animated" name="black" default="60" min="0" max="100" decimals="0" suffix="%">
+        <name>Deep Black</name>
+    </parameter>
+    <parameter type="animated" name="clean" default="50" min="0" max="100" decimals="0" suffix="%">
+        <name>Against Noise</name>
+    </parameter>
+    <parameter type="animated" name="rich" default="40" min="0" max="100" decimals="0" suffix="%">
+        <name>Saturation</name>
+    </parameter>
+</effect>

@@ -168,6 +168,9 @@ mlt_properties mlt_field_properties(mlt_field self)
 
 int mlt_field_plant_filter(mlt_field self, mlt_filter that, int track)
 {
+    // A consumer may be walking the chain in its own thread: what is taken out of it is closed right after
+    mlt_service_lock(mlt_field_service(self));
+
     // Connect the filter to the last producer
     int result = mlt_filter_connect(that, self->producer, track);
 
@@ -178,7 +181,10 @@ int mlt_field_plant_filter(mlt_field self, mlt_filter that, int track)
 
         // Reconnect tractor to new producer
         mlt_tractor_connect(self->tractor, self->producer);
+    }
+    mlt_service_unlock(mlt_field_service(self));
 
+    if (result == 0) {
         // Fire an event
         mlt_events_fire(mlt_field_properties(self), "service-changed", mlt_event_data_none());
     }
@@ -198,6 +204,9 @@ int mlt_field_plant_filter(mlt_field self, mlt_filter that, int track)
 
 int mlt_field_plant_transition(mlt_field self, mlt_transition that, int a_track, int b_track)
 {
+    // A consumer may be walking the chain in its own thread: what is taken out of it is closed right after
+    mlt_service_lock(mlt_field_service(self));
+
     // Connect the transition to the last producer
     int result = mlt_transition_connect(that, self->producer, a_track, b_track);
 
@@ -208,7 +217,10 @@ int mlt_field_plant_transition(mlt_field self, mlt_transition that, int a_track,
 
         // Reconnect tractor to new producer
         mlt_tractor_connect(self->tractor, self->producer);
+    }
+    mlt_service_unlock(mlt_field_service(self));
 
+    if (result == 0) {
         // Fire an event
         mlt_events_fire(mlt_field_properties(self), "service-changed", mlt_event_data_none());
     }
@@ -240,6 +252,8 @@ void mlt_field_close(mlt_field self)
 
 void mlt_field_disconnect_service(mlt_field self, mlt_service service)
 {
+    // A consumer may be walking the chain in its own thread: what is taken out of it is closed right after
+    mlt_service_lock(mlt_field_service(self));
     mlt_service p = mlt_service_producer(service);
     mlt_service c = mlt_service_consumer(service);
     int i;
@@ -259,5 +273,6 @@ void mlt_field_disconnect_service(mlt_field self, mlt_service service)
     default:
         break;
     }
+    mlt_service_unlock(mlt_field_service(self));
     mlt_events_fire(mlt_field_properties(self), "service-changed", mlt_event_data_none());
 }

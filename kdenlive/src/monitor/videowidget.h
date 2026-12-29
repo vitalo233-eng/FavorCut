@@ -94,6 +94,8 @@ public:
     MonitorProxy *getControllerProxy();
     bool playZone(bool startFromIn = true, bool loop = false);
     bool loopClip(std::pair<int, int> inOut);
+    /** @brief What plays goes on, but returns to the beginning at this frame; 0: it stops at the end again. */
+    void goRound(int end);
     void startConsumer();
     void stop();
     int rulerHeight() const;

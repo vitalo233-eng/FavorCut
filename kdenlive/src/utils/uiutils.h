@@ -5,10 +5,12 @@
 
 #pragma once
 
+#include <QColor>
 #include <QIcon>
 #include <QObject>
 #include <QQmlEngine>
 #include <QString>
+#include <QVariantMap>
 #include <QtQmlIntegration>
 
 class UiUtils : public QObject
@@ -19,9 +21,17 @@ class UiUtils : public QObject
 
     Q_PROPERTY(QFont fixedFont READ getFixedFont CONSTANT)
     Q_PROPERTY(QFont smallestReadableFont READ getSmallestReadableFont CONSTANT)
+    Q_PROPERTY(QVariantMap theme READ theme CONSTANT)
+    Q_PROPERTY(bool animations READ animations CONSTANT)
+    Q_PROPERTY(QColor playhead READ playhead CONSTANT)
     Q_PROPERTY(qreal baseSizeMedium READ getBaseSizeMedium CONSTANT)
 
 public:
+    /// Movement is wished for in the settings of the system.
+    bool animations() const;
+    /// Colours, and the lengths of quick and calm movements.
+    QVariantMap theme() const;
+    QColor playhead() const { return QColor(0xFF5A4F); }
     static UiUtils *instance();
     static UiUtils *create(QQmlEngine *, QJSEngine *);
 

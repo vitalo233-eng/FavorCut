@@ -6,11 +6,13 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
 #include "favor/favortheme.h"
 #include "mainwindow.h"
+#include "favor/titles.h"
+#include "favor/tools.h"
 #include "assets/assetpanel.hpp"
 #include "audiomixer/mixermanager.hpp"
 #include "bin/clipcreator.hpp"
 #include "bin/generators/generators.h"
-#include "bin/mediabrowser.h"
+#include "favor/finder.h"
 #include "bin/model/subtitlemodel.hpp"
 #include "bin/projectclip.h"
 #include "bin/projectfolder.h"
@@ -123,6 +125,10 @@ SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 #include "favor/favortheme.h"
 #include "favor/pages.h"
 #include "favor/deliver.h"
+#include "favor/editing.h"
+#include "favor/gradetools.h"
+#include "favor/meters.h"
+#include "favor/nodegraph.h"
 #include "favor/wheels.h"
 #include <QStyleFactory>
 #include <QUndoGroup>
@@ -473,7 +479,13 @@ void MainWindow::init()
     });
 
     m_mixerDock = addDock(i18n("Audio Mixer"), QStringLiteral("mixer"), pCore->mixer(), KDDockWidgets::Location_None, m_effectStackDock);
+    addDock(i18nc("panel", "Titles"), QStringLiteral("titles"), TitleCards::panel(this), KDDockWidgets::Location_None, m_effectStackDock);
     addDock(i18n("Color Wheels"), QStringLiteral("color_wheels"), new ColorWheels(this), KDDockWidgets::Location_None, m_effectStackDock);
+    addDock(i18nc("panel", "Curves, Key, Window"), QStringLiteral("grade_tools"), new GradeTools(this), KDDockWidgets::Location_None, m_effectStackDock);
+    addDock(i18nc("panel", "Nodes"), QStringLiteral("node_graph"), new NodeGraph(this), KDDockWidgets::Location_None, m_effectStackDock);
+    addDock(i18nc("panel", "Clips"), QStringLiteral("clip_strip"), new ClipStrip(this), KDDockWidgets::Location_None, m_effectStackDock);
+    addDock(i18nc("panel", "Gallery"), QStringLiteral("gallery"), new Gallery(this), KDDockWidgets::Location_None, m_effectStackDock);
+    addDock(i18nc("panel", "Scopes"), QStringLiteral("color_meters"), new ColorMeters(this), KDDockWidgets::Location_None, m_effectStackDock);
     m_deliver = new Deliver(this);
     m_renderQueue = new RenderQueue(this);
     addDock(i18n("Export"), QStringLiteral("deliver"), m_deliver, KDDockWidgets::Location_None, m_effectStackDock);
@@ -567,6 +579,7 @@ void MainWindow::init()
     previewButtonAction->setDefaultWidget(timelinePreview);
 
     // Since not all widgets are added yet, don't use the Save flag now
+    Favor::takeKeys(this);
     setupGUI(KXmlGuiWindow::ToolBar | KXmlGuiWindow::StatusBar | KXmlGuiWindow::Create);
 
     // Remove secondary cut shortcut conflicting with extract action
@@ -653,6 +666,40 @@ void MainWindow::init()
     tlMenu->addAction(actionCollection()->action(QStringLiteral("manage_cache")));
     timelinePreview->defineDefaultAction(prevRender, stopPrevRender);
     timelinePreview->setAutoRaise(true);
+
+    // Everything the old strip had and the new one has no place for.
+    auto *view = new QMenu(this);
+    view->setObjectName(QStringLiteral("favor_view"));
+    const auto put = [this, view](std::initializer_list<const char *> names) {
+        for (const char *name : names) {
+            if (QAction *a = actionCollection()->action(QString::fromLatin1(name))) {
+                view->addAction(a);
+            }
+        }
+    };
+    view->addSection(i18n("Timeline Edit Mode"));
+    view->addActions({m_normalEditTool, m_overwriteEditTool, m_insertEditTool});
+    view->addAction(m_useTimelineZone);
+    view->addSection(i18nc("what is seen of the clips", "Clips"));
+    view->addActions({m_buttonVideoThumbs, m_buttonAudioThumbs, m_buttonHideClipOverlays, m_buttonTimelineTags, m_buttonShowMarkers});
+    auto *waves = view->addMenu(i18n("Audio Waveforms"));
+    waves->addActions({m_audioZoomIn, m_audioZoomOut, m_audioZoomReset});
+    view->addSection(i18n("Tracks"));
+    if (auto *tracks = qobject_cast<QWidgetAction *>(actionCollection()->action(QStringLiteral("timeline_settings")))) {
+        if (auto *b = qobject_cast<QToolButton *>(tracks->defaultWidget()); b && b->menu()) {
+            view->addActions(b->menu()->actions());
+        }
+    }
+    put({"fit_all_tracks", "subtitle_tool"});
+    view->addSeparator();
+    tlMenu->setTitle(i18n("Timeline Preview"));
+    tlMenu->insertAction(tlMenu->actions().value(0), prevRender);
+    view->addMenu(tlMenu);
+    view->addAction(m_buttonMouseZoomOnPlayhead);
+    view->addMenu(i18n("Timecode"))->addActions(m_timeFormatButton->actions());
+    auto *tools = new TimelineTools(actionCollection(), view, m_zoomSlider, m_timelineToolBarContainer);
+    static_cast<QVBoxLayout *>(m_timelineToolBarContainer->layout())->insertWidget(0, tools);
+    connect(pCore.get(), &Core::GUISetupDone, m_timelineToolBar, [this]() { QTimer::singleShot(0, m_timelineToolBar, &QWidget::hide); });
 
     QAction *showRender = actionCollection()->action(QStringLiteral("project_render"));
     tlrMenu->addAction(showRender);
@@ -1596,7 +1643,6 @@ void MainWindow::slotEditKeys()
 
     // Update the shortcut conflicts list bewtween mainwindow and media browser
     connect(dialog, &KShortcutsDialog::saved, this, [this] {
-        pCore->mediaBrowser()->detectShortcutConflicts();
         guiFactory()->refreshActionProperties();
         // Drop cached data
         guiFactory()->removeClient(this);

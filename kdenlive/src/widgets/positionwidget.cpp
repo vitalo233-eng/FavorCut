@@ -25,6 +25,11 @@ PositionWidget::PositionWidget(const QString &name, int pos, int min, int max, c
     m_display->setRange(min, max);
 
     layout->addWidget(label);
+    if (name.isEmpty()) { // the form around it says what it is
+        label->hide();
+        layout->setContentsMargins(0, 0, 0, 0);
+        m_slider->setMinimumWidth(60);
+    }
     layout->addWidget(m_slider);
     layout->addWidget(m_display);
 

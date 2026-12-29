@@ -1512,22 +1512,8 @@ msgstr ""
 msgid "Apply Contrast Adaptive Sharpen filter to video stream."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_cas.xml:8
-#: data/effects/avfilter/avfilter_crossfeed.xml:10
-#: data/effects/avfilter/avfilter_fspp.xml:15
-#: data/effects/avfilter/avfilter_gradfun.xml:11
-#: data/effects/avfilter/avfilter_histeq.xml:8
-#: data/effects/avfilter/avfilter_huesaturation.xml:26
-#: data/effects/avfilter/avfilter_noise.xml:11
-#: data/effects/avfilter/avfilter_noise.xml:39
-#: data/effects/avfilter/avfilter_noise.xml:53
-#: data/effects/avfilter/avfilter_noise.xml:67
-#: data/effects/avfilter/avfilter_normalize.xml:24
-#: data/effects/frei0r/frei0r_normaliz0r.xml:24
-#: data/effects/frei0r/frei0r_squigglevision.xml:8
-#, fuzzy, kde-format
 msgid "Strength"
-msgstr "Sox Stretch"
+msgstr "Jačina"
 
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
@@ -2042,20 +2028,8 @@ msgstr ""
 msgid "Blue highlight spot"
 msgstr ""
 
-#: data/effects/avfilter/avfilter_colorcorrect.xml:20
-#: data/effects/avfilter/avfilter_colorize.xml:11
-#: data/effects/avfilter/avfilter_colortemperature.xml:14
-#: data/effects/avfilter/avfilter_eq.xml:14
-#: data/effects/avfilter/avfilter_hsvhold.xml:13
-#: data/effects/avfilter/avfilter_hsvkey.xml:13
-#: data/effects/frei0r/frei0r_colorize.xml:12
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:49
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:121
-#: data/effects/frei0r/frei0r_saturat0r.xml:8
-#: data/transitions/frei0r/frei0r_saturation.xml:4
-#, fuzzy, kde-format
 msgid "Saturation"
-msgstr "Trajanje"
+msgstr "Zasićenost"
 
 #: data/effects/avfilter/avfilter_colorcorrect.xml:23
 #, fuzzy, kde-format
@@ -6202,20 +6176,8 @@ msgstr ""
 msgid "SOFA file"
 msgstr "Obriši profil"
 
-#. i18n: ectx: property (text), widget (QLabel, labelAngle)
-#: data/effects/avfilter/avfilter_sofalizer.xml:14
-#: data/effects/frei0r/frei0r_camerashake.xml:16
-#: data/effects/frei0r/frei0r_mirr0r.xml:17
-#: data/effects/frei0r/frei0r_shake0scillate.xml:20
-#: data/effects/gpsgraphic.xml:130 data/effects/qtblend.xml:12
-#: data/effects/qtblend.xml:46 data/effects/qtblend.xml:70
-#: data/transitions/frei0r/frei0r_cairoaffineblend.xml:20
-#: data/transitions/qtblend.xml:14
-#: src/assets/view/widgets/keyframeimport.cpp:404 src/ui/editsubstyle_ui.ui:189
-#, fuzzy, kde-format
-#| msgid "Rotation x"
 msgid "Rotation"
-msgstr "Rotacija oko x"
+msgstr "Rotacija"
 
 #: data/effects/avfilter/avfilter_sofalizer.xml:17
 #, fuzzy, kde-format
@@ -9673,11 +9635,8 @@ msgstr "Krajnja snaga"
 msgid "Offset"
 msgstr "Pomak"
 
-#: data/effects/frei0r/frei0r_cairogradient.xml:39
-#: data/effects/frei0r/frei0r_softglow.xml:9
-#, fuzzy, kde-format
 msgid "Blend Mode"
-msgstr "Instalirani moduli"
+msgstr "Način stapanja"
 
 #: data/effects/frei0r/frei0r_cairogradient.xml:40
 #: data/transitions/frei0r/frei0r_cairoaffineblend.xml:26
@@ -19097,8 +19056,10 @@ msgstr "Amplituda"
 msgid "Wave Amplitude"
 msgstr "Amplituda"
 
+#: data/effects/wave.xml:25 src/dialogs/Splash.qml:900
+#, fuzzy, kde-format
 msgid "Horizontal"
-msgstr "Vodoravno"
+msgstr "Horizontalni scatter"
 
 #: data/generators/count.xml:3
 #, kde-format
@@ -19138,10 +19099,8 @@ msgstr ""
 msgid "Silent,1kHz beep before end,1kHz beep each second"
 msgstr ""
 
-#: data/generators/count.xml:18
-#, kde-format
 msgid "Sound"
-msgstr ""
+msgstr "Zvuk"
 
 #: data/generators/count.xml:21
 #, fuzzy, kde-format
@@ -19203,10 +19162,8 @@ msgstr ""
 msgid "Grain and Noise"
 msgstr ""
 
-#: data/kdenliveeffectscategory.rc:22
-#, kde-format
 msgid "Utilities"
-msgstr ""
+msgstr "Uslužni programi"
 
 #: data/kdenliveeffectscategory.rc:26
 #, fuzzy, kde-format
@@ -21445,12 +21402,8 @@ msgstr "C"
 msgid "No audio"
 msgstr "Izvuci okvir"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
-msgstr ""
+msgstr "dB"
 
 #: src/audiomixer/mixermanager.cpp:343
 #, kde-format
@@ -21494,9 +21447,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "X:"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -22153,10 +22103,8 @@ msgstr "Playlista isječak"
 msgid "Sequences"
 msgstr "Veličina slike"
 
-#: src/bin/bin.cpp:3400 src/project/dialogs/projectsettings.cpp:213
-#, fuzzy, kde-format
 msgid "Title"
-msgstr "Učitaj naslov"
+msgstr "Naslov"
 
 #: src/bin/bin.cpp:3404
 #, fuzzy, kde-format
@@ -23150,15 +23098,11 @@ msgctxt "@info:tooltip play a video or audio file"
 msgid "Play media"
 msgstr "Play zonu"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, fuzzy, kde-format
 msgid "Unmute"
-msgstr "Prikazivač isječka"
+msgstr "Uključi zvuk"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "Gluho"
+msgstr "Isključi zvuk"
 
 #: src/bin/previewpanel.cpp:72
 #, fuzzy, kde-format
@@ -26498,26 +26442,43 @@ msgstr ""
 msgid "Open Project…"
 msgstr "Otvori projekt…"
 
+#: src/dialogs/Splash.qml:334
+#, fuzzy, kde-format
+#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Otvori nedavno"
+msgstr "Otvori dokument"
 
+#: src/dialogs/Splash.qml:342
+#, fuzzy, kde-format
+#| msgid "Render Project"
 msgid "Clear History of Recent Projects"
-msgstr "Očisti povijest nedavnih projekata"
+msgstr "Stvori projekt"
 
 msgid "Remove file from list"
 msgstr "Ukloni datoteku s popisa"
 
+#: src/dialogs/Splash.qml:477
+#, fuzzy, kde-format
+#| msgid "Save DVD Project"
 msgid "New Project…"
-msgstr "Novi projekt…"
+msgstr "Spremi DVD projekt"
 
+#: src/dialogs/Splash.qml:505
+#, fuzzy, kde-format
+#| msgid "Video Profile"
 msgid "New From Profile"
-msgstr "Novi iz profila"
+msgstr "Video profil"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Očisti povijest nedavnih profila"
+msgstr ""
 
+#: src/dialogs/Splash.qml:607
+#, fuzzy, kde-format
+#| msgid "Delete transition from clip"
 msgid "Remove profile from list"
-msgstr "Ukloni profil s popisa"
+msgstr "Obriši prijelaz iz isječka"
 
 msgid "Show on Startup"
 msgstr "Prikaži pri pokretanju"
@@ -26525,23 +26486,37 @@ msgstr "Prikaži pri pokretanju"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut srušio se pri zadnjem pokretanju. Vratiti zadane postavke i ponovno ga pokrenuti?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr "Pomozite nam da Favor Cut bude još bolji"
+msgstr ""
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
-msgstr "Uključi se…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
-msgstr "Doniraj…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:824
+#, fuzzy, kde-format
+#| msgid "Required for screen capture"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Dobro došli u brzo postavljanje programa Favor Cut</h3>"
+msgstr "Potrebno za hvatanje ekrana"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "Uvijek koristi tamnu temu boja"
+msgstr ""
 
+#: src/dialogs/Splash.qml:842
+#, fuzzy, kde-format
+#| msgid "Default Profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>Zadani profil projekta</b>"
+msgstr "Zadani profil"
 
 msgid "Resolution"
 msgstr "Razlučivost"
@@ -26549,20 +26524,39 @@ msgstr "Razlučivost"
 msgid "Frame Rate"
 msgstr "Broj sličica u sekundi"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
-msgstr "Isprepleteno"
+msgstr "Interlaced"
 
+#: src/dialogs/Splash.qml:1028
+#, fuzzy, kde-format
+#| msgid "Video tracks"
 msgid "Video Tracks"
-msgstr "Videotrake"
+msgstr "Video trake"
 
+#: src/dialogs/Splash.qml:1037
+#, fuzzy, kde-format
+#| msgid "Audio tracks"
 msgid "Audio Tracks"
-msgstr "Zvučne trake"
+msgstr "Audio trake"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "To se uvijek može kasnije promijeniti u postavkama."
+msgstr ""
 
+#: src/dialogs/Splash.qml:1089
+#, fuzzy, kde-format
+#| msgid "Document to open"
 msgid "Check Online Documentation"
-msgstr "Pogledaj dokumentaciju na internetu"
+msgstr "Dokument za otvoriti"
 
 msgid "Start Editing"
 msgstr "Započni montažu"
@@ -27724,10 +27718,8 @@ msgid ""
 "The subtitle file:<br/>%1<br/>already exists. Do you want to overwrite it?"
 msgstr "Izlazna datoteka već postoji. Želite je prepisati?"
 
-#: src/doc/documentvalidator.cpp:2284 src/mainwindow.cpp:2421
-#, fuzzy, kde-format
 msgid "Overwrite"
-msgstr "Stvaranje završeno u %1"
+msgstr "Prebriši"
 
 #: src/doc/documentvalidator.cpp:2586
 #, kde-format
@@ -30260,10 +30252,8 @@ msgstr ""
 msgid "Multicam"
 msgstr ""
 
-#: src/mainwindow.cpp:2419
-#, fuzzy, kde-format
 msgid "Insert"
-msgstr "Prijelaz"
+msgstr "Umetni"
 
 msgid "Scopes"
 msgstr "Mjerni instrumenti"
@@ -30902,13 +30892,8 @@ msgstr "Započni stvaranje"
 msgid "Reset Configuration…"
 msgstr "Postavke uređaja"
 
-#: src/mainwindow_actions.cpp:643 src/mainwindow_actions.cpp:649
-#: src/mainwindow_actions.cpp:655 src/mainwindow_actions.cpp:661
-#: src/monitor/monitor.cpp:400 src/monitor/monitormanager.cpp:553
-#: src/monitor/monitormanager.cpp:559
-#, kde-format
 msgid "Pause"
-msgstr ""
+msgstr "Pauziraj"
 
 #: src/mainwindow_actions.cpp:643
 #, fuzzy, kde-format
@@ -37277,19 +37262,11 @@ msgstr "Projektna mapa"
 msgid "Speech recognition"
 msgstr "Prijelaz"
 
-#: src/timeline2/view/qml/SubtitleTrackHead.qml:131
-#: src/timeline2/view/qml/TrackHead.qml:413
-#, fuzzy, kde-format
-#| msgid "Show All"
 msgid "Show"
-msgstr "Prikaži sve"
+msgstr "Prikaži"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_grab_hide_mouse)
-#: src/timeline2/view/qml/SubtitleTrackHead.qml:131
-#: src/timeline2/view/qml/TrackHead.qml:413 src/ui/configcapture_ui.ui:361
-#, kde-format
 msgid "Hide"
-msgstr ""
+msgstr "Sakrij"
 
 #: src/timeline2/view/qml/Timeline.qml:891
 #: src/timeline2/view/qml/Timeline.qml:901
@@ -37353,10 +37330,8 @@ msgid ""
 "<b>Shift</b> to collapse/expand all tracks of the same type (audio/video)"
 msgstr ""
 
-#: src/timeline2/view/qml/TrackHead.qml:263
-#, kde-format
 msgid "Minimize"
-msgstr ""
+msgstr "Minimiziraj"
 
 #: src/timeline2/view/qml/TrackHead.qml:263
 #, fuzzy, kde-format
@@ -38425,11 +38400,8 @@ msgstr ""
 msgid "All missing files recovered"
 msgstr ""
 
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, search_line)
-#: src/titler/titlewidget.cpp:2842 src/ui/textbasededit_ui.ui:263
-#, kde-format
 msgid "Search"
-msgstr ""
+msgstr "Pretraživanje"
 
 #: src/titler/titlewidget.cpp:2859
 #, fuzzy, kde-format
@@ -43791,9 +43763,22 @@ msgstr ""
 msgid "Made from Kdenlive"
 msgstr "Temelji se na programu Kdenlive"
 
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "All Settings…"
+msgstr "Sve postavke…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Hardver"
+
+msgid "Neural"
+msgstr "Neuronske mreže"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Ništa nije pronađeno"
 
 msgid "Show in Folder"
 msgstr "Prikaži u mapi"
@@ -43853,19 +43838,16 @@ msgstr "Naziv datoteke"
 msgid "What to Export"
 msgstr "Što izvesti"
 
-msgid "All Settings…"
-msgstr "Sve postavke…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Ovakva se datoteka ovdje ne može izraditi: nedostaje koder"
 
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Stalna"
+msgstr "Fiksno"
 
 msgctxt "quality"
 msgid "Best"
-msgstr "Najbolja"
+msgstr "Najbolje"
 
 msgctxt "quality"
 msgid "High"
@@ -43878,6 +43860,94 @@ msgstr "Srednje"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Mala datoteka"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Zamijeni"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Razlučivost"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Trajanje"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanali"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Datoteka"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Osobna mapa"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Videozapisi"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Slike"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Glazba"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Preuzimanja"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Radna površina"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Diskovi"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Natrag"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Gore"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Prilagođeno"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Preokreni"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Resetiraj"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Širina"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Vodoravno"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Okomito"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Mekoća"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Prozor"
 
 msgctxt "settings"
 msgid "Processor"
@@ -43949,7 +44019,7 @@ msgstr "%1 · preuzima neuronske efekte, grafičke kartice ostaju slobodne"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Pametno povećanje s 360p na 1440p: %1 sličica u sekundi · preuzima %2 % posla"
+msgstr "Povećanje s 360p na 1440p: %1 sličica u sekundi · zauzima %2% rada"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -44051,6 +44121,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panorama"
@@ -44058,8 +44132,100 @@ msgstr "Panorama"
 msgid "Left / Right"
 msgstr "Lijevo / desno"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ekvilajzer"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Gotove postavke"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Glas"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Toplo"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Telefon"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Izdanje"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Naslov"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Veličina"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Lijevo"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Sredina"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Desno"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Boja"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normalno"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Zaslon"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Dodaj"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Preko igre"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Drugo"
+
 msgid "Select a clip to change it"
 msgstr "Odaberite isječak da biste ga promijenili"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Preimenuj…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Resetiraj"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Izbriši"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Živo"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Prikaži u mapi"
 
 msgctxt "page"
 msgid "Media"
@@ -44078,6 +44244,34 @@ msgstr "Inspektor"
 msgid "Export"
 msgstr "Izvoz"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Isključi zvuk"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Meko"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Tipkanje"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Naslov"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Dodaj prijelaz"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Sjene"
@@ -44089,6 +44283,10 @@ msgstr "Gama"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Pojačanje"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Pomak"
 
 msgctxt "page"
 msgid "Edit"
@@ -44121,14 +44319,17 @@ msgstr "Alat za klizanje"
 msgid "Save zone"
 msgstr "Spremi zonu"
 
-msgid "Neural"
-msgstr "Neuronske mreže"
+msgid "Warmth"
+msgstr "Toplina"
 
 msgid "Smooth Motion"
 msgstr "Glatko kretanje"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Neuronska mreža docrtava sličice koje nedostaju u usporenom isječku ili isječku s malim brojem sličica u sekundi."
+
+msgid "Light"
+msgstr "Svijetla"
 
 msgid "Super Scale"
 msgstr "Pametno povećanje"
@@ -44141,3 +44342,1000 @@ msgstr "Detaljnost"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automatski,Lagana,Brza,Najbolja"
+
+msgid "Glow"
+msgstr "Sjaj"
+
+msgid "Flash"
+msgstr "Bljeskalica"
+
+msgid "Prism"
+msgstr "Prizma"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut je ažuriran"
+
+msgid "New Project"
+msgstr "Novi projekt"
+
+msgid "Projects"
+msgstr "Projekti"
+
+msgid "The file is not there"
+msgstr "Datoteke nema na mjestu"
+
+msgid "No project with such a name"
+msgstr "Nema projekta s tim nazivom"
+
+msgid "Welcome! What is your first film?"
+msgstr "Dobro došli! Koji je vaš prvi film?"
+
+msgid "Wide"
+msgstr "Široko"
+
+msgid "Computer and TV"
+msgstr "Računalo i televizor"
+
+msgid "Posts"
+msgstr "Objave"
+
+msgid "Cinema"
+msgstr "Kino"
+
+msgid "Extra wide"
+msgstr "Ekstra široko"
+
+msgid "OSS with DMA access"
+msgstr "OSS s DMA pristupom"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Svi projekti"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Umetni"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Prebriši"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Postavi iznad"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Dodaj na kraj"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Nema isječka za zamjenu ispod pokazivača reprodukcije"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Novi isječak kraći je od onoga koji se zamjenjuje"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Isječak nije bilo moguće staviti na vremensku crtu"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Najprije odaberite isječak u medijateci"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Stranica: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Dodaj čvor"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Isključi ili uključi čvor"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Isključi ili uključi sve čvorove"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Sličica u sekundi"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Videokodek"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bitova"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Prostor boja"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Audiokodek"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Veličina datoteke"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Na vremenskoj crti"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Pri ruci"
+
+msgid "Do Not Keep at Hand"
+msgstr "Ne drži pri ruci"
+
+msgid "Add to Media Pool"
+msgstr "Dodaj u medijateku"
+
+msgid "Keep Folder at Hand"
+msgstr "Drži mapu pri ruci"
+
+msgid "No films, sounds or pictures here"
+msgstr "Ovdje nema videozapisa, zvukova ni slika"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Promijeni čvor boje"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Dodaj čvor boje"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Prebaci čvor boje"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Poništi sve čvorove boje"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Samo prozor videozapisa koji ide unaprijed može pratiti"
+
+msgid "The film could not be read"
+msgstr "Videozapis nije bilo moguće pročitati"
+
+msgid "What the window follows was lost"
+msgstr "Izgubljeno je ono što je prozor pratio"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Primijeni korekciju boje"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Nijansa po nijansi"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Zasićenost po nijansi"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Svjetlina po nijansi"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Zasićenost po svjetlini"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Zasićenost po zasićenosti"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Uzmi boju"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Prikaži odabrano"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Nijansa"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Zasićenost"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Svjetlina"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Visina"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Krivulje"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Odabir boje"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Pametni kadar"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Prati lice"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Način stapanja"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Čist glas"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Bez šuma"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Ujednačena glasnoća"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Svijetao"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dinamika"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Kompresor"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Omjer"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Napad"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Pojačanje"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Prag šuma"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Limiter"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Kretanje"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Tempo"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Debljina"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Poravnanje"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Druga boja"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Sjena"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Sloj"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Iza osobe"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Tekst naslova"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Promijeni naslov"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Samo kadar videozapisa koji ide unaprijed može pratiti lice"
+
+msgid "Follow the face"
+msgstr "Kadar prati lice"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Promijeni zvuk"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Traženje lica: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Promijeni način stapanja"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Potamnjivanje"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Množenje"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Spaljivanje boje"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Posvjetljivanje"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Izbjeljivanje boje"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Meko svjetlo"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Tvrdo svjetlo"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Razlika"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Isključivanje"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB parada"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Valni oblik"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorskop"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT datoteka nije pronađena: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Isključi"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Uključi"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Ukloni LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Poništi sve"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Čvorovi"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Postavite pokazivač na isječak da mu korigirate boju"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Pomaknite kotačić ili krivulju: prvi čvor pojavljuje se sam"
+
+msgid "Remove Keyframe"
+msgstr "Ukloni ključni kadar"
+
+msgid "Add Keyframe"
+msgstr "Dodaj ključni kadar"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Prati unatrag"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Zaustavi praćenje"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Prati unaprijed"
+
+msgid "First put a window on what is to be followed"
+msgstr "Najprije postavite prozor na ono što treba pratiti"
+
+msgid "Remove All Keyframes"
+msgstr "Ukloni sve ključne kadrove"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Očisti praćenje"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Primijeni boju ovog isječka"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Kino"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Topla večer"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Hladna noć"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Izblijedjela vrpca"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Srebro"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Crno-bijelo"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Ruža"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Šuma"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Stara fotografija"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Čista koža"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Ovo nije tablica boja: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Dodaj LUT datoteke"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Tablice boja"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Spremi ovaj kadar i njegovu boju"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Dvoklik primjenjuje boju"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Primijeni boju"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Dodaj čvorovima"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Izbriši zamrznuti kadar"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Stilovi"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Zamrznuti kadrovi"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Ispustite ovdje .cube datoteke ili pritisnite plus iznad"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Kamera iznad sprema kadar zajedno s njegovom bojom"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Naslovi"
+
+msgid "No face was found in the clip"
+msgstr "U isječku nije pronađeno nijedno lice"
+
+msgid "%1 fps"
+msgstr "%1 sl./s"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Uzdizanje"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Prostor"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Crta"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Pločice"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Skakanje"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Polovice"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Greška"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Sjaj"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Obrub"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Ispunjavanje"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Val"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Udar"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Odjavna špica"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Staklo"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Dodaj naslov"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Pokretni naslovi"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Donji natpisi"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Svijetli"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Kraj filma"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Vaš naslov"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Drugi redak"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Redatelj\nVaše ime\n\nGlazba\nVaše ime\n\nHvala na gledanju"
+
+msgid "Timeline View Options"
+msgstr "Prikaz vremenske crte"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Skraćivanje"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Britvica"
+
+msgid "Jump to Start"
+msgstr "Na početak"
+
+msgid "Play Reverse"
+msgstr "Reproduciraj unatrag"
+
+msgid "Jump to End"
+msgstr "Na kraj"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Temperatura"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Ton"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Oslonac"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Jasnoća detalja"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Pojačanje boje"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Sjene"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Svijetli dijelovi"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Udio svjetline"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Krivulje, odabir, prozor"
+
+msgctxt "panel"
+msgid "Clips"
+msgstr "Isječci"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galerija"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Isječci"
+
+msgid "Audio Waveforms"
+msgstr "Zvučni valovi"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Zvuk %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Kako slika leži na trakama ispod. Mijenja se u inspektoru."
+
+msgid "Bring Back Color"
+msgstr "Vrati boju"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Boji crno-bijeli film: neuronska mreža zna koje su boje koža, nebo, trava i drvo."
+
+msgid "Steadiness"
+msgstr "Postojanost boje"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Zadržava samo ono što je bliže od zadane udaljenosti ili prikazuje kartu udaljenosti."
+
+msgid "Only what is near,Map of distances"
+msgstr "Samo blisko,Karta udaljenosti"
+
+msgid "Result"
+msgstr "Rezultat"
+
+msgid "Nearness"
+msgstr "Blizina"
+
+msgid "Hide Faces"
+msgstr "Sakrij lica"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Pronalazi lica i prekriva ih dok se kreću."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Zamućenje,Mozaik,Crno"
+
+msgid "Cover"
+msgstr "Čime prekriti"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Svi,Svi osim glavnoga,Samo glavni"
+
+msgid "Whose"
+msgstr "Čija lica"
+
+msgid "Color in Focus"
+msgstr "Boja u fokusu"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Boju i svjetlo zadržava samo ono što je u fokusu."
+
+msgid "What stands at the point,A distance"
+msgstr "Ono što stoji u točki,Udaljenost"
+
+msgid "Focus On"
+msgstr "Fokus na"
+
+msgid "Point X"
+msgstr "Točka X"
+
+msgid "Point Y"
+msgstr "Točka Y"
+
+msgid "Depth in Focus"
+msgstr "Dubinska oštrina"
+
+msgid "Fog"
+msgstr "Magla"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Dodaje maglu u sliku: što je predmet dalje, to se slabije vidi."
+
+msgid "Density"
+msgstr "Gustoća"
+
+msgid "Clear Near the Camera"
+msgstr "Čisto blizu kamere"
+
+msgid "Color Node"
+msgstr "Čvor boje"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Jedan čvor stranice „Boja“: kotačići, krivulje, odabir boje i prozor. Mijenja se na toj stranici."
+
+msgid "Grade"
+msgstr "Korekcija boje"
+
+msgid "Lens Blur"
+msgstr "Zamućenje objektiva"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Zamućuje sve što je bliže ili dalje od fokusa, poput skupog objektiva. Udaljenosti pronalazi neuronska mreža."
+
+msgid "Light in the Dark"
+msgstr "Svjetlo u tami"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Otvara sjene tamnog filma. Nebo i svjetiljke ne pregaraju, a šum ne raste."
+
+msgid "Deep Black"
+msgstr "Duboka crna"
+
+msgid "Against Noise"
+msgstr "Protiv šuma"
+
+msgid "Person and Background"
+msgstr "Osoba i pozadina"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Izrezuje ljude iz pozadine bez zelenog platna. Pozadina nestaje, zamućuje se, dobiva boju ili se mijenja."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Ukloni,Zamijeni,Boja,Samo pozadina"
+
+msgid "Blur of the Background"
+msgstr "Zamućenje pozadine"
+
+msgid "Light of the Background"
+msgstr "Svjetlina pozadine"
+
+msgid "Background without Color"
+msgstr "Pozadina bez boje"
+
+msgid "Hardness of the Edge"
+msgstr "Tvrdoća ruba"
+
+msgid "Skin Retouch"
+msgstr "Retuš kože"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Čini kožu lica glatkom i ujednačenom, a oči jasnijima. Kosa, usne i obrve ostaju oštre."
+
+msgid "Pores"
+msgstr "Pore"
+
+msgid "Even Tone"
+msgstr "Ujednačen ton"
+
+msgid "Eyes"
+msgstr "Oči"
+
+msgid "Equalizer and Dynamics"
+msgstr "Ekvalizator i dinamika"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Ekvalizator sa šest pojasa, prag šuma, kompresor i limiter. Mijenja se u inspektoru."
+
+msgid "Moving Title"
+msgstr "Pokretni naslov"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Tekst koji dolazi, kreće se i odlazi. Mijenja se u inspektoru."
+
+msgid "Alone"
+msgstr "Bez slike"
+
+msgid "Clear Voice"
+msgstr "Čist glas"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Ostavlja glas i uklanja buku oko njega: vjetar, promet, ventilator, gomilu. To radi neuronska mreža, i tijekom reprodukcije."
+
+msgid "Without Noise"
+msgstr "Bez šuma"
+
+msgid "Even Loudness"
+msgstr "Ujednačena glasnoća"
+
+msgid "Burn Away"
+msgstr "Izgaranje"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Slika izgara i otkriva sljedeću."
+
+msgid "Size of the Pieces"
+msgstr "Usitnjenost komadića"
+
+msgid "Depth Reveal"
+msgstr "Otkrivanje po dubini"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Sljedeći kadar dolazi od najdaljeg predmeta prema najbližem, sa svjetlećim rubom. Udaljenosti pronalazi neuronska mreža."
+
+msgid "A flash of a camera."
+msgstr "Bljesak fotoaparata."
+
+msgid "Rack Focus"
+msgstr "Prijenos fokusa"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Fokus se povlači s jednog kadra i navodi na sljedeći, kao objektivom. Udaljenosti pronalazi neuronska mreža."
+
+msgid "Light Leak"
+msgstr "Prodor svjetla"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Toplo svjetlo upada u kameru i ostavlja za sobom sljedeći kadar."
+
+msgid "Right,Left"
+msgstr "Desno,Lijevo"
+
+msgid "Person Stays"
+msgstr "Osoba ostaje"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Najprije se mijenja mjesto oko osobe, a ona nestaje posljednja. Ljude pronalazi neuronska mreža."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Boje se razdvajaju i ponovno spajaju u sljedećem kadru."
+
+msgid "Glitch"
+msgstr "Smetnje"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Signal se raspada i vraća se sa sljedećim kadrom."
+
+msgid "Smooth Cut"
+msgstr "Glatki rez"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Spaja dva slična kadra: neuronska mreža otkriva što se među njima pomaknulo i pretapa jedan u drugi, kao da reza nije bilo."
+
+msgid "Soft start and end"
+msgstr "Meki početak i kraj"
+
+msgid "Large,Usual,Small"
+msgstr "Krupni,Obični,Sitni"
+
+msgid "Movements"
+msgstr "Pokreti"
+
+msgid "Fly Through"
+msgstr "Prelet kroz kadar"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Kamera prolijeće kroz sliku, pokraj bliskih predmeta, u sljedeći kadar. Udaljenosti pronalazi neuronska mreža."
+
+msgid "Spin"
+msgstr "Vrtnja"
+
+msgid "The camera turns over into the next shot."
+msgstr "Kamera se preokreće u sljedeći kadar."
+
+msgid "Whip Pan"
+msgstr "Nagli zamah"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Kamera se naglo baci u stranu i zaustavi u sljedećem kadru."
+
+msgid "Right,Left,Up,Down"
+msgstr "Desno,Lijevo,Gore,Dolje"
+
+msgid "Zoom Through"
+msgstr "Prolazni zum"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Brzi zum iz jednog kadra u sljedeći."
+
+msgid "In,Out"
+msgstr "Bliže,Dalje"

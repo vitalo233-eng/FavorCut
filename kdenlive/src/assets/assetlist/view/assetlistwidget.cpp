@@ -5,6 +5,7 @@
 
 #include "favor/favortheme.h"
 #include "assetlistwidget.hpp"
+#include "favor/cards.h"
 #include "assets/assetlist/model/assetfilter.hpp"
 #include "assets/assetlist/model/assettreemodel.hpp"
 #include "assets/assetlist/view/asseticonprovider.hpp"
@@ -31,6 +32,7 @@
 #include <QStyledItemDelegate>
 #include <QTextBrowser>
 #include <QTextDocument>
+#include <QTimer>
 #include <QToolBar>
 #include <QToolButton>
 #include <QVBoxLayout>
@@ -184,8 +186,7 @@ AssetListWidget::AssetListWidget(bool isEffect, QAction *includeList, QAction *t
     m_toolbar->addAction(favEffects);
 
     QAction *toggleView = nullptr;
-    if (!m_isEffect) {
-        // Icon view for effects still needs work
+    {
         // Add view mode toggle button
         toggleView = new QAction(this);
         toggleView->setIcon(QIcon::fromTheme(QStringLiteral("view-list-icons")));
@@ -351,6 +352,19 @@ AssetListWidget::AssetListWidget(bool isEffect, QAction *includeList, QAction *t
     // Add views to stacked widget
     m_effectsView->addWidget(m_effectsTree);
     m_effectsView->addWidget(m_effectsIcon);
+    m_cardsArea = new SmoothArea(this);
+    m_cards = new EffectCards(m_cardsArea);
+    m_cardsArea->setWidget(m_cards);
+    m_effectsView->addWidget(m_cardsArea);
+    connect(m_cards, &EffectCards::chosen, this, [this](const QModelIndex &ix) { m_effectsTree->setCurrentIndex(ix); });
+    connect(m_cards, &EffectCards::wanted, this, &AssetListWidget::activate);
+    connect(m_cards, &EffectCards::favorite, this, [this](const QModelIndex &ix) { setFavorite(ix, !isFavorite(ix)); });
+    connect(m_cards, &EffectCards::menu, this, [this](const QModelIndex &ix, const QPoint &at) {
+        m_effectsTree->setCurrentIndex(ix);
+        openMenu(ix, at);
+    });
+    // The list gets its contents a little later, from the kind of list this is.
+    QTimer::singleShot(0, this, [this]() { m_cards->setModel(m_proxyModel.get()); });
 
     m_viewSplitter = new QSplitter(Qt::Vertical, this);
     m_viewSplitter->addWidget(m_effectsView);
@@ -384,17 +398,9 @@ AssetListWidget::AssetListWidget(bool isEffect, QAction *includeList, QAction *t
 
     // Initialize icon provider for the list view
     m_assetIconProvider = new AssetIconProvider(m_isEffect, this);
-    if (m_isEffect) {
-        // Icon view for effects still needs work
-        /*if (KdenliveSettings::effectViewAsIcon()) {
-            toggleView->setChecked(true);
-            toggleViewMode(true);
-        }*/
-    } else {
-        if (KdenliveSettings::transitionViewAsIcon()) {
-            toggleView->setChecked(true);
-            toggleViewMode(true);
-        }
+    if (m_isEffect ? KdenliveSettings::effectViewAsIcon() : KdenliveSettings::transitionViewAsIcon()) {
+        toggleView->setChecked(true);
+        QTimer::singleShot(0, this, [this]() { toggleViewMode(true); });
     }
 }
 
@@ -496,6 +502,7 @@ void AssetListWidget::setFilterName(const QString &pattern)
     QItemSelectionModel *sel = m_effectsTree->selectionModel();
     QModelIndex current = m_proxyModel->getModelIndex(sel->currentIndex());
     m_proxyModel->setFilterName(!pattern.isEmpty(), pattern);
+    m_cards->setSearching(!pattern.isEmpty());
     if (!pattern.isEmpty()) {
         QVariantList mapped = m_proxyModel->getCategories();
         for (auto &ix : mapped) {
@@ -565,6 +572,11 @@ void AssetListWidget::onCustomContextMenu(const QPoint &pos)
     } else {
         index = m_effectsTree->indexAt(pos);
     }
+    openMenu(index, m_effectsTree->viewport()->mapToGlobal(pos));
+}
+
+void AssetListWidget::openMenu(const QModelIndex &index, const QPoint &global)
+{
     if (index.isValid()) {
         const QModelIndex sourceIndex = m_proxyModel->mapToSource(index);
         const QString assetId = m_model->data(sourceIndex, AssetTreeModel::IdRole).toString();
@@ -580,7 +592,7 @@ void AssetListWidget::onCustomContextMenu(const QPoint &pos)
                     ac->setText(isFavorite ? i18n("Remove from favorites") : i18n("Add to favorites"));
                 }
             }
-            m_contextMenu->exec(m_effectsTree->viewport()->mapToGlobal(pos));
+            m_contextMenu->exec(global);
         }
     }
 }
@@ -648,31 +660,16 @@ void AssetListWidget::processCopy()
 
 void AssetListWidget::toggleViewMode(bool checked)
 {
-    // Switch between tree view (index 0) and icon view (index 1)
-    int newIndex = checked ? 1 : 0;
-    m_effectsView->setCurrentIndex(newIndex);
-
-    // Sync selection between views
-    if (newIndex == 0) {
-        // Switching to tree view
-        if (m_effectsIcon->selectionModel() && m_effectsIcon->selectionModel()->hasSelection()) {
-            QModelIndex iconIndex = m_effectsIcon->selectionModel()->currentIndex();
-            m_effectsTree->selectionModel()->setCurrentIndex(iconIndex, QItemSelectionModel::ClearAndSelect);
-        }
-    } else {
-        // Switching to icon view
-        if (m_effectsTree->selectionModel() && m_effectsTree->selectionModel()->hasSelection()) {
-            QModelIndex treeIndex = m_effectsTree->selectionModel()->currentIndex();
-            m_effectsIcon->selectionModel()->setCurrentIndex(treeIndex, QItemSelectionModel::ClearAndSelect);
-        }
+    m_effectsView->setCurrentWidget(checked ? static_cast<QWidget *>(m_cardsArea) : m_effectsTree);
+    const QModelIndex now = m_effectsTree->selectionModel() ? m_effectsTree->currentIndex() : QModelIndex();
+    if (checked && now.isValid()) {
+        m_cards->setCurrent(now);
+        m_cardsArea->ensureVisible(0, m_cards->topOf(now));
     }
     if (m_isEffect) {
         KdenliveSettings::setEffectViewAsIcon(checked);
     } else {
         KdenliveSettings::setTransitionViewAsIcon(checked);
-        if (checked) {
-            Q_EMIT checkAssetPreview();
-        }
     }
 }
 

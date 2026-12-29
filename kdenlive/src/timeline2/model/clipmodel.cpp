@@ -3,6 +3,7 @@
     SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 */
 #include "clipmodel.hpp"
+#include <QUrl>
 #include "bin/projectclip.h"
 #include "bin/projectitemmodel.h"
 #include "clipsnapmodel.hpp"
@@ -59,6 +60,14 @@ ClipModel::ClipModel(const std::shared_ptr<TimelineModel> &parent, std::shared_p
                              }
                          }
                      });
+    QObject::connect(m_effectStack.get(), &EffectStackModel::modelChanged, m_effectStack.get(), [&]() {
+        if (m_currentTrackId != -1 && !movingTitle().isEmpty()) {
+            if (auto ptr = m_parent.lock()) {
+                const QModelIndex ix = ptr->makeClipIndexFromID(m_id);
+                Q_EMIT ptr->dataChanged(ix, ix, {TimelineModel::NameRole, TimelineModel::ResourceRole});
+            }
+        }
+    });
     QObject::connect(m_effectStack.get(), &EffectStackModel::customDataChanged, m_effectStack.get(),
                      [&](const QModelIndex &, const QModelIndex &, const QVector<int> &roles) {
                          if (m_currentTrackId != -1) {
@@ -1564,8 +1573,21 @@ int ClipModel::getMaxDuration() const
     return m_producer->get_length();
 }
 
+QString ClipModel::movingTitle() const
+{
+    const auto e = m_clipType == ClipType::Color ? m_effectStack->getBuiltInEffect(QStringLiteral("favor_title")) : nullptr;
+    return e ? QString::fromUtf8(e->filter().get("words")) : QString();
+}
+
 const QString ClipModel::clipName() const
 {
+    if (const QString title = movingTitle(); !title.isEmpty()) {
+        // What it says, as far as there is something.
+        const QString text = QUrl::fromPercentEncoding(title.section(QStringLiteral("text:"), 1).toLatin1()).simplified();
+        if (!text.isEmpty()) {
+            return text;
+        }
+    }
     return pCore->projectItemModel()->getClipByBinID(m_binClipId)->clipName();
 }
 

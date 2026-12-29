@@ -12538,13 +12538,6 @@ msgstr "Nelineāra aptumšošana"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr "Ja ierasta aptumšošana neizskatās pietiekami dabiski, pamēģiniet šo."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "Atiestatīt"
 
@@ -20572,11 +20565,8 @@ msgstr "Transformēt, kropļot un perspektīva"
 msgid "Grain and Noise"
 msgstr "Graudainums un troksnis"
 
-#: data/kdenliveeffectscategory.rc:22
-#, fuzzy, kde-format
-#| msgid "Utility"
 msgid "Utilities"
-msgstr "Noderīgi"
+msgstr "Utilītas"
 
 #: data/kdenliveeffectscategory.rc:26
 #, kde-format
@@ -22773,10 +22763,6 @@ msgstr "C"
 msgid "No audio"
 msgstr "Ierakstīt audio"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -22828,9 +22814,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "K"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -24423,10 +24406,8 @@ msgstr "Atskaņot apgabalu"
 msgid "Unmute"
 msgstr "Atjaunot skaņu"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "Apklusināt"
+msgstr "Izslēgt skaņu"
 
 #: src/bin/previewpanel.cpp:72
 #, fuzzy, kde-format
@@ -27776,26 +27757,42 @@ msgstr ""
 msgid "Open Project…"
 msgstr "Atvērt projektu…"
 
+#: src/dialogs/Splash.qml:334
+#, fuzzy, kde-format
+#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Atvērt nesenos"
+msgstr "Atvērt dokumentu"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr "Notīrīt neseno projektu vēsturi"
+msgstr ""
 
 msgid "Remove file from list"
 msgstr "Noņemt failu no saraksta"
 
+#: src/dialogs/Splash.qml:477
+#, fuzzy, kde-format
+#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "Jauns projekts…"
+msgstr "Arhivēt projektu…"
 
+#: src/dialogs/Splash.qml:505
+#, fuzzy, kde-format
+#| msgid "Test Proxy Profiles"
 msgid "New From Profile"
-msgstr "Jauns no profila"
+msgstr "Pārbaudīt starpniekprofilus"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Notīrīt neseno profilu vēsturi"
+msgstr ""
 
+#: src/dialogs/Splash.qml:607
+#, fuzzy, kde-format
+#| msgid "Request option from list"
 msgid "Remove profile from list"
-msgstr "Noņemt profilu no saraksta"
+msgstr "Pieprasīt opciju no saraksta"
 
 msgid "Show on Startup"
 msgstr "Rādīt palaižot"
@@ -27803,23 +27800,37 @@ msgstr "Rādīt palaižot"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut avarēja iepriekšējā palaišanas reizē. Atiestatīt konfigurāciju un palaist no jauna?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr "Palīdziet mums padarīt Favor Cut vēl labāku"
+msgstr ""
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
-msgstr "Iesaistīties…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
-msgstr "Ziedot…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:824
+#, fuzzy, kde-format
+#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Laipni lūdzam Favor Cut ātrajā iestatīšanā</h3>"
+msgstr "Laipni lūdzam programmā „Favor Cut“ %1"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "Vienmēr izmantot tumšo krāsu motīvu"
+msgstr ""
 
+#: src/dialogs/Splash.qml:842
+#, fuzzy, kde-format
+#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>Projekta noklusējuma profils</b>"
+msgstr "Mainīt projektu noklusējuma profilu"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27830,20 +27841,40 @@ msgstr "Izšķirtspēja"
 msgid "Frame Rate"
 msgstr "Kadru ātrums"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Ar rindpārlēci"
 
+#: src/dialogs/Splash.qml:1028
+#, fuzzy, kde-format
+#| msgid "Video tracks:"
 msgid "Video Tracks"
-msgstr "Video celiņi"
+msgstr "Video celiņi:"
 
+#: src/dialogs/Splash.qml:1037
+#, fuzzy, kde-format
+#| msgid "Audio tracks:"
 msgid "Audio Tracks"
-msgstr "Audio celiņi"
+msgstr "Audio celiņi:"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "To vienmēr var vēlāk mainīt iestatījumos."
+msgstr ""
 
+#: src/dialogs/Splash.qml:1089
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Online documentation"
 msgid "Check Online Documentation"
-msgstr "Skatīt dokumentāciju tiešsaistē"
+msgstr "Tiešsaistes dokumentācija"
 
 msgid "Start Editing"
 msgstr "Sākt montāžu"
@@ -44925,9 +44956,26 @@ msgstr "%1 st."
 msgid "Made from Kdenlive"
 msgstr "Veidots no Kdenlive"
 
+msgid "Phone"
+msgstr "Tālrunis"
+
+msgid "All Settings…"
+msgstr "Visi iestatījumi…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Aparatūra"
+
+msgid "Neural"
+msgstr "Neironu tīkli"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Nekas nav atrasts"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Visi projekti"
 
 msgid "Show in Folder"
 msgstr "Rādīt mapē"
@@ -44987,9 +45035,6 @@ msgstr "Faila nosaukums"
 msgid "What to Export"
 msgstr "Ko eksportēt"
 
-msgid "All Settings…"
-msgstr "Visi iestatījumi…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Šāda veida failu šeit nevar izveidot: trūkst kodētāja"
 
@@ -45007,11 +45052,135 @@ msgstr "Augsts"
 
 msgctxt "quality"
 msgid "Medium"
-msgstr "Vidējs"
+msgstr "Vidēja"
 
 msgctxt "quality"
 msgid "Small File"
 msgstr "Mazs fails"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Ievietot"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Pārrakstīt"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Aizstāt"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Izšķirtspēja"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Ilgums"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Krāstelpa"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanāli"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Datnes izmērs"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Fails"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Mājas mape"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Video"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Attēli"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Mūzika"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Lejupielādes"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Darbvirsma"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Diski"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Atpakaļ"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Augšup"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Sava izvēle"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Invertēt"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Atiestatīt"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Nokrāsa"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Piesātinājums"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Platums"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Augstums"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Horizontāli"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Vertikāli"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Mīkstums"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Līknes"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Logs"
 
 msgctxt "settings"
 msgid "Processor"
@@ -45072,7 +45241,7 @@ msgstr "Mēra…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "Atsevišķa karte · %1 GB savas atmiņas"
+msgstr "Atsevišķa videokarte · %1 GB savas atmiņas"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
@@ -45083,7 +45252,7 @@ msgstr "%1 · uzņemas neironu efektus, grafikas kartes paliek brīvas"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Viedā mērogošana no 360p uz 1440p: %1 kadri sekundē · veic %2% darba"
+msgstr "Super Scale no 360p uz 1440p: %1 kadri sekundē · aizņem %2% jaudas"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -45155,6 +45324,10 @@ msgid "Opacity"
 msgstr "Necaurspīdība"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Apvienošanas režīms"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Atpakaļgaitā"
 
@@ -45185,6 +45358,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panorāma"
@@ -45192,8 +45369,148 @@ msgstr "Panorāma"
 msgid "Left / Right"
 msgstr "Kreisā / labā"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ekvalaizers"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Sākotnējie iestatījumi"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Balss"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Silts"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Tālrunis"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Attiecība"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Uzbrukums"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Izlaide"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Ierobežotājs"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Nosaukums"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Izmērs"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Līdzināt"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Pa kreisi"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centrā"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Pa labi"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Krāsa"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Ēna"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Slānis"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normāls"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Aptumšot"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Reizināt"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Padarīt gaišāku"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Ekrāns"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Pievienot"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Pārklājums"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Atšķirība"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Cits"
+
 msgid "Select a clip to change it"
 msgstr "Atlasiet klipu, lai to mainītu"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Viļņforma"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorskops"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogramma"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Pārdēvēt…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Atiestatīt"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Dzēst"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Sulīgs"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Rādīt mapē"
 
 msgctxt "page"
 msgid "Media"
@@ -45212,6 +45529,42 @@ msgstr "Inspektors"
 msgid "Export"
 msgstr "Eksports"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Izslēgt skaņu"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Mīksta"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Rakstīšana"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Apmale"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Nosaukums"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Pievienot pāreju"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrasts"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Ēnas"
@@ -45223,6 +45576,10 @@ msgstr "Gamma"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Pastiprinājums"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Nobīde"
 
 msgctxt "page"
 msgid "Edit"
@@ -45238,9 +45595,17 @@ msgstr "FavorOS video redaktors, veidots no Kdenlive."
 msgid "Color Wheels"
 msgstr "Krāsu apļi"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Klipi"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Klipi"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Bīdīšana"
+msgstr "Slīdēšana"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -45255,14 +45620,17 @@ msgstr "Bīdīšanas rīks"
 msgid "Save zone"
 msgstr "Saglabāt apgabalu"
 
-msgid "Neural"
-msgstr "Neironu tīkli"
+msgid "Warmth"
+msgstr "Siltums"
 
 msgid "Smooth Motion"
 msgstr "Plūstoša kustība"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Ar neironu tīklu uzzīmē trūkstošos kadrus palēninātam klipam vai klipam ar zemu kadru ātrumu."
+
+msgid "Light"
+msgstr "Gaišs"
 
 msgid "Super Scale"
 msgstr "Viedā mērogošana"
@@ -45275,3 +45643,892 @@ msgstr "Detalizācija"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automātiska,Viegla,Ātra,Smalka"
+
+msgid "Glow"
+msgstr "Mirdzums"
+
+msgid "Flash"
+msgstr "Zibspuldze"
+
+msgid "Prism"
+msgstr "Prizma"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut ir atjaunināts"
+
+msgid "New Project"
+msgstr "Jauns projekts"
+
+msgid "Projects"
+msgstr "Projekti"
+
+msgid "The file is not there"
+msgstr "Faila tur nav"
+
+msgid "No project with such a name"
+msgstr "Projekta ar šādu nosaukumu nav"
+
+msgid "Welcome! What is your first film?"
+msgstr "Laipni lūdzam! Kāda būs jūsu pirmā filma?"
+
+msgid "Wide"
+msgstr "Plats"
+
+msgid "Computer and TV"
+msgstr "Dators un TV"
+
+msgid "Posts"
+msgstr "Publikācijas"
+
+msgid "Cinema"
+msgstr "Kino"
+
+msgid "Extra wide"
+msgstr "Īpaši plats"
+
+msgid "OSS with DMA access"
+msgstr "OSS ar DMA piekļuvi"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Novietot virsū"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Pievienot beigās"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Zem atskaņošanas galviņas nav aizstājama klipa"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Jaunais klips ir īsāks par aizstājamo"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Klipu neizdevās novietot laika skalā"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Vispirms izvēlieties klipu multivides krātuvē"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Lapa: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Pievienot mezglu"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Izslēgt vai ieslēgt mezglu"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Izslēgt vai ieslēgt visus mezglus"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Kadri sekundē"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Video kodeks"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 biti"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Audio kodeks"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Laika skalā"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Piespraustās mapes"
+
+msgid "Do Not Keep at Hand"
+msgstr "Atspraust mapi"
+
+msgid "Add to Media Pool"
+msgstr "Pievienot multivides krātuvei"
+
+msgid "Keep Folder at Hand"
+msgstr "Piespraust mapi"
+
+msgid "No films, sounds or pictures here"
+msgstr "Šeit nav filmu, skaņu vai attēlu"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Mainīt krāsu mezglu"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Pievienot krāsu mezglu"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Pārslēgt krāsu mezglu"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Atiestatīt visus krāsu mezglus"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Logs var sekot tikai video, kas iet uz priekšu"
+
+msgid "The film could not be read"
+msgstr "Video neizdevās nolasīt"
+
+msgid "What the window follows was lost"
+msgstr "Logs pazaudēja to, kam sekoja"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Lietot krāsu korekciju"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Tonis pret toni"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Tonis pret piesātinājumu"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Tonis pret spilgtumu"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Spilgtums pret piesātinājumu"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Piesātinājums pret piesātinājumu"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Izvēlēties krāsu"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Rādīt atlasi"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Spilgtums"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Krāsu atlase"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Viedais kadrējums"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Sekot sejai"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Skaidra balss"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Bez trokšņa"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Vienmērīgs skaļums"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Spožs"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dinamika"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Kompresors"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Kompensējošais pastiprinājums"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Trokšņu vārti"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Kustība"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Temps"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Biezums"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Otrā krāsa"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Aiz cilvēka"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Titra teksts"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Mainīt titru"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Kadrs var sekot sejai tikai video, kas iet uz priekšu"
+
+msgid "Follow the face"
+msgstr "Sekot sejai"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Mainīt skaņu"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Meklē sejas: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Mainīt sapludināšanas režīmu"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Krāsu piededzināšana"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Krāsu izbalināšana"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Maiga gaisma"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Cieta gaisma"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Izslēgšana"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "Parāde"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT fails nav atrasts: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Izslēgt"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Ieslēgt"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Noņemt LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Atiestatīt visu"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Mezgli"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Lai koriģētu klipa krāsas, pārvietojiet uz to atskaņošanas galviņu"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Pakustiniet ripu vai līkni: pirmais mezgls rodas pats"
+
+msgid "Remove Keyframe"
+msgstr "Noņemt atslēgkadru"
+
+msgid "Add Keyframe"
+msgstr "Pievienot atslēgkadru"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Izsekot atpakaļ"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Apturēt izsekošanu"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Izsekot uz priekšu"
+
+msgid "First put a window on what is to be followed"
+msgstr "Vispirms uzlieciet logu tam, kam jāseko"
+
+msgid "Remove All Keyframes"
+msgstr "Noņemt visus atslēgkadrus"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Notīrīt izsekošanu"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Lietot šī klipa korekciju"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Kino"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Silts vakars"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Auksta nakts"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Izbalējusi filma"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Sudrabs"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Melnbalts"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Roze"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Mežs"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neons"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Veca fotogrāfija"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Tīra āda"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Nav krāsu tabula: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Pievienot LUT failus"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Krāsu tabulas"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Saglabāt šo kadru ar tā korekciju"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Dubultklikšķis lieto korekciju"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Lietot korekciju"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Pievienot mezgliem"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Dzēst stopkadru"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Stili"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Stopkadri"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Nometiet šeit .cube failus vai nospiediet plusu augšā"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Augšā esošā kamera saglabā kadru kopā ar tā korekciju"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Titri"
+
+msgid "No face was found in the clip"
+msgstr "Klipā nav atrasta neviena seja"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Pacelšanās"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Plašums"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Svītra"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Plāksnītes"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neons"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Lēkšana"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Pusītes"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Traucējums"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Spīdums"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Aizpildīšana"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Vilnis"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Trieciens"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Beigu titri"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Stikls"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Pievienot titru"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Titri"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Apakšējie titri"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Spilgti"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Filmas beigas"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Jūsu titrs"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Otrā rinda"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Režisors\nJūsu vārds\n\nMūzika\nJūsu vārds\n\nPaldies, ka skatījāties"
+
+msgid "Timeline View Options"
+msgstr "Laika skalas skata opcijas"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Apgriešana"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Asmens"
+
+msgid "Jump to Start"
+msgstr "Uz sākumu"
+
+msgid "Play Reverse"
+msgstr "Atskaņot atpakaļgaitā"
+
+msgid "Jump to End"
+msgstr "Uz beigām"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Temp."
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Nokrāsa"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Atbalsta punkts"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Vidējās detaļas"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Krāsu kāpinājums"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Ēnas"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Gaišie toņi"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Lum miks"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Līknes, atlase, logs"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galerija"
+
+msgid "Audio Waveforms"
+msgstr "Skaņas viļņformas"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Audio %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Kā attēls gulstas uz celiņiem zemāk. To maina inspektorā."
+
+msgid "Bring Back Color"
+msgstr "Atgriezt krāsas"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Izkrāso melnbaltu filmu: neironu tīkls zina, kādā krāsā ir āda, debesis, zāle un koks."
+
+msgid "Steadiness"
+msgstr "Krāsu noturība"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Atstāj tikai to, kas ir tuvāk par noteiktu attālumu, vai rāda attālumu karti."
+
+msgid "Only what is near,Map of distances"
+msgstr "Tikai tuvais,Attālumu karte"
+
+msgid "Result"
+msgstr "Rezultāts"
+
+msgid "Nearness"
+msgstr "Tuvums"
+
+msgid "Hide Faces"
+msgstr "Paslēpt sejas"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Atrod sejas un aizsedz tās, kamēr tās kustas."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Izpludināt,Mozaīka,Melns"
+
+msgid "Cover"
+msgstr "Aizsegs"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Visi,Visi bez galvenā,Tikai galveno"
+
+msgid "Whose"
+msgstr "Kuras"
+
+msgid "Color in Focus"
+msgstr "Krāsa fokusā"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Krāsu un gaismu saglabā tikai tas, kas ir fokusā."
+
+msgid "What stands at the point,A distance"
+msgstr "Tas kas atrodas punktā,Attālums"
+
+msgid "Focus On"
+msgstr "Fokuss uz"
+
+msgid "Point X"
+msgstr "Punkts X"
+
+msgid "Point Y"
+msgstr "Punkts Y"
+
+msgid "Depth in Focus"
+msgstr "Asuma dziļums"
+
+msgid "Fog"
+msgstr "Migla"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Ieliek kadrā miglu: jo tālāk priekšmets, jo mazāk to redz."
+
+msgid "Density"
+msgstr "Blīvums"
+
+msgid "Clear Near the Camera"
+msgstr "Skaidrs pie kameras"
+
+msgid "Color Node"
+msgstr "Krāsu mezgls"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Viens lapas Krāsa mezgls: ripas, līknes, krāsu atlase un logs. To maina tajā lapā."
+
+msgid "Grade"
+msgstr "Krāsu korekcija"
+
+msgid "Lens Blur"
+msgstr "Objektīva izpludinājums"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Izpludina to, kas ir tuvāk vai tālāk par fokusu, kā dārgs objektīvs. Attālumus nosaka neironu tīkls."
+
+msgid "Light in the Dark"
+msgstr "Gaisma tumsā"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Atver ēnas tumšā video. Debesis un lampas neizdeg, un troksnis nepieaug."
+
+msgid "Deep Black"
+msgstr "Dziļi melns"
+
+msgid "Against Noise"
+msgstr "Pret troksni"
+
+msgid "Person and Background"
+msgstr "Cilvēks un fons"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Izgriež cilvēkus no fona bez zaļā ekrāna. Fons pazūd, tiek izpludināts, iegūst krāsu vai tiek nomainīts."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Noņemt,Nomainīt,Krāsa,Atstāt tikai fonu"
+
+msgid "Blur of the Background"
+msgstr "Fona izpludinājums"
+
+msgid "Light of the Background"
+msgstr "Fona spilgtums"
+
+msgid "Background without Color"
+msgstr "Fons bez krāsas"
+
+msgid "Hardness of the Edge"
+msgstr "Malas cietība"
+
+msgid "Skin Retouch"
+msgstr "Ādas retuša"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Padara sejas ādu gludu un vienmērīgu, bet acis skaidrākas. Mati, lūpas un uzacis paliek asas."
+
+msgid "Pores"
+msgstr "Poras"
+
+msgid "Even Tone"
+msgstr "Vienmērīgs tonis"
+
+msgid "Eyes"
+msgstr "Acis"
+
+msgid "Equalizer and Dynamics"
+msgstr "Ekvalaizers un dinamika"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Sešu joslu ekvalaizers, vārti, kompresors un ierobežotājs. To maina inspektorā."
+
+msgid "Moving Title"
+msgstr "Kustīgs titrs"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Teksts, kas parādās, kustas un pazūd. To maina inspektorā."
+
+msgid "Alone"
+msgstr "Bez attēla"
+
+msgid "Clear Voice"
+msgstr "Skaidra balss"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Atstāj balsi un noņem apkārtējo troksni: vēju, satiksmi, ventilatoru, pūli. To dara neironu tīkls, arī filmas atskaņošanas laikā."
+
+msgid "Without Noise"
+msgstr "Bez trokšņa"
+
+msgid "Even Loudness"
+msgstr "Vienmērīgs skaļums"
+
+msgid "Burn Away"
+msgstr "Izdegšana"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Kadrs izdeg un atklāj nākamo."
+
+msgid "Size of the Pieces"
+msgstr "Gabaliņu izmērs"
+
+msgid "Depth Reveal"
+msgstr "Atklāšana pa dziļumam"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Nākamais kadrs parādās no tālākā uz tuvāko ar kvēlojošu malu. Attālumus nosaka neironu tīkls."
+
+msgid "A flash of a camera."
+msgstr "Fotoaparāta zibspuldze."
+
+msgid "Rack Focus"
+msgstr "Fokusa pārnese"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Fokuss pāriet no viena kadra uz nākamo kā ar objektīvu. Attālumus nosaka neironu tīkls."
+
+msgid "Light Leak"
+msgstr "Gaismas noplūde"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Silta gaisma ieplūst kamerā un atstāj aiz sevis nākamo kadru."
+
+msgid "Right,Left"
+msgstr "Pa labi,Pa kreisi"
+
+msgid "Person Stays"
+msgstr "Cilvēks paliek"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Vispirms mainās vieta ap cilvēku, cilvēks pazūd pēdējais. Cilvēkus atrod neironu tīkls."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Krāsas izšķiras un atkal satiekas nākamajā kadrā."
+
+msgid "Glitch"
+msgstr "Traucējumi"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Signāls sabrūk un atgriežas jau ar nākamo kadru."
+
+msgid "Smooth Cut"
+msgstr "Plūstošs savienojums"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Savieno divus līdzīgus kadrus: neironu tīkls atrod, kas starp tiem ir pakustējies, un pārved vienu otrā, it kā griezuma nebūtu."
+
+msgid "Soft start and end"
+msgstr "Maigs sākums un beigas"
+
+msgid "Large,Usual,Small"
+msgstr "Lielas,Parastas,Mazas"
+
+msgid "Movements"
+msgstr "Kustības"
+
+msgid "Fly Through"
+msgstr "Lidojums cauri"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Kamera lido cauri kadram, garām tuvajam, uz nākamo. Attālumus nosaka neironu tīkls."
+
+msgid "Spin"
+msgstr "Griešanās"
+
+msgid "The camera turns over into the next shot."
+msgstr "Kamera apmet kūleni uz nākamo kadru."
+
+msgid "Whip Pan"
+msgstr "Kameras rāviens"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Kamera strauji aizraujas sāņus un apstājas jau nākamajā kadrā."
+
+msgid "Right,Left,Up,Down"
+msgstr "Pa labi,Pa kreisi,Augšup,Lejup"
+
+msgid "Zoom Through"
+msgstr "Caurtuvinājums"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Ātrs tuvinājums no viena kadra nākamajā."
+
+msgid "In,Out"
+msgstr "Tuvāk,Tālāk"

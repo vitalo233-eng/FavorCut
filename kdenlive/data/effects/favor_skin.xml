@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!DOCTYPE kpartgui>
+<effect xmlns="https://www.kdenlive.org" tag="favor_skin" id="favor_skin" type="video">
+    <name>Skin Retouch</name>
+    <description>Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp.</description>
+    <author>FavorOS</author>
+    <parameter type="animated" name="amount" default="70" min="0" max="100" decimals="0" suffix="%">
+        <name>Strength</name>
+    </parameter>
+    <parameter type="animated" name="texture" default="50" min="0" max="100" decimals="0" suffix="%">
+        <name>Pores</name>
+    </parameter>
+    <parameter type="animated" name="even" default="30" min="0" max="100" decimals="0" suffix="%">
+        <name>Even Tone</name>
+    </parameter>
+    <parameter type="animated" name="light" default="0" min="-100" max="100" decimals="0" suffix="%">
+        <name>Light</name>
+    </parameter>
+    <parameter type="animated" name="eyes" default="25" min="0" max="100" decimals="0" suffix="%">
+        <name>Eyes</name>
+    </parameter>
+    <parameter type="list" name="who" default="0" paramlist="0;1;2">
+        <paramlistdisplay>Everyone,Everyone but the main one,Only the main one</paramlistdisplay>
+        <name>Whose</name>
+    </parameter>
+</effect>

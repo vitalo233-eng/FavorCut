@@ -337,6 +337,9 @@ QVariant TimelineItemModel::data(const QModelIndex &index, int role) const
             return clip->clipName();
         }
         case ResourceRole: {
+            if (!clip->movingTitle().isEmpty()) {
+                return QStringLiteral("#ff7c6cf0"); // titles are seen among other clips
+            }
             QString result = clip->getProperty("resource");
             if (result == QLatin1String("<producer>")) {
                 result = clip->getProperty("mlt_service");

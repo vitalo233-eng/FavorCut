@@ -23,7 +23,7 @@
 #include <QScreen>
 #include <QScrollArea>
 
-constexpr QMargins kMarginAroundMixer = QMargins(6, 6, 6, 6);
+constexpr QMargins kMarginAroundMixer = QMargins(0, 0, 0, 0);
 constexpr QMargins kNoMargin = QMargins(0, 0, 0, 0);
 
 MixerManager::MixerManager(QWidget *parent)
@@ -210,7 +210,7 @@ void MixerManager::registerTrack(int tid, Mlt::Tractor *service, const QString &
         }
     });
 
-    if (mixerCount > 0) {
+    if (false) { // the strips have their own edges
         QWidget *separator = new MixerSeparator(this);
         m_channelsLayout->insertWidget(0, separator);
         m_separators[tid] = separator;

@@ -11924,15 +11924,8 @@ msgstr "تعتيم غير خطي"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr "إذا لم يكن التعتيم العادي طبيعيًّا بما فيه الكفاية، جرّب هذا."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
-msgstr "صفّر"
+msgstr "إعادة تعيين"
 
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:73
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:145
@@ -21815,12 +21808,8 @@ msgstr "قناة"
 msgid "No audio"
 msgstr "لا يوجد صوت"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
-msgstr "دسب"
+msgstr "dB"
 
 #: src/audiomixer/mixermanager.cpp:343
 #, kde-format
@@ -23449,10 +23438,8 @@ msgstr "شغل الوسائط"
 msgid "Unmute"
 msgstr "ألغ الكتم"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "اكتم"
+msgstr "كتم"
 
 #: src/bin/previewpanel.cpp:72
 #, kde-format
@@ -26757,26 +26744,38 @@ msgstr "60  إطار/ثا"
 msgid "Open Project…"
 msgstr "افتح مشروعًا…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
-msgstr "فتح الأخيرة"
+msgstr "أحدث ملفات"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
 msgstr "مسح سجل المشاريع الحديثة"
 
 msgid "Remove file from list"
 msgstr "أزل الملف من القائمة"
 
+#: src/dialogs/Splash.qml:477
+#, kde-format
 msgid "New Project…"
 msgstr "مشروع جديد…"
 
+#: src/dialogs/Splash.qml:505
+#, kde-format
 msgid "New From Profile"
 msgstr "جديد من تشكيلة"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
 msgstr "مسح سجل التشكيلات الحديثة"
 
+#: src/dialogs/Splash.qml:607
+#, kde-format
 msgid "Remove profile from list"
-msgstr "أزل التشكيلة من القائمة"
+msgstr "أزل تشكيلة من القائمة"
 
 msgid "Show on Startup"
 msgstr "أظهر عند البدء"
@@ -26784,21 +26783,33 @@ msgstr "أظهر عند البدء"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "انهار Favor Cut عند آخر بدء. هل تريد تصفير الضبط وإعادة التشغيل؟"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
 msgstr "ساعدنا لنجعل Favor Cut أفضل"
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
 msgstr "ساهم…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
 msgstr "تبرّع…"
 
+#: src/dialogs/Splash.qml:824
+#, kde-format
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>مرحبًا بك في إعداد Favor Cut السريع</h3>"
+msgstr "<h3>مرحبًا بك في إعداد كدنلايف السريع</h3>"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
 msgstr "استخدم دائمًا سمة الألوان الداكنة"
 
+#: src/dialogs/Splash.qml:842
+#, kde-format
 msgid "<b>Default Project Profile</b>"
 msgstr "<b>تشكيلة المشروع المبدئية</b>"
 
@@ -26811,18 +26822,34 @@ msgstr "الميز"
 msgid "Frame Rate"
 msgstr "معدل الإطارات"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "متداخل"
 
+#: src/dialogs/Splash.qml:1028
+#, kde-format
 msgid "Video Tracks"
 msgstr "مسارات الفيديو"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
-msgstr "مسارات الصوت"
+msgstr "مسارات الصّوت"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
 msgstr "يمكن تغيير هذا دائمًا لاحقًا في الإعدادات."
 
+#: src/dialogs/Splash.qml:1089
+#, kde-format
 msgid "Check Online Documentation"
 msgstr "راجع التوثيق عبر الإنترنت"
 
@@ -43559,9 +43586,26 @@ msgstr "%1س"
 msgid "Made from Kdenlive"
 msgstr "مبني على Kdenlive"
 
+msgid "Phone"
+msgstr "هاتف"
+
+msgid "All Settings…"
+msgstr "كل الإعدادات…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "العتاد"
+
+msgid "Neural"
+msgstr "الشبكات العصبية"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "لم يُعثر على شيء"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "كلّ المشاريع"
 
 msgid "Show in Folder"
 msgstr "إظهار في المجلد"
@@ -43621,9 +43665,6 @@ msgstr "اسم الملف"
 msgid "What to Export"
 msgstr "ما المراد تصديره"
 
-msgid "All Settings…"
-msgstr "كل الإعدادات…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "لا يمكن إنشاء هذا النوع من الملفات هنا: المرمِّز غير موجود"
 
@@ -43641,11 +43682,135 @@ msgstr "مرتفع"
 
 msgctxt "quality"
 msgid "Medium"
-msgstr "متوسط"
+msgstr "متوسطة"
 
 msgctxt "quality"
 msgid "Small File"
 msgstr "ملف صغير"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "أدرج"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "استبدل"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "استبدال"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "الدقة"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "المدة"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "الفضاء اللونيّ"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 ك.هرتز"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "القنوات"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "حجم الملفّ"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "ملف"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "المجلد الشخصي"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "الفيديو"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "الصور"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "الموسيقى"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "التنزيلات"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "الأقراص"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "رجوع"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "أعلى"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "مخصص"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "اعكس"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "إعادة تعيين"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "الصّبغة"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "التّشبّع"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "العرض"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "الارتفاع"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "أفقي"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "عمودي"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "النّعومة"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "المنحنيات"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "نافذة"
 
 msgctxt "settings"
 msgid "Processor"
@@ -43706,7 +43871,7 @@ msgstr "جارٍ القياس…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "بطاقة منفصلة · ذاكرتها الخاصة %1 غ.ب"
+msgstr "بطاقة منفصلة · %1 غيغابايت من ذاكرتها الخاصة"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
@@ -43717,7 +43882,7 @@ msgstr "%1 · تتولى التأثيرات العصبية، فتبقى بطاق
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "التكبير الذكي من 360p إلى 1440p: %1 إطار في الثانية · تتولى %2% من العمل"
+msgstr "التحجيم الفائق من 360p إلى 1440p: ‏%1 إطارًا في الثانية · يستهلك %2% من العمل"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -43789,6 +43954,10 @@ msgid "Opacity"
 msgstr "العتامة"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "وضع المزج"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "تشغيل عكسي"
 
@@ -43819,6 +43988,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "م.ث"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "توازن الصوت"
@@ -43826,8 +43999,152 @@ msgstr "توازن الصوت"
 msgid "Left / Right"
 msgstr "يسار / يمين"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "المعادل"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "إعدادات مسبقة"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "الصوت"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "دافئ"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "هاتف"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "النسبة"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "هجوم"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "الإصدار"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "محدد"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "العنوان"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "الوزن"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "الحجم"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "حاذِ"
+
+msgctxt "align"
+msgid "Left"
+msgstr "اليسار"
+
+msgctxt "align"
+msgid "Center"
+msgstr "الوسط"
+
+msgctxt "align"
+msgid "Right"
+msgstr "اليمين"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "اللون"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "ظل"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "الطبقة"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "عادي"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "تقتيم"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "ضرب"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "تفتيح"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "الشاشة"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "إضافة"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "تراكب"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "الفرق"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "أخرى"
+
 msgid "Select a clip to change it"
 msgstr "حدد مقطعًا لتعديله"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "شكل الموجي"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "منظار المتجهات"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "المدرج التكراري"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "إعادة تسمية…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "إعادة تعيين"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "حذف"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "حيوي"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "إظهار في المجلد"
 
 msgctxt "page"
 msgid "Media"
@@ -43846,6 +44163,42 @@ msgstr "المفتش"
 msgid "Export"
 msgstr "تصدير"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "ح"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "ح"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "كتم"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "ناعم"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "الكتابة"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "الحد"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "العنوان"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "أضف انتقالًا"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "التباين"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "الظلال"
@@ -43857,6 +44210,10 @@ msgstr "غاما"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "الكسب"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "الإزاحة"
 
 msgctxt "page"
 msgid "Edit"
@@ -43872,9 +44229,17 @@ msgstr "محرر الفيديو في FavorOS، مبني على Kdenlive."
 msgid "Color Wheels"
 msgstr "عجلات الألوان"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "المقاطع"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "المقاطع"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "انزلاق"
+msgstr "تحريك المقطع"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -43889,14 +44254,17 @@ msgstr "أداة الانزلاق"
 msgid "Save zone"
 msgstr "حفظ المنطقة"
 
-msgid "Neural"
-msgstr "الشبكات العصبية"
+msgid "Warmth"
+msgstr "الدفء"
 
 msgid "Smooth Motion"
 msgstr "حركة سلسة"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "يرسم بشبكة عصبية الإطارات الناقصة في مقطع مُبطَّأ أو مقطع منخفض معدل الإطارات."
+
+msgid "Light"
+msgstr "فاتح"
 
 msgid "Super Scale"
 msgstr "تكبير ذكي"
@@ -43909,3 +44277,888 @@ msgstr "التفاصيل"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "تلقائي,خفيف,سريع,الأفضل"
+
+msgid "Glow"
+msgstr "التوهج"
+
+msgid "Flash"
+msgstr "الفلاش"
+
+msgid "Prism"
+msgstr "موشور"
+
+msgid "Favor Cut has been updated"
+msgstr "تم تحديث Favor Cut"
+
+msgid "New Project"
+msgstr "مشروع جديد"
+
+msgid "Projects"
+msgstr "المشاريع"
+
+msgid "The file is not there"
+msgstr "الملف غير موجود"
+
+msgid "No project with such a name"
+msgstr "لا يوجد مشروع بهذا الاسم"
+
+msgid "Welcome! What is your first film?"
+msgstr "أهلاً بك! ما هو فيلمك الأول؟"
+
+msgid "Wide"
+msgstr "عريض"
+
+msgid "Computer and TV"
+msgstr "الحاسوب والتلفزيون"
+
+msgid "Posts"
+msgstr "المنشورات"
+
+msgid "Cinema"
+msgstr "السينما"
+
+msgid "Extra wide"
+msgstr "عريض جدًا"
+
+msgid "OSS with DMA access"
+msgstr "OSS مع وصول مباشر للذاكرة (DMA)"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "وضع في الأعلى"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "إلحاق بالنهاية"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "لا يوجد مقطع تحت رأس التشغيل لاستبداله"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "المقطع الجديد أقصر من المقطع المراد استبداله"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "تعذر وضع المقطع على الخط الزمني"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "اختر أولاً مقطعًا في مستودع الوسائط"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "الصفحة: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "إضافة عقدة"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "تعطيل العقدة أو تفعيلها"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "تعطيل كل العقد أو تفعيلها"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "الإطارات في الثانية"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "ترميز الفيديو"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 بت"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "ترميز الصوت"
+
+msgid "Mono"
+msgstr "أحادي"
+
+msgid "Stereo"
+msgstr "ستيريو"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "على الخط الزمني"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "المجلدات المثبتة"
+
+msgid "Do Not Keep at Hand"
+msgstr "إلغاء تثبيت المجلد"
+
+msgid "Add to Media Pool"
+msgstr "إضافة إلى مستودع الوسائط"
+
+msgid "Keep Folder at Hand"
+msgstr "تثبيت المجلد للوصول السريع"
+
+msgid "No films, sounds or pictures here"
+msgstr "لا توجد هنا أفلام أو أصوات أو صور"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "تغيير عقدة الألوان"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "إضافة عقدة ألوان"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "تبديل عقدة الألوان"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "إعادة ضبط كل عقد الألوان"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "لا يمكن تتبع الهدف بالنافذة إلا في فيلم يعمل إلى الأمام"
+
+msgid "The film could not be read"
+msgstr "تعذرت قراءة الفيلم"
+
+msgid "What the window follows was lost"
+msgstr "فقدت النافذة الهدف الذي تتتبعه"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "تطبيق تصحيح الألوان"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "الصبغة مقابل الصبغة"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "الصبغة مقابل التشبع"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "الصبغة مقابل الإضاءة"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "الإضاءة مقابل التشبع"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "التشبع مقابل التشبع"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "التقاط لون"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "إظهار التحديد"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "الإضاءة"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "محدد اللون"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "الإطار الذكي"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "تتبع الوجه"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "صوت واضح"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "بلا ضوضاء"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "توحيد مستوى الصوت"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "ساطع"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "الديناميكيات"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "الضاغط"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "كسب التعويض"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "بوابة الضوضاء"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "الحركة"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "الإيقاع"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "اللون الثاني"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "خلف الشخص"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "نص العنوان"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "تغيير العنوان"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "لا يمكن تتبع وجه بالإطار إلا في فيلم يعمل إلى الأمام"
+
+msgid "Follow the face"
+msgstr "إطار يتبع الوجه"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "تغيير الصوت"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "جارٍ البحث عن الوجوه: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "تغيير وضع المزج"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "حرق اللون"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "تفتيح اللون"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "ضوء ناعم"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "ضوء قاسٍ"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "الاستبعاد"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "عرض RGB"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "لم يُعثر على ملف LUT: ‏%1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "إيقاف"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "تشغيل"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "إزالة LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "إعادة ضبط الكل"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "العقد"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "انقل رأس التشغيل إلى مقطع لتصحيح ألوانه"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "حرّك عجلة أو منحنى: تظهر العقدة الأولى تلقائيًا"
+
+msgid "Remove Keyframe"
+msgstr "إزالة الإطار المفتاحي"
+
+msgid "Add Keyframe"
+msgstr "إضافة إطار مفتاحي"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "تتبع للخلف"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "إيقاف التتبع"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "تتبع للأمام"
+
+msgid "First put a window on what is to be followed"
+msgstr "ضع أولاً نافذة على ما تريد تتبعه"
+
+msgid "Remove All Keyframes"
+msgstr "إزالة كل الإطارات المفتاحية"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "مسح التتبع"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "تطبيق ألوان هذا المقطع"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "السينما"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "مساء دافئ"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "ليلة باردة"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "فيلم باهت"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "فضي"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "أبيض وأسود"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "وردي"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "الغابة"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "نيون"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "صورة قديمة"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "بشرة صافية"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "ليس جدول ألوان: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "إضافة ملفات LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "جداول الألوان"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "حفظ هذه الصورة وتصحيح ألوانها"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "النقر المزدوج يطبق تصحيح الألوان"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "تطبيق الألوان"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "إضافة إلى العقد"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "حذف اللقطة الثابتة"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "المظاهر"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "اللقطات الثابتة"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "أفلت ملفات ‎.cube هنا أو اضغط علامة الزائد في الأعلى"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "الكاميرا في الأعلى تحفظ الصورة مع تصحيح ألوانها"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "العناوين"
+
+msgid "No face was found in the clip"
+msgstr "لم يُعثر على أي وجه في المقطع"
+
+msgid "%1 fps"
+msgstr "%1 إطار/ث"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "صعود"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "اتساع"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "شريط"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "لوحات"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "نيون"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "قفز"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "نصفان"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "خلل رقمي"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "لمعان"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "تعبئة"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "موجة"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "صدمة"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "شارة النهاية"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "زجاج"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "إضافة عنوان"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "العناوين"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "العناوين السفلية"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "ساطعة"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "نهاية الفيلم"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "عنوانك"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "السطر الثاني"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "إخراج\nاسمك\n\nالموسيقى\nاسمك\n\nشكرًا على المشاهدة"
+
+msgid "Timeline View Options"
+msgstr "خيارات عرض الخط الزمني"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "تشذيب"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "الشفرة"
+
+msgid "Jump to Start"
+msgstr "الانتقال إلى البداية"
+
+msgid "Play Reverse"
+msgstr "تشغيل عكسي"
+
+msgid "Jump to End"
+msgstr "الانتقال إلى النهاية"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "حرارة اللون"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "الميل اللوني"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "نقطة الارتكاز"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "تفاصيل متوسطة"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "تعزيز اللون"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "الظلال"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "الإضاءات العالية"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "مزج الإضاءة"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "المنحنيات والمفتاح والنافذة"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "المعرض"
+
+msgid "Audio Waveforms"
+msgstr "الأشكال الموجية للصوت"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "صوت %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "فيديو %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "كيفية تركيب الصورة على المسارات التي تحتها. يُغيَّر في المفتش."
+
+msgid "Bring Back Color"
+msgstr "إعادة الألوان"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "يلوّن فيلمًا بالأبيض والأسود: تعرف شبكة عصبية ألوان البشرة والسماء والعشب والخشب."
+
+msgid "Steadiness"
+msgstr "ثبات الألوان"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "يُبقي فقط ما هو أقرب من مسافة معينة، أو يعرض خريطة المسافات."
+
+msgid "Only what is near,Map of distances"
+msgstr "القريب فقط,خريطة المسافات"
+
+msgid "Result"
+msgstr "النتيجة"
+
+msgid "Nearness"
+msgstr "القرب"
+
+msgid "Hide Faces"
+msgstr "إخفاء الوجوه"
+
+msgid "Finds faces and covers them while they move."
+msgstr "يعثر على الوجوه ويغطيها أثناء حركتها."
+
+msgid "Blur,Mosaic,Black"
+msgstr "تمويه,فسيفساء,أسود"
+
+msgid "Cover"
+msgstr "التغطية بـ"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "الجميع,الجميع عدا الرئيسي,الرئيسي فقط"
+
+msgid "Whose"
+msgstr "وجوه من"
+
+msgid "Color in Focus"
+msgstr "اللون في نطاق التركيز"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "ما هو في نطاق التركيز فقط يحتفظ بلونه وإضاءته."
+
+msgid "What stands at the point,A distance"
+msgstr "ما يقع عند النقطة,مسافة محددة"
+
+msgid "Focus On"
+msgstr "التركيز على"
+
+msgid "Point X"
+msgstr "النقطة X"
+
+msgid "Point Y"
+msgstr "النقطة Y"
+
+msgid "Depth in Focus"
+msgstr "عمق الميدان"
+
+msgid "Fog"
+msgstr "ضباب"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "يضيف ضبابًا إلى الصورة: كلما ابتعد الشيء قلّ ظهوره."
+
+msgid "Density"
+msgstr "الكثافة"
+
+msgid "Clear Near the Camera"
+msgstr "صافٍ قرب الكاميرا"
+
+msgid "Color Node"
+msgstr "عقدة ألوان"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "عقدة واحدة من صفحة الألوان: العجلات والمنحنيات ومحدد اللون والنافذة. تُعدَّل في تلك الصفحة."
+
+msgid "Grade"
+msgstr "تصحيح الألوان"
+
+msgid "Lens Blur"
+msgstr "تمويه العدسة"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "يموه ما هو أقرب أو أبعد من نقطة التركيز كما تفعل العدسات الغالية. تحدد المسافاتِ شبكة عصبية."
+
+msgid "Light in the Dark"
+msgstr "ضوء في العتمة"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "يفتح ظلال الفيلم المعتم. لا تحترق السماء ولا المصابيح، ولا تزداد الضوضاء."
+
+msgid "Deep Black"
+msgstr "عمق الأسود"
+
+msgid "Against Noise"
+msgstr "ضد الضوضاء"
+
+msgid "Person and Background"
+msgstr "الشخص والخلفية"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "يفصل الأشخاص عن الخلفية بلا شاشة خضراء. تُزال الخلفية أو تُموَّه أو تأخذ لونًا أو تُستبدل."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "إزالة,استبدال,لون,الإبقاء على الخلفية فقط"
+
+msgid "Blur of the Background"
+msgstr "تمويه الخلفية"
+
+msgid "Light of the Background"
+msgstr "إضاءة الخلفية"
+
+msgid "Background without Color"
+msgstr "خلفية بلا ألوان"
+
+msgid "Hardness of the Edge"
+msgstr "حدة الحافة"
+
+msgid "Skin Retouch"
+msgstr "تنقيح البشرة"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "يجعل بشرة الوجوه ناعمة ومتجانسة والعينين أوضح. يبقى الشعر والشفتان والحاجبان حادة."
+
+msgid "Pores"
+msgstr "المسام"
+
+msgid "Even Tone"
+msgstr "توحيد اللون"
+
+msgid "Eyes"
+msgstr "العينان"
+
+msgid "Equalizer and Dynamics"
+msgstr "معادل الصوت والديناميكيات"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "معادل صوت من ستة نطاقات وبوابة وضاغط ومحدِّد. تُعدَّل في المفتش."
+
+msgid "Moving Title"
+msgstr "عنوان متحرك"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "نص يظهر ويتحرك ويختفي. يُغيَّر في المفتش."
+
+msgid "Alone"
+msgstr "بدون صورة"
+
+msgid "Clear Voice"
+msgstr "صوت واضح"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "يُبقي الصوت البشري ويزيل الضجيج من حوله: الريح والمرور والمروحة والحشد. تقوم بذلك شبكة عصبية، حتى أثناء تشغيل الفيلم."
+
+msgid "Without Noise"
+msgstr "بلا ضوضاء"
+
+msgid "Even Loudness"
+msgstr "توحيد مستوى الصوت"
+
+msgid "Burn Away"
+msgstr "احتراق"
+
+msgid "The picture burns away and shows the next one."
+msgstr "تحترق الصورة وتكشف التالية."
+
+msgid "Size of the Pieces"
+msgstr "حجم القطع"
+
+msgid "Depth Reveal"
+msgstr "كشف حسب العمق"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "تأتي اللقطة التالية من أبعد شيء إلى أقربه بحافة متوهجة. تحدد المسافاتِ شبكة عصبية."
+
+msgid "A flash of a camera."
+msgstr "ومضة كاميرا."
+
+msgid "Rack Focus"
+msgstr "نقل التركيز"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "يُسحب التركيز من لقطة إلى التالية كما تفعل العدسة. تحدد المسافاتِ شبكة عصبية."
+
+msgid "Light Leak"
+msgstr "تسرب ضوء"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "يدخل ضوء دافئ إلى الكاميرا ويترك خلفه اللقطة التالية."
+
+msgid "Right,Left"
+msgstr "يمين,يسار"
+
+msgid "Person Stays"
+msgstr "الشخص يبقى"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "يتغير المكان حول الشخص أولاً، ويرحل الشخص أخيرًا. تعثر على الأشخاص شبكة عصبية."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "تتفرق الألوان ثم تلتقي من جديد في اللقطة التالية."
+
+msgid "Glitch"
+msgstr "تشويش"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "تتعطل الإشارة ثم تعود باللقطة التالية."
+
+msgid "Smooth Cut"
+msgstr "قطع سلس"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "يصل بين لقطتين متشابهتين: تكتشف شبكة عصبية ما تحرك بينهما وتنقل إحداهما إلى الأخرى كأنه لا يوجد قطع."
+
+msgid "Soft start and end"
+msgstr "بداية ونهاية ناعمتان"
+
+msgid "Large,Usual,Small"
+msgstr "كبيرة,عادية,صغيرة"
+
+msgid "Movements"
+msgstr "الحركات"
+
+msgid "Fly Through"
+msgstr "طيران عبر المشهد"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "تطير الكاميرا عبر الصورة متجاوزة ما هو قريب إلى اللقطة التالية. تحدد المسافاتِ شبكة عصبية."
+
+msgid "Spin"
+msgstr "دوران"
+
+msgid "The camera turns over into the next shot."
+msgstr "تنقلب الكاميرا إلى اللقطة التالية."
+
+msgid "Whip Pan"
+msgstr "التفاف خاطف"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "تُقذف الكاميرا جانبًا وتهبط في اللقطة التالية."
+
+msgid "Right,Left,Up,Down"
+msgstr "يمين,يسار,أعلى,أسفل"
+
+msgid "Zoom Through"
+msgstr "زوم خلال المشهد"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "زوم سريع من لقطة إلى التالية."
+
+msgid "In,Out"
+msgstr "اقتراب,ابتعاد"

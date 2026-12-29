@@ -156,7 +156,7 @@ void TransitionsRepository::parseType(Mlt::Properties *metadata, Info &res)
 QSet<QString> TransitionsRepository::getSingleTrackTransitions()
 {
     // Disabled until same track transitions is implemented
-    return {QStringLiteral("slide"), QStringLiteral("dissolve"), QStringLiteral("wipe"), QStringLiteral("mix")};
+    return {QStringLiteral("favor_smooth"), QStringLiteral("favor_personlast"), QStringLiteral("favor_farfirst"), QStringLiteral("favor_through"), QStringLiteral("favor_focus"), QStringLiteral("favor_whip"), QStringLiteral("favor_zoom"), QStringLiteral("favor_turn"), QStringLiteral("favor_light"), QStringLiteral("favor_burn"), QStringLiteral("favor_flash"), QStringLiteral("favor_signal"), QStringLiteral("favor_prism"), QStringLiteral("slide"), QStringLiteral("dissolve"), QStringLiteral("wipe"), QStringLiteral("mix")};
 }
 
 QStringList TransitionsRepository::assetIncludedPath() const

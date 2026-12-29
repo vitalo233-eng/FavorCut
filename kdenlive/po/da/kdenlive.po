@@ -1550,23 +1550,8 @@ msgstr ""
 msgid "Apply Contrast Adaptive Sharpen filter to video stream."
 msgstr ""
 
-#: data/effects/avfilter/avfilter_cas.xml:8
-#: data/effects/avfilter/avfilter_crossfeed.xml:10
-#: data/effects/avfilter/avfilter_fspp.xml:15
-#: data/effects/avfilter/avfilter_gradfun.xml:11
-#: data/effects/avfilter/avfilter_histeq.xml:8
-#: data/effects/avfilter/avfilter_huesaturation.xml:26
-#: data/effects/avfilter/avfilter_noise.xml:11
-#: data/effects/avfilter/avfilter_noise.xml:39
-#: data/effects/avfilter/avfilter_noise.xml:53
-#: data/effects/avfilter/avfilter_noise.xml:67
-#: data/effects/avfilter/avfilter_normalize.xml:24
-#: data/effects/frei0r/frei0r_normaliz0r.xml:24
-#: data/effects/frei0r/frei0r_squigglevision.xml:8
-#, fuzzy, kde-format
-#| msgid "Stretch X"
 msgid "Strength"
-msgstr "Stræk x"
+msgstr "Styrke"
 
 #: data/effects/avfilter/avfilter_cas.xml:9
 #, kde-format
@@ -10031,10 +10016,6 @@ msgstr "Slutgain"
 msgid "Offset"
 msgstr "Forskydning"
 
-#: data/effects/frei0r/frei0r_cairogradient.xml:39
-#: data/effects/frei0r/frei0r_softglow.xml:9
-#, fuzzy, kde-format
-#| msgid "Blend mode"
 msgid "Blend Mode"
 msgstr "Blandingstilstand"
 
@@ -12294,13 +12275,6 @@ msgstr "Ikke-lineær dæmpning"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr "Hvis normal dæmpning ikke ser naturlig nok ud, så prøv denne."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
 msgstr "Nulstil"
 
@@ -19955,11 +19929,8 @@ msgstr ""
 msgid "Grain and Noise"
 msgstr ""
 
-#: data/kdenliveeffectscategory.rc:22
-#, fuzzy, kde-format
-#| msgid "Qualities"
 msgid "Utilities"
-msgstr "Kvaliteter"
+msgstr "Hjælpeprogrammer"
 
 #: data/kdenliveeffectscategory.rc:26
 #, fuzzy, kde-format
@@ -22241,10 +22212,6 @@ msgstr "C"
 msgid "No audio"
 msgstr "Optag lyd"
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -22291,9 +22258,6 @@ msgctxt "Balance left"
 msgid "L"
 msgstr "L"
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, fuzzy, kde-format
-#| msgid "R"
 msgctxt "Balance right"
 msgid "R"
 msgstr "R"
@@ -23962,10 +23926,8 @@ msgstr "Afspil zone"
 msgid "Unmute"
 msgstr "Lydløs fra"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
-msgstr "Lydløs"
+msgstr "Slå lyden fra"
 
 #: src/bin/previewpanel.cpp:72
 #, fuzzy, kde-format
@@ -27374,26 +27336,44 @@ msgstr ""
 msgid "Open Project…"
 msgstr "Åbn projekt…"
 
+#: src/dialogs/Splash.qml:334
+#, fuzzy, kde-format
+#| msgid "Open Document"
 msgid "Open Recent"
-msgstr "Åbn seneste"
+msgstr "Åbn dokument"
 
+#: src/dialogs/Splash.qml:342
+#, fuzzy, kde-format
+#| msgid "Recent Projects"
 msgid "Clear History of Recent Projects"
-msgstr "Ryd historikken over seneste projekter"
+msgstr "Nylige projekter"
 
 msgid "Remove file from list"
 msgstr "Fjern fil fra listen"
 
+#: src/dialogs/Splash.qml:477
+#, fuzzy, kde-format
+#| msgid "Archive Project"
 msgid "New Project…"
-msgstr "Nyt projekt…"
+msgstr "Arkivér projekt"
 
+#: src/dialogs/Splash.qml:505
+#, fuzzy, kde-format
+#| msgid "Manage proxy profiles"
 msgid "New From Profile"
-msgstr "Nyt fra profil"
+msgstr "Håndtér proxy-profiler"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Ryd historikken over seneste profiler"
+msgstr ""
 
+#: src/dialogs/Splash.qml:607
+#, fuzzy, kde-format
+#| msgid "Remove proxy clip"
+#| msgid_plural "Remove proxy clips"
 msgid "Remove profile from list"
-msgstr "Fjern profil fra listen"
+msgstr "Fjern proxyklip"
 
 msgid "Show on Startup"
 msgstr "Vis ved opstart"
@@ -27401,23 +27381,38 @@ msgstr "Vis ved opstart"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut gik ned ved sidste start. Vil du nulstille konfigurationen og genstarte?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr "Hjælp os med at gøre Favor Cut endnu bedre"
+msgstr ""
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
-msgstr "Bidrag…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:771
+#, fuzzy, kde-format
+#| msgid "Donate"
 msgid "Donate…"
-msgstr "Donér…"
+msgstr "Donér"
 
+#: src/dialogs/Splash.qml:824
+#, fuzzy, kde-format
+#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Velkommen til hurtig opsætning af Favor Cut</h3>"
+msgstr "Velkommen til Favor Cut %1"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "Brug altid mørkt farvetema"
+msgstr ""
 
+#: src/dialogs/Splash.qml:842
+#, fuzzy, kde-format
+#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>Standardprojektprofil</b>"
+msgstr "Skift standardprojektprofil"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -27428,20 +27423,39 @@ msgstr "Opløsning"
 msgid "Frame Rate"
 msgstr "Billedhastighed"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Interlaced"
 
+#: src/dialogs/Splash.qml:1028
+#, fuzzy, kde-format
+#| msgid "Video tracks"
 msgid "Video Tracks"
 msgstr "Videospor"
 
+#: src/dialogs/Splash.qml:1037
+#, fuzzy, kde-format
+#| msgid "Audio tracks"
 msgid "Audio Tracks"
 msgstr "Lydspor"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "Dette kan altid ændres senere i indstillingerne."
+msgstr ""
 
+#: src/dialogs/Splash.qml:1089
+#, fuzzy, kde-format
+#| msgid "Document to open"
 msgid "Check Online Documentation"
-msgstr "Se dokumentationen på nettet"
+msgstr "Dokument der skal åbnes"
 
 msgid "Start Editing"
 msgstr "Begynd redigering"
@@ -45099,9 +45113,26 @@ msgstr "%1t"
 msgid "Made from Kdenlive"
 msgstr "Bygget på Kdenlive"
 
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "All Settings…"
+msgstr "Alle indstillinger…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Hardware"
+
+msgid "Neural"
+msgstr "Neuralt"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Intet fundet"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Alle projekter"
 
 msgid "Show in Folder"
 msgstr "Vis i mappe"
@@ -45161,15 +45192,12 @@ msgstr "Filnavn"
 msgid "What to Export"
 msgstr "Hvad skal eksporteres"
 
-msgid "All Settings…"
-msgstr "Alle indstillinger…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Denne type fil kan ikke laves her: koderen mangler"
 
 msgctxt "quality"
 msgid "Fixed"
-msgstr "Konstant"
+msgstr "Fast"
 
 msgctxt "quality"
 msgid "Best"
@@ -45186,6 +45214,122 @@ msgstr "Mellem"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Lille fil"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Indsæt"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Overskriv"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Erstat"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Opløsning"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Varighed"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Farverum"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanaler"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Fil"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Hjemmemappe"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Videoer"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Billeder"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Musik"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Overførsler"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Skrivebord"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Diske"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Tilbage"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Eget valg"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Invertér"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Nulstil"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Farvetone"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Mætning"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Bredde"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Højde"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Vandret"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Lodret"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Blødhed"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Kurver"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Vindue"
 
 msgctxt "settings"
 msgid "Processor"
@@ -45225,7 +45369,7 @@ msgstr "Grafikkort"
 
 msgctxt "@action:button"
 msgid "Measure Speed"
-msgstr "Mål hastigheden"
+msgstr "Mål hastighed"
 
 msgid "Looking for graphics cards…"
 msgstr "Søger efter grafikkort…"
@@ -45246,7 +45390,7 @@ msgstr "Måler…"
 
 msgctxt "graphics card"
 msgid "Separate card · %1 GB of its own memory"
-msgstr "Separat kort · %1 GB egen hukommelse"
+msgstr "Separat grafikkort · %1 GB egen hukommelse"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
@@ -45257,7 +45401,7 @@ msgstr "%1 · overtager neurale effekter, grafikkortene forbliver ledige"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Smart opskalering fra 360p til 1440p: %1 billeder pr. sekund · tager %2 % af arbejdet"
+msgstr "Super Scale fra 360p til 1440p: %1 billeder i sekundet · bruger %2% af kapaciteten"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -45359,6 +45503,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panorering"
@@ -45366,8 +45514,116 @@ msgstr "Panorering"
 msgid "Left / Right"
 msgstr "Venstre / højre"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Equalizer"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Forudindstillinger"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Stemme"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Varm"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Telefon"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Udgave"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Titel"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Størrelse"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Justér"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Venstre"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Centreret"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Højre"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Farve"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Skygge"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normal"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Skærm"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Tilføj"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Overlay"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Andet"
+
 msgid "Select a clip to change it"
 msgstr "Vælg et klip for at ændre det"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Bølgeform"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorskop"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Omdøb…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Nulstil"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Slet"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Livlig"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Vis i mappe"
 
 msgctxt "page"
 msgid "Media"
@@ -45386,6 +45642,38 @@ msgstr "Inspektør"
 msgid "Export"
 msgstr "Eksportér"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "R"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Slå lyden fra"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Blød"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Skrivning"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Titel"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Tilføj overgang"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrast"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Lift"
@@ -45397,6 +45685,10 @@ msgstr "Gamma"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Forstærkning"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Forskydning"
 
 msgctxt "page"
 msgid "Edit"
@@ -45412,9 +45704,17 @@ msgstr "Videoredigeringen i FavorOS, bygget på Kdenlive."
 msgid "Color Wheels"
 msgstr "Farvehjul"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Klip"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Klip"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Forskyd"
+msgstr "Glid"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -45429,14 +45729,17 @@ msgstr "Forskydningsværktøj"
 msgid "Save zone"
 msgstr "Gem zone"
 
-msgid "Neural"
-msgstr "Neuralt"
+msgid "Warmth"
+msgstr "Varme"
 
 msgid "Smooth Motion"
 msgstr "Jævn bevægelse"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Tegner de manglende billeder i et klip i slowmotion eller et klip med lav billedhastighed med et neuralt netværk."
+
+msgid "Light"
+msgstr "Lys"
 
 msgid "Super Scale"
 msgstr "Smart opskalering"
@@ -45449,3 +45752,940 @@ msgstr "Detaljer"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automatisk,Let,Hurtig,Fin"
+
+msgid "Glow"
+msgstr "Skær"
+
+msgid "Flash"
+msgstr "Blitz"
+
+msgid "Prism"
+msgstr "Prisme"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut er blevet opdateret"
+
+msgid "New Project"
+msgstr "Nyt projekt"
+
+msgid "Projects"
+msgstr "Projekter"
+
+msgid "The file is not there"
+msgstr "Filen er der ikke"
+
+msgid "No project with such a name"
+msgstr "Intet projekt med det navn"
+
+msgid "Welcome! What is your first film?"
+msgstr "Velkommen! Hvad bliver din første film?"
+
+msgid "Wide"
+msgstr "Bred"
+
+msgid "Computer and TV"
+msgstr "Computer og tv"
+
+msgid "Posts"
+msgstr "Opslag"
+
+msgid "Cinema"
+msgstr "Biograf"
+
+msgid "Extra wide"
+msgstr "Ekstra bred"
+
+msgid "OSS with DMA access"
+msgstr "OSS med DMA-adgang"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Læg øverst"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Tilføj til sidst"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Der er intet klip under afspilningshovedet at erstatte"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Det nye klip er kortere end det, der skal erstattes"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Klippet kunne ikke lægges på tidslinjen"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Vælg først et klip i mediepuljen"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Side: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Tilføj node"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Slå noden fra eller til"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Slå alle noder fra eller til"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Billeder i sekundet"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Videocodec"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1 bit"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Lydcodec"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Filstørrelse"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "På tidslinjen"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Gemte mapper"
+
+msgid "Do Not Keep at Hand"
+msgstr "Fjern fra gemte mapper"
+
+msgid "Add to Media Pool"
+msgstr "Føj til mediepuljen"
+
+msgid "Keep Folder at Hand"
+msgstr "Gem mappe ved hånden"
+
+msgid "No films, sounds or pictures here"
+msgstr "Ingen film, lyde eller billeder her"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Op"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Skift farvenode"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Tilføj farvenode"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Slå farvenode til/fra"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Nulstil alle farvenoder"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Vinduet kan kun følge med i en film, der kører forlæns"
+
+msgid "The film could not be read"
+msgstr "Filmen kunne ikke læses"
+
+msgid "What the window follows was lost"
+msgstr "Det, vinduet fulgte, gik tabt"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Anvend grade"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Kulør mod kulør"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Kulør mod mætning"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Kulør mod luminans"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Luminans mod mætning"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Mætning mod mætning"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Vælg farve"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Vis udvalg"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Luminans"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Kvalifikator"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Smart beskæring"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Følg ansigtet"
+
+msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Blandingstilstand"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Klar stemme"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Uden støj"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Jævn lydstyrke"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Lys"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dynamik"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Kompressor"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Forhold"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Attack"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Make-up-forstærkning"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Noise gate"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Limiter"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Bevægelse"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Tempo"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Tykkelse"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Anden farve"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Lag"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Bag personen"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Titlens tekst"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Ændr titel"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Billedudsnittet kan kun følge et ansigt i en film, der kører forlæns"
+
+msgid "Follow the face"
+msgstr "Følg ansigtet"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Skift lyd"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Søger efter ansigter: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Skift blandingstilstand"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Gør mørkere"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Multiplicer"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Farvebrænding"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Gør lysere"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Farveaflysning"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Blødt lys"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Hårdt lys"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Forskel"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Udelukkelse"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "Parade"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "LUT-filen blev ikke fundet: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Slå fra"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Slå til"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Fjern LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Nulstil alt"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Noder"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Flyt afspilningshovedet til et klip for at grade det"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Flyt et hjul eller en kurve: den første node opstår af sig selv"
+
+msgid "Remove Keyframe"
+msgstr "Fjern keyframe"
+
+msgid "Add Keyframe"
+msgstr "Tilføj keyframe"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Spor baglæns"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Stop sporing"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Spor forlæns"
+
+msgid "First put a window on what is to be followed"
+msgstr "Sæt først et vindue på det, der skal følges"
+
+msgid "Remove All Keyframes"
+msgstr "Fjern alle keyframes"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Ryd sporing"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Anvend dette klips grade"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Biograf"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Varm aften"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Kold nat"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Falmet film"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Sølv"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Sort-hvid"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Rosa"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Skov"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Gammelt foto"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Ren hud"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Ikke en farvetabel: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Tilføj LUT-filer"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Farvetabeller"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Gem dette billede med dets grade"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Dobbeltklik anvender graden"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Anvend grade"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Føj til noderne"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Slet still"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Looks"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Stills"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Slip .cube-filer her, eller tryk på plusset ovenfor"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Kameraet ovenfor gemmer et billede sammen med dets grade"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Titler"
+
+msgid "No face was found in the clip"
+msgstr "Der blev ikke fundet noget ansigt i klippet"
+
+msgid "%1 fps"
+msgstr "%1 fps"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Stigende"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Rummelig"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Streg"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Plader"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Hoppende"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Halvdele"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Glitch"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Skin"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Ramme"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Udfyldning"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Bølge"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Nedslag"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Rulletekster"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Glas"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Tilføj titel"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Titler"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Navneskilte"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Stærke farver"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Filmens slutning"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Din titel"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Anden linje"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Instruktion\nDit navn\n\nMusik\nDit navn\n\nTak fordi du så med"
+
+msgid "Timeline View Options"
+msgstr "Visningsindstillinger for tidslinjen"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Trim"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Klinge"
+
+msgid "Jump to Start"
+msgstr "Gå til start"
+
+msgid "Play Reverse"
+msgstr "Afspil baglæns"
+
+msgid "Jump to End"
+msgstr "Gå til slut"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Temp."
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Farvetone"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Omdrejningspunkt"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Mellemdetaljer"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Farveboost"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Skygger"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Højlys"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Lum-miks"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Kurver, key, vindue"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galleri"
+
+msgid "Audio Waveforms"
+msgstr "Lydbølgeformer"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Lyd %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Hvordan billedet ligger på sporene nedenunder. Det ændres i Inspektøren."
+
+msgid "Bring Back Color"
+msgstr "Giv farven tilbage"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Farvelægger en sort-hvid film: et neuralt netværk ved, hvilken farve hud, himmel, græs og træ har."
+
+msgid "Steadiness"
+msgstr "Farvestabilitet"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Beholder kun det, der er nærmere end en vis afstand, eller viser afstandskortet."
+
+msgid "Only what is near,Map of distances"
+msgstr "Kun det nære,Afstandskort"
+
+msgid "Result"
+msgstr "Resultat"
+
+msgid "Nearness"
+msgstr "Nærhed"
+
+msgid "Hide Faces"
+msgstr "Skjul ansigter"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Finder ansigter og dækker dem, mens de bevæger sig."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Slør,Mosaik,Sort"
+
+msgid "Cover"
+msgstr "Dækning"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Alle,Alle undtagen hovedpersonen,Kun hovedpersonen"
+
+msgid "Whose"
+msgstr "Hvis"
+
+msgid "Color in Focus"
+msgstr "Farve i fokus"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Kun det, der er i fokus, beholder sin farve og sit lys."
+
+msgid "What stands at the point,A distance"
+msgstr "Det der står i punktet,En afstand"
+
+msgid "Focus On"
+msgstr "Fokus på"
+
+msgid "Point X"
+msgstr "Punkt X"
+
+msgid "Point Y"
+msgstr "Punkt Y"
+
+msgid "Depth in Focus"
+msgstr "Dybdeskarphed"
+
+msgid "Fog"
+msgstr "Tåge"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Lægger tåge i billedet: jo længere væk noget er, des mindre ses det."
+
+msgid "Density"
+msgstr "Tæthed"
+
+msgid "Clear Near the Camera"
+msgstr "Klart nær kameraet"
+
+msgid "Color Node"
+msgstr "Farvenode"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "En node fra siden Farve: hjul, kurver, kvalifikator og vindue. Den ændres på den side."
+
+msgid "Grade"
+msgstr "Grade"
+
+msgid "Lens Blur"
+msgstr "Objektivsløring"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Slører det, der er nærmere eller fjernere end fokus, som et dyrt objektiv. Et neuralt netværk finder afstandene."
+
+msgid "Light in the Dark"
+msgstr "Lys i mørket"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Løfter skyggerne i en mørk film. Himmel og lamper brænder ikke ud, og støjen vokser ikke."
+
+msgid "Deep Black"
+msgstr "Dyb sort"
+
+msgid "Against Noise"
+msgstr "Mod støj"
+
+msgid "Person and Background"
+msgstr "Person og baggrund"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Skærer mennesker fri af baggrunden uden greenscreen. Baggrunden fjernes, sløres, får en farve eller udskiftes."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Fjern,Udskift,Farve,Behold kun baggrunden"
+
+msgid "Blur of the Background"
+msgstr "Sløring af baggrunden"
+
+msgid "Light of the Background"
+msgstr "Lys i baggrunden"
+
+msgid "Background without Color"
+msgstr "Baggrund uden farve"
+
+msgid "Hardness of the Edge"
+msgstr "Kantens hårdhed"
+
+msgid "Skin Retouch"
+msgstr "Hudretouchering"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Gør huden i ansigter glat og jævn og øjnene klarere. Hår, læber og bryn forbliver skarpe."
+
+msgid "Pores"
+msgstr "Porer"
+
+msgid "Even Tone"
+msgstr "Jævn hudtone"
+
+msgid "Eyes"
+msgstr "Øjne"
+
+msgid "Equalizer and Dynamics"
+msgstr "Equalizer og dynamik"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "En equalizer med seks bånd, en gate, en kompressor og en limiter. Den ændres i Inspektøren."
+
+msgid "Moving Title"
+msgstr "Animeret titel"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Tekst, der kommer, bevæger sig og forsvinder. Den ændres i Inspektøren."
+
+msgid "Alone"
+msgstr "Uden billede"
+
+msgid "Clear Voice"
+msgstr "Klar stemme"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Beholder stemmen og fjerner støjen omkring: vind, trafik, en ventilator, en folkemængde. Et neuralt netværk gør det, også mens filmen afspilles."
+
+msgid "Without Noise"
+msgstr "Uden støj"
+
+msgid "Even Loudness"
+msgstr "Jævn lydstyrke"
+
+msgid "Burn Away"
+msgstr "Brænd væk"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Billedet brænder væk og viser det næste."
+
+msgid "Size of the Pieces"
+msgstr "Stykkernes størrelse"
+
+msgid "Depth Reveal"
+msgstr "Dybdeafsløring"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Den næste indstilling kommer fra det fjerneste til det nærmeste med en glødende kant. Et neuralt netværk finder afstandene."
+
+msgid "A flash of a camera."
+msgstr "Et kamerablitz."
+
+msgid "Rack Focus"
+msgstr "Fokusskift"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Fokus trækkes fra den ene indstilling til den næste, som med et objektiv. Et neuralt netværk finder afstandene."
+
+msgid "Light Leak"
+msgstr "Lyslæk"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Varmt lys falder ind i kameraet og efterlader den næste indstilling."
+
+msgid "Right,Left"
+msgstr "Højre,Venstre"
+
+msgid "Person Stays"
+msgstr "Personen bliver"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Stedet omkring personen skifter først; personen forsvinder til sidst. Et neuralt netværk finder menneskene."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Farverne skilles ad og mødes igen i den næste indstilling."
+
+msgid "Glitch"
+msgstr "Forstyrrelse"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Signalet bryder sammen og vender tilbage med den næste indstilling."
+
+msgid "Smooth Cut"
+msgstr "Smooth Cut"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Forbinder to indstillinger, der ligner hinanden: et neuralt netværk finder, hvad der har flyttet sig, og fører den ene over i den anden, som om der intet klip var."
+
+msgid "Soft start and end"
+msgstr "Blød start og slutning"
+
+msgid "Large,Usual,Small"
+msgstr "Store,Almindelige,Små"
+
+msgid "Movements"
+msgstr "Bevægelser"
+
+msgid "Fly Through"
+msgstr "Gennemflyvning"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Kameraet flyver gennem billedet, forbi det nære, ind i den næste indstilling. Et neuralt netværk finder afstandene."
+
+msgid "Spin"
+msgstr "Rotation"
+
+msgid "The camera turns over into the next shot."
+msgstr "Kameraet vender rundt ind i den næste indstilling."
+
+msgid "Whip Pan"
+msgstr "Piskepanorering"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Kameraet kastes til siden og lander i den næste indstilling."
+
+msgid "Right,Left,Up,Down"
+msgstr "Højre,Venstre,Op,Ned"
+
+msgid "Zoom Through"
+msgstr "Gennemzoom"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Et hurtigt zoom fra én indstilling til den næste."
+
+msgid "In,Out"
+msgstr "Ind,Ud"

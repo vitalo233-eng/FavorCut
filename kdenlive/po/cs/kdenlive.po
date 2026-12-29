@@ -11401,15 +11401,8 @@ msgstr "Nelineární ztlumení"
 msgid "If normal dimming does not look natural enough, try this one."
 msgstr "Pokud normální ztlumení nevypadá dost přirozeně, zkuste toto."
 
-#. i18n: ectx: property (text), widget (QPushButton, resetProxyParams)
-#. i18n: ectx: property (toolTip), widget (QToolButton, buttonReset)
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:72
-#: data/effects/frei0r/frei0r_lightgraffiti.xml:144 src/dialogs/Splash.qml:688
-#: src/dialogs/Splash.qml:1075 src/layouts/layoutmanagerdialog.cpp:99
-#: src/ui/configproxy_ui.ui:215 src/ui/exportguidesdialog_ui.ui:95
-#, kde-format
 msgid "Reset"
-msgstr "Obnovit"
+msgstr "Obnovit výchozí"
 
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:73
 #: data/effects/frei0r/frei0r_lightgraffiti.xml:145
@@ -20868,10 +20861,6 @@ msgstr ""
 msgid "No audio"
 msgstr ""
 
-#: src/audiomixer/audiolevels/audiolevelwidget.cpp:430
-#: src/audiomixer/mixerwidget.cpp:154 src/audiomixer/mixerwidget.cpp:608
-#: src/mltcontroller/clippropertiescontroller.cpp:1046
-#, kde-format
 msgid "dB"
 msgstr "dB"
 
@@ -20915,11 +20904,9 @@ msgctxt "Balance left"
 msgid "L"
 msgstr ""
 
-#: src/audiomixer/mixerwidget.cpp:174
-#, kde-format
 msgctxt "Balance right"
 msgid "R"
-msgstr ""
+msgstr "Červená"
 
 #: src/audiomixer/mixerwidget.cpp:175
 #, kde-format
@@ -22449,8 +22436,6 @@ msgstr ""
 msgid "Unmute"
 msgstr "Povolit zvuk"
 
-#: src/bin/previewpanel.cpp:68 src/timeline2/view/qml/TrackHead.qml:412
-#, kde-format
 msgid "Mute"
 msgstr "Ztlumit"
 
@@ -25674,26 +25659,42 @@ msgstr ""
 msgid "Open Project…"
 msgstr "Otevřít projekt…"
 
+#: src/dialogs/Splash.qml:334
+#, kde-format
 msgid "Open Recent"
 msgstr "Otevřít nedávné"
 
+#: src/dialogs/Splash.qml:342
+#, kde-format
 msgid "Clear History of Recent Projects"
-msgstr "Vymazat historii nedávných projektů"
+msgstr ""
 
 msgid "Remove file from list"
 msgstr "Odebrat soubor ze seznamu"
 
+#: src/dialogs/Splash.qml:477
+#, fuzzy, kde-format
+#| msgid "Archive Project…"
 msgid "New Project…"
-msgstr "Nový projekt…"
+msgstr "Archivovat projekt…"
 
+#: src/dialogs/Splash.qml:505
+#, fuzzy, kde-format
+#| msgid "New File"
 msgid "New From Profile"
-msgstr "Nový z profilu"
+msgstr "Nový soubor"
 
+#: src/dialogs/Splash.qml:514
+#, kde-format
 msgid "Clear History of Recent Profiles"
-msgstr "Vymazat historii nedávných profilů"
+msgstr ""
 
+#: src/dialogs/Splash.qml:607
+#, fuzzy, kde-format
+#| msgid "Remove proxy clip"
+#| msgid_plural "Remove proxy clips"
 msgid "Remove profile from list"
-msgstr "Odebrat profil ze seznamu"
+msgstr "Odstranit zástupný klip"
 
 msgid "Show on Startup"
 msgstr "Zobrazit při spuštění"
@@ -25701,23 +25702,37 @@ msgstr "Zobrazit při spuštění"
 msgid "Favor Cut crashed on last start. Reset config and restart?"
 msgstr "Favor Cut při posledním spuštění havaroval. Obnovit výchozí nastavení a spustit znovu?"
 
+#: src/dialogs/Splash.qml:760
+#, kde-format
 msgid "Help us make Favor Cut even better"
-msgstr "Pomozte nám Favor Cut ještě vylepšit"
+msgstr ""
 
+#: src/dialogs/Splash.qml:765
+#, kde-format
 msgid "Contribute…"
-msgstr "Zapojit se…"
+msgstr "Přispívejte…"
 
+#: src/dialogs/Splash.qml:771
+#, kde-format
 msgid "Donate…"
-msgstr "Přispět darem…"
+msgstr ""
 
+#: src/dialogs/Splash.qml:824
+#, fuzzy, kde-format
+#| msgid "Welcome to Kdenlive %1"
 msgid "<h3>Welcome to Favor Cut Quick Setup</h3>"
-msgstr "<h3>Vítejte v rychlém nastavení Favor Cut</h3>"
+msgstr "Vítejte v Favor Cut %1"
 
+#: src/dialogs/Splash.qml:830
+#, kde-format
 msgid "Always Use Dark Color Theme"
-msgstr "Vždy používat tmavý barevný motiv"
+msgstr ""
 
+#: src/dialogs/Splash.qml:842
+#, fuzzy, kde-format
+#| msgid "Change default project profile"
 msgid "<b>Default Project Profile</b>"
-msgstr "<b>Výchozí profil projektu</b>"
+msgstr "Změnit výchozí profil projektu"
 
 #. i18n: ectx: property (text), widget (QLabel, lblRes)
 #: src/dialogs/Splash.qml:959 src/ui/colorplaneexport_ui.ui:105
@@ -25728,20 +25743,39 @@ msgstr "Rozlišení"
 msgid "Frame Rate"
 msgstr "Snímková frekvence"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, scanning)
+#. i18n: ectx: property (text), item, widget (QComboBox, scanningCombo)
+#: src/dialogs/Splash.qml:1012
+#: src/mltcontroller/clippropertiescontroller.cpp:690
+#: src/mltcontroller/clippropertiescontroller.cpp:1380
+#: src/project/dialogs/profilewidget.cpp:263 src/ui/editrenderpreset_ui.ui:215
+#: src/ui/profiledialog_ui.ui:103
+#, kde-format
 msgid "Interlaced"
 msgstr "Prokládané"
 
+#: src/dialogs/Splash.qml:1028
+#, fuzzy, kde-format
+#| msgid "Video tracks:"
 msgid "Video Tracks"
-msgstr "Video stopy"
+msgstr "Video stopy:"
 
+#: src/dialogs/Splash.qml:1037
+#, kde-format
 msgid "Audio Tracks"
-msgstr "Zvukové stopy"
+msgstr "Audio stopy"
 
+#: src/dialogs/Splash.qml:1049
+#, kde-format
 msgid "This can always be changed later in the Settings."
-msgstr "Později to lze kdykoli změnit v nastavení."
+msgstr ""
 
+#: src/dialogs/Splash.qml:1089
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid "Online documentation"
 msgid "Check Online Documentation"
-msgstr "Zobrazit online dokumentaci"
+msgstr "Online dokumentace"
 
 msgid "Start Editing"
 msgstr "Začít stříhat"
@@ -42162,9 +42196,26 @@ msgstr "%1h"
 msgid "Made from Kdenlive"
 msgstr "Vychází z Kdenlive"
 
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "All Settings…"
+msgstr "Všechna nastavení…"
+
 msgctxt "settings"
 msgid "Hardware"
 msgstr "Hardware"
+
+msgid "Neural"
+msgstr "Neuronové sítě"
+
+msgctxt "a list after a search"
+msgid "Nothing found"
+msgstr "Nic nenalezeno"
+
+msgctxt "button"
+msgid "All Projects"
+msgstr "Všechny projekty"
 
 msgid "Show in Folder"
 msgstr "Zobrazit ve složce"
@@ -42224,9 +42275,6 @@ msgstr "Název souboru"
 msgid "What to Export"
 msgstr "Co exportovat"
 
-msgid "All Settings…"
-msgstr "Všechna nastavení…"
-
 msgid "This kind of file cannot be made here: the encoder is missing"
 msgstr "Tento druh souboru zde nelze vytvořit: chybí kodér"
 
@@ -42249,6 +42297,130 @@ msgstr "Střední"
 msgctxt "quality"
 msgid "Small File"
 msgstr "Malý soubor"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Insert"
+msgstr "Vložit"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Overwrite"
+msgstr "Přepsat"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Replace"
+msgstr "Nahradit"
+
+msgctxt "fact of a file"
+msgid "Resolution"
+msgstr "Rozlišení"
+
+msgctxt "fact of a file"
+msgid "Duration"
+msgstr "Délka"
+
+msgctxt "fact of a file"
+msgid "Color Space"
+msgstr "Barevný prostor"
+
+msgctxt "sample rate"
+msgid "%1 kHz"
+msgstr "%1 kHz"
+
+msgctxt "fact of a file"
+msgid "Channels"
+msgstr "Kanály"
+
+msgctxt "fact of a file"
+msgid "File Size"
+msgstr "Velikost souboru"
+
+msgctxt "tab: facts of a file"
+msgid "File"
+msgstr "Soubor"
+
+msgctxt "@title a folder"
+msgid "Home"
+msgstr "Domovská složka"
+
+msgctxt "@title a folder"
+msgid "Videos"
+msgstr "Videa"
+
+msgctxt "@title a folder"
+msgid "Pictures"
+msgstr "Obrázky"
+
+msgctxt "@title a folder"
+msgid "Music"
+msgstr "Hudba"
+
+msgctxt "@title a folder"
+msgid "Downloads"
+msgstr "Stažené soubory"
+
+msgctxt "@title a folder"
+msgid "Desktop"
+msgstr "Plocha"
+
+msgctxt "@title a list"
+msgid "Disks"
+msgstr "Disky"
+
+msgctxt "@info:tooltip to the folder before"
+msgid "Back"
+msgstr "Zpět"
+
+msgctxt "@info:tooltip to the folder above"
+msgid "Up"
+msgstr "Nahoru"
+
+msgctxt "curves"
+msgid "Custom"
+msgstr "Vlastní"
+
+msgctxt "key"
+msgid "Invert"
+msgstr "Obrátit"
+
+msgctxt "key"
+msgid "Reset"
+msgstr "Obnovit výchozí"
+
+msgctxt "color correction"
+msgid "Hue"
+msgstr "Tón"
+
+msgctxt "color correction"
+msgid "Saturation"
+msgstr "Nasycení"
+
+msgctxt "window of a color node"
+msgid "Width"
+msgstr "Šířka"
+
+msgctxt "window of a color node"
+msgid "Height"
+msgstr "Výška"
+
+msgctxt "window of a color node"
+msgid "Horizontal"
+msgstr "Vodorovně"
+
+msgctxt "window of a color node"
+msgid "Vertical"
+msgstr "Svisle"
+
+msgctxt "window of a color node"
+msgid "Softness"
+msgstr "Jemnost"
+
+msgctxt "palette"
+msgid "Curves"
+msgstr "Křivky"
+
+msgctxt "palette"
+msgid "Window"
+msgstr "Okno"
 
 msgctxt "settings"
 msgid "Processor"
@@ -42313,14 +42485,14 @@ msgstr "Samostatná karta · %1 GB vlastní paměti"
 
 msgctxt "graphics card"
 msgid "Built into the processor"
-msgstr "Vestavěná v procesoru"
+msgstr "Integrovaná v procesoru"
 
 msgid "%1 · takes neural effects, the graphics cards stay free"
 msgstr "%1 · přebírá neuronové efekty, grafické karty zůstávají volné"
 
 msgctxt "speed of a graphics card; %2 is a percentage"
 msgid "Super Scale from 360p to 1440p: %1 frames per second · takes %2% of the work"
-msgstr "Chytré zvětšení z 360p na 1440p: %1 snímků za sekundu · přebírá %2 % práce"
+msgstr "Zvětšení z 360p na 1440p: %1 snímků za sekundu · zabere %2% práce"
 
 msgctxt "chosen processor cores"
 msgid "%1 of %2"
@@ -42392,6 +42564,10 @@ msgid "Opacity"
 msgstr "Krytí"
 
 msgctxt "inspector"
+msgid "Blend Mode"
+msgstr "Režim mísení"
+
+msgctxt "inspector"
 msgid "Reverse"
 msgstr "Pozpátku"
 
@@ -42422,6 +42598,10 @@ msgctxt "decibel, a unit"
 msgid "dB"
 msgstr "dB"
 
+msgctxt "milliseconds, a unit"
+msgid "ms"
+msgstr "ms"
+
 msgctxt "inspector"
 msgid "Pan"
 msgstr "Panorama"
@@ -42429,8 +42609,152 @@ msgstr "Panorama"
 msgid "Left / Right"
 msgstr "Vlevo / vpravo"
 
+msgctxt "inspector, sound"
+msgid "Equalizer"
+msgstr "Ekvalizér"
+
+msgctxt "inspector, ready sounds"
+msgid "Presets"
+msgstr "Předvolby"
+
+msgctxt "ready sound"
+msgid "Voice"
+msgstr "Hlas"
+
+msgctxt "ready sound"
+msgid "Warm"
+msgstr "Teplý"
+
+msgctxt "ready sound"
+msgid "Phone"
+msgstr "Telefon"
+
+msgctxt "inspector, sound"
+msgid "Ratio"
+msgstr "Poměr"
+
+msgctxt "inspector, sound"
+msgid "Attack"
+msgstr "Útok"
+
+msgctxt "inspector, sound"
+msgid "Release"
+msgstr "Vydání"
+
+msgctxt "inspector, sound"
+msgid "Limiter"
+msgstr "Omezovač"
+
+msgctxt "inspector"
+msgid "Title"
+msgstr "Název"
+
+msgctxt "inspector, thickness of letters"
+msgid "Weight"
+msgstr "Váha"
+
+msgctxt "inspector, a title"
+msgid "Size"
+msgstr "Velikost"
+
+msgctxt "inspector, a title"
+msgid "Align"
+msgstr "Zarovnat"
+
+msgctxt "align"
+msgid "Left"
+msgstr "Vlevo"
+
+msgctxt "align"
+msgid "Center"
+msgstr "Na střed"
+
+msgctxt "align"
+msgid "Right"
+msgstr "Vpravo"
+
+msgctxt "inspector, a title"
+msgid "Color"
+msgstr "Barva"
+
+msgctxt "inspector, a title"
+msgid "Shadow"
+msgstr "Stín"
+
+msgctxt "inspector, a title"
+msgid "Layer"
+msgstr "Vrstva"
+
+msgctxt "blend mode"
+msgid "Normal"
+msgstr "Normální"
+
+msgctxt "blend mode"
+msgid "Darken"
+msgstr "Ztmavit"
+
+msgctxt "blend mode"
+msgid "Multiply"
+msgstr "Násobit"
+
+msgctxt "blend mode"
+msgid "Lighten"
+msgstr "Zesvětlit"
+
+msgctxt "blend mode"
+msgid "Screen"
+msgstr "Obrazovka"
+
+msgctxt "blend mode"
+msgid "Add"
+msgstr "Přidat"
+
+msgctxt "blend mode"
+msgid "Overlay"
+msgstr "Překryv"
+
+msgctxt "blend mode"
+msgid "Difference"
+msgstr "Rozdíl"
+
+msgctxt "blend mode"
+msgid "Other"
+msgstr "Jiné"
+
 msgid "Select a clip to change it"
 msgstr "Vyberte klip, který chcete upravit"
+
+msgctxt "color meter"
+msgid "Waveform"
+msgstr "Časový průběh signálu"
+
+msgctxt "color meter"
+msgid "Vectorscope"
+msgstr "Vektorskop"
+
+msgctxt "color meter"
+msgid "Histogram"
+msgstr "Histogram"
+
+msgctxt "color nodes"
+msgid "Rename…"
+msgstr "Přejmenovat…"
+
+msgctxt "color nodes"
+msgid "Reset"
+msgstr "Obnovit výchozí"
+
+msgctxt "color nodes"
+msgid "Delete"
+msgstr "Smazat"
+
+msgctxt "color look"
+msgid "Vivid"
+msgstr "Živé"
+
+msgctxt "color gallery"
+msgid "Show in Folder"
+msgstr "Zobrazit ve složce"
 
 msgctxt "page"
 msgid "Media"
@@ -42449,6 +42773,42 @@ msgstr "Inspektor"
 msgid "Export"
 msgstr "Export"
 
+msgctxt "one letter: record"
+msgid "R"
+msgstr "Červená"
+
+msgctxt "one letter: listen to this track alone"
+msgid "S"
+msgstr "S"
+
+msgctxt "without sound"
+msgid "Mute"
+msgstr "Ztlumit"
+
+msgctxt "kind of moving title"
+msgid "Soft"
+msgstr "Měkké"
+
+msgctxt "kind of moving title"
+msgid "Typing"
+msgstr "Psaní"
+
+msgctxt "kind of moving title"
+msgid "Border"
+msgstr "Okraj"
+
+msgctxt "clip in the media pool"
+msgid "Title"
+msgstr "Název"
+
+msgctxt "between two clips"
+msgid "Add Transition"
+msgstr "Přidat přechod"
+
+msgctxt "color correction"
+msgid "Contrast"
+msgstr "Kontrast"
+
 msgctxt "color wheel"
 msgid "Lift"
 msgstr "Zvednutí"
@@ -42460,6 +42820,10 @@ msgstr "Gama"
 msgctxt "color wheel"
 msgid "Gain"
 msgstr "Zesílení"
+
+msgctxt "color wheel"
+msgid "Offset"
+msgstr "Posunutí"
 
 msgctxt "page"
 msgid "Edit"
@@ -42475,9 +42839,17 @@ msgstr "Videoeditor systému FavorOS, vychází z Kdenlive."
 msgid "Color Wheels"
 msgstr "Barevné kruhy"
 
+msgctxt "panel"
+msgid "Clips"
+msgstr "Klipy"
+
+msgctxt "what is seen of the clips"
+msgid "Clips"
+msgstr "Klipy"
+
 msgctxt "Timeline Tool"
 msgid "Slide"
-msgstr "Posouvání"
+msgstr "Skluz"
 
 msgctxt "Timeline Tool"
 msgid "Roll"
@@ -42492,14 +42864,17 @@ msgstr "Nástroj posouvání"
 msgid "Save zone"
 msgstr "Uložit pásmo"
 
-msgid "Neural"
-msgstr "Neuronové sítě"
+msgid "Warmth"
+msgstr "Teplo"
 
 msgid "Smooth Motion"
 msgstr "Plynulý pohyb"
 
 msgid "Draws the missing frames of a slowed clip, or of a clip with a low frame rate, with a neural network."
 msgstr "Neuronová síť dokreslí chybějící snímky zpomaleného klipu nebo klipu s nízkou snímkovou frekvencí."
+
+msgid "Light"
+msgstr "Světlý"
 
 msgid "Super Scale"
 msgstr "Chytré zvětšení"
@@ -42512,3 +42887,888 @@ msgstr "Detail"
 
 msgid "Automatic,Light,Fast,Fine"
 msgstr "Automaticky,Nenáročná,Rychlá,Nejlepší"
+
+msgid "Glow"
+msgstr "Záře"
+
+msgid "Flash"
+msgstr "Blesk"
+
+msgid "Prism"
+msgstr "Hranol"
+
+msgid "Favor Cut has been updated"
+msgstr "Favor Cut byl aktualizován"
+
+msgid "New Project"
+msgstr "Nový projekt"
+
+msgid "Projects"
+msgstr "Projekty"
+
+msgid "The file is not there"
+msgstr "Soubor tam není"
+
+msgid "No project with such a name"
+msgstr "Projekt s takovým názvem neexistuje"
+
+msgid "Welcome! What is your first film?"
+msgstr "Vítejte! Jaký bude váš první film?"
+
+msgid "Wide"
+msgstr "Široký"
+
+msgid "Computer and TV"
+msgstr "Počítač a televize"
+
+msgid "Posts"
+msgstr "Příspěvky"
+
+msgid "Cinema"
+msgstr "Kino"
+
+msgid "Extra wide"
+msgstr "Extra široký"
+
+msgid "OSS with DMA access"
+msgstr "OSS s přístupem DMA"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Place on Top"
+msgstr "Položit navrch"
+
+msgctxt "edit, how a clip is put on the timeline"
+msgid "Append at End"
+msgstr "Přidat na konec"
+
+msgctxt "edit"
+msgid "There is no clip under the playhead to replace"
+msgstr "Pod přehrávací hlavou není klip k nahrazení"
+
+msgctxt "edit"
+msgid "The new clip is shorter than the one to replace"
+msgstr "Nový klip je kratší než nahrazovaný"
+
+msgctxt "edit"
+msgid "The clip could not be put on the timeline"
+msgstr "Klip se nepodařilo umístit na časovou osu"
+
+msgctxt "edit"
+msgid "Choose a clip in the media pool first"
+msgstr "Nejprve vyberte klip v knihovně médií"
+
+msgctxt "action, %1 is the name of a page of the program"
+msgid "Page: %1"
+msgstr "Stránka: %1"
+
+msgctxt "color nodes"
+msgid "Add Node"
+msgstr "Přidat uzel"
+
+msgctxt "color nodes"
+msgid "Turn the node off or on"
+msgstr "Vypnout nebo zapnout uzel"
+
+msgctxt "color nodes"
+msgid "Turn all nodes off or on"
+msgstr "Vypnout nebo zapnout všechny uzly"
+
+msgctxt "fact of a file"
+msgid "Frames per Second"
+msgstr "Snímků za sekundu"
+
+msgctxt "fact of a file"
+msgid "Video Codec"
+msgstr "Video kodek"
+
+msgctxt "fact of a file, depth of its colours"
+msgid "%1 bit"
+msgstr "%1bitové"
+
+msgctxt "fact of a file"
+msgid "Audio Codec"
+msgstr "Zvukový kodek"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgctxt "fact of a file: how many times it is there"
+msgid "On the Timeline"
+msgstr "Na časové ose"
+
+msgctxt "@title a list"
+msgid "Kept Folders"
+msgstr "Po ruce"
+
+msgid "Do Not Keep at Hand"
+msgstr "Nenechávat po ruce"
+
+msgid "Add to Media Pool"
+msgstr "Přidat do knihovny médií"
+
+msgid "Keep Folder at Hand"
+msgstr "Mít složku po ruce"
+
+msgid "No films, sounds or pictures here"
+msgstr "Nejsou tu žádná videa, zvuky ani obrázky"
+
+msgctxt "undo"
+msgid "Change color node"
+msgstr "Změnit barevný uzel"
+
+msgctxt "undo"
+msgid "Add color node"
+msgstr "Přidat barevný uzel"
+
+msgctxt "undo"
+msgid "Switch color node"
+msgstr "Přepnout barevný uzel"
+
+msgctxt "undo"
+msgid "Reset all color nodes"
+msgstr "Obnovit všechny barevné uzly"
+
+msgid "Only the window of a film that runs forwards can follow it"
+msgstr "Sledovat umí jen okno videa, které běží dopředu"
+
+msgid "The film could not be read"
+msgstr "Video se nepodařilo načíst"
+
+msgid "What the window follows was lost"
+msgstr "Předmět, který okno sledovalo, se ztratil"
+
+msgctxt "undo"
+msgid "Apply grade"
+msgstr "Použít barevnou korekci"
+
+msgctxt "curves"
+msgid "Hue vs Hue"
+msgstr "Odstín podle odstínu"
+
+msgctxt "curves"
+msgid "Hue vs Sat"
+msgstr "Sytost podle odstínu"
+
+msgctxt "curves"
+msgid "Hue vs Lum"
+msgstr "Jas podle odstínu"
+
+msgctxt "curves"
+msgid "Lum vs Sat"
+msgstr "Sytost podle jasu"
+
+msgctxt "curves"
+msgid "Sat vs Sat"
+msgstr "Sytost podle sytosti"
+
+msgctxt "key"
+msgid "Pick Color"
+msgstr "Nabrat barvu"
+
+msgctxt "key"
+msgid "Highlight"
+msgstr "Zobrazit výběr"
+
+msgctxt "key"
+msgid "Luminance"
+msgstr "Jas"
+
+msgctxt "palette"
+msgid "Qualifier"
+msgstr "Výběr barvy"
+
+msgctxt "inspector"
+msgid "Smart Frame"
+msgstr "Chytrý záběr"
+
+msgctxt "inspector"
+msgid "Follow the Face"
+msgstr "Sledovat obličej"
+
+msgctxt "inspector, sound"
+msgid "Clear Voice"
+msgstr "Čistý hlas"
+
+msgctxt "inspector, sound"
+msgid "Without Noise"
+msgstr "Bez šumu"
+
+msgctxt "inspector, sound"
+msgid "Even Loudness"
+msgstr "Vyrovnaná hlasitost"
+
+msgctxt "ready sound"
+msgid "Bright"
+msgstr "Jasný"
+
+msgctxt "inspector, sound"
+msgid "Dynamics"
+msgstr "Dynamika"
+
+msgctxt "inspector, sound"
+msgid "Compressor"
+msgstr "Kompresor"
+
+msgctxt "inspector, sound"
+msgid "Make-up"
+msgstr "Vyrovnávací zesílení"
+
+msgctxt "inspector, sound"
+msgid "Noise Gate"
+msgstr "Šumová brána"
+
+msgctxt "inspector, a title"
+msgid "Movement"
+msgstr "Pohyb"
+
+msgctxt "inspector, a title"
+msgid "Pace"
+msgstr "Tempo"
+
+msgctxt "inspector, a title"
+msgid "Second Color"
+msgstr "Druhá barva"
+
+msgctxt "inspector, a title"
+msgid "Behind the Person"
+msgstr "Za osobou"
+
+msgctxt "inspector, a title"
+msgid "Text of the title"
+msgstr "Text titulku"
+
+msgctxt "undo"
+msgid "Change title"
+msgstr "Změnit titulek"
+
+msgid "Only the frame of a film that runs forwards can follow a face"
+msgstr "Sledovat obličej umí jen záběr videa, které běží dopředu"
+
+msgid "Follow the face"
+msgstr "Záběr sleduje obličej"
+
+msgctxt "undo"
+msgid "Change sound"
+msgstr "Změnit zvuk"
+
+msgctxt "inspector, %1 a part of the work"
+msgid "Looking for faces: %1 %"
+msgstr "Hledání obličejů: %1 %"
+
+msgctxt "undo"
+msgid "Change blend mode"
+msgstr "Změnit režim prolnutí"
+
+msgctxt "blend mode"
+msgid "Color Burn"
+msgstr "Ztmavení barev"
+
+msgctxt "blend mode"
+msgid "Color Dodge"
+msgstr "Zesvětlení barev"
+
+msgctxt "blend mode"
+msgid "Soft Light"
+msgstr "Měkké světlo"
+
+msgctxt "blend mode"
+msgid "Hard Light"
+msgstr "Tvrdé světlo"
+
+msgctxt "blend mode"
+msgid "Exclusion"
+msgstr "Vyloučení"
+
+msgctxt "color meter"
+msgid "Parade"
+msgstr "RGB paráda"
+
+msgctxt "color nodes"
+msgid "LUT file not found: %1"
+msgstr "Soubor LUT nebyl nalezen: %1"
+
+msgctxt "color nodes"
+msgid "Turn Off"
+msgstr "Vypnout"
+
+msgctxt "color nodes"
+msgid "Turn On"
+msgstr "Zapnout"
+
+msgctxt "color nodes"
+msgid "Remove LUT"
+msgstr "Odebrat LUT"
+
+msgctxt "color nodes"
+msgid "Reset All"
+msgstr "Obnovit vše"
+
+msgctxt "panel"
+msgid "Nodes"
+msgstr "Uzly"
+
+msgctxt "color nodes"
+msgid "Move the playhead to a clip to grade it"
+msgstr "Přesuňte přehrávací hlavu na klip a upravte jeho barvy"
+
+msgctxt "color nodes"
+msgid "Move a wheel or a curve: the first node appears by itself"
+msgstr "Pohněte kolečkem nebo křivkou: první uzel se objeví sám"
+
+msgid "Remove Keyframe"
+msgstr "Odstranit klíčový snímek"
+
+msgid "Add Keyframe"
+msgstr "Přidat klíčový snímek"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Backwards"
+msgstr "Sledovat zpět"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Stop Tracking"
+msgstr "Zastavit sledování"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Track Forwards"
+msgstr "Sledovat vpřed"
+
+msgid "First put a window on what is to be followed"
+msgstr "Nejprve umístěte okno na to, co se má sledovat"
+
+msgid "Remove All Keyframes"
+msgstr "Odstranit všechny klíčové snímky"
+
+msgctxt "the window of a color node follows what it holds"
+msgid "Clear Tracking"
+msgstr "Vymazat sledování"
+
+msgctxt "color page"
+msgid "Apply Grade of This Clip"
+msgstr "Použít barvy tohoto klipu"
+
+msgctxt "color look"
+msgid "Cinema"
+msgstr "Kino"
+
+msgctxt "color look"
+msgid "Warm Evening"
+msgstr "Teplý večer"
+
+msgctxt "color look"
+msgid "Cold Night"
+msgstr "Studená noc"
+
+msgctxt "color look"
+msgid "Faded Film"
+msgstr "Vybledlý film"
+
+msgctxt "color look"
+msgid "Silver"
+msgstr "Stříbro"
+
+msgctxt "color look"
+msgid "Black and White"
+msgstr "Černobílé"
+
+msgctxt "color look"
+msgid "Rose"
+msgstr "Růže"
+
+msgctxt "color look"
+msgid "Forest"
+msgstr "Les"
+
+msgctxt "color look"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "color look"
+msgid "Old Photo"
+msgstr "Stará fotka"
+
+msgctxt "color look"
+msgid "Clean Skin"
+msgstr "Čistá pleť"
+
+msgctxt "color gallery"
+msgid "Not a color table: %1"
+msgstr "Toto není tabulka barev: %1"
+
+msgctxt "color gallery"
+msgid "Add LUT Files"
+msgstr "Přidat soubory LUT"
+
+msgctxt "color gallery"
+msgid "Color tables"
+msgstr "Tabulky barev"
+
+msgctxt "color gallery"
+msgid "Keep this picture and its grade"
+msgstr "Uložit tento záběr i s jeho barvami"
+
+msgctxt "color gallery"
+msgid "Double click applies the grade"
+msgstr "Dvojklik použije barvy"
+
+msgctxt "color gallery"
+msgid "Apply Grade"
+msgstr "Použít barvy"
+
+msgctxt "color gallery"
+msgid "Add to the Nodes"
+msgstr "Přidat k uzlům"
+
+msgctxt "color gallery"
+msgid "Delete Still"
+msgstr "Odstranit statický záběr"
+
+msgctxt "color gallery"
+msgid "Looks"
+msgstr "Styly"
+
+msgctxt "color gallery, files with tables of colors"
+msgid "LUT"
+msgstr "LUT"
+
+msgctxt "color gallery"
+msgid "Stills"
+msgstr "Statické záběry"
+
+msgctxt "color gallery"
+msgid "Drop .cube files here or press the plus above"
+msgstr "Přetáhněte sem soubory .cube nebo stiskněte plus výše"
+
+msgctxt "color gallery"
+msgid "The camera above keeps a picture together with its grade"
+msgstr "Fotoaparát nahoře uloží záběr i s jeho barvami"
+
+msgctxt "panel"
+msgid "Titles"
+msgstr "Titulky"
+
+msgid "No face was found in the clip"
+msgstr "V klipu nebyl nalezen žádný obličej"
+
+msgid "%1 fps"
+msgstr "%1 sn./s"
+
+msgctxt "kind of moving title"
+msgid "Rising"
+msgstr "Stoupání"
+
+msgctxt "kind of moving title"
+msgid "Wide"
+msgstr "Prostor"
+
+msgctxt "kind of moving title"
+msgid "Bar"
+msgstr "Pruh"
+
+msgctxt "kind of moving title"
+msgid "Plates"
+msgstr "Destičky"
+
+msgctxt "kind of moving title"
+msgid "Neon"
+msgstr "Neon"
+
+msgctxt "kind of moving title"
+msgid "Jumping"
+msgstr "Skákání"
+
+msgctxt "kind of moving title"
+msgid "Halves"
+msgstr "Poloviny"
+
+msgctxt "kind of moving title"
+msgid "Glitch"
+msgstr "Porucha"
+
+msgctxt "kind of moving title"
+msgid "Shine"
+msgstr "Lesk"
+
+msgctxt "kind of moving title"
+msgid "Filling"
+msgstr "Výplň"
+
+msgctxt "kind of moving title"
+msgid "Wave"
+msgstr "Vlna"
+
+msgctxt "kind of moving title"
+msgid "Impact"
+msgstr "Úder"
+
+msgctxt "kind of moving title"
+msgid "Credits"
+msgstr "Závěrečné titulky"
+
+msgctxt "kind of moving title"
+msgid "Glass"
+msgstr "Sklo"
+
+msgctxt "undo"
+msgid "Add title"
+msgstr "Přidat titulek"
+
+msgctxt "moving titles"
+msgid "Titles"
+msgstr "Pohyblivé titulky"
+
+msgctxt "moving titles"
+msgid "Lower Thirds"
+msgstr "Spodní titulky"
+
+msgctxt "moving titles"
+msgid "Bright"
+msgstr "Výrazné"
+
+msgctxt "moving titles"
+msgid "End of the Film"
+msgstr "Konec filmu"
+
+msgctxt "text of a new title"
+msgid "Your Title"
+msgstr "Váš titulek"
+
+msgctxt "text of a new title, its second line"
+msgid "Second line"
+msgstr "Druhý řádek"
+
+msgctxt "text of new credits at the end of a film"
+msgid "Directed by\nYour Name\n\nMusic\nYour Name\n\nThank you for watching"
+msgstr "Režie\nVaše jméno\n\nHudba\nVaše jméno\n\nDěkujeme za zhlédnutí"
+
+msgid "Timeline View Options"
+msgstr "Zobrazení časové osy"
+
+msgctxt "tool"
+msgid "Trim"
+msgstr "Ořezávání"
+
+msgctxt "tool that cuts clips"
+msgid "Blade"
+msgstr "Žiletka"
+
+msgid "Jump to Start"
+msgstr "Na začátek"
+
+msgid "Play Reverse"
+msgstr "Přehrát pozpátku"
+
+msgid "Jump to End"
+msgstr "Na konec"
+
+msgctxt "color correction"
+msgid "Temp"
+msgstr "Teplota"
+
+msgctxt "color correction"
+msgid "Tint"
+msgstr "Zabarvení"
+
+msgctxt "color correction, the brightness that contrast does not change"
+msgid "Pivot"
+msgstr "Otočný bod"
+
+msgctxt "color correction, detail of the middle tones"
+msgid "Mid Detail"
+msgstr "Výraznost detailů"
+
+msgctxt "color correction"
+msgid "Color Boost"
+msgstr "Posílení barev"
+
+msgctxt "color correction"
+msgid "Shadows"
+msgstr "Stíny"
+
+msgctxt "color correction"
+msgid "Highlights"
+msgstr "Světla"
+
+msgctxt "color correction, how much of the brightness of the change is kept"
+msgid "Lum Mix"
+msgstr "Podíl jasu"
+
+msgctxt "panel"
+msgid "Curves, Key, Window"
+msgstr "Křivky, výběr, okno"
+
+msgctxt "panel"
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid "Audio Waveforms"
+msgstr "Zvukové vlny"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Audio %1"
+msgstr "Zvuk %1"
+
+msgctxt "name of a track, %1 is its number"
+msgid "Video %1"
+msgstr "Video %1"
+
+msgid "How the picture lies on the tracks below. It is changed in the Inspector."
+msgstr "Jak obraz leží na stopách pod ním. Mění se v inspektoru."
+
+msgid "Bring Back Color"
+msgstr "Vrátit barvy"
+
+msgid "Colors a black and white film: a neural network knows what color skin, sky, grass and wood have."
+msgstr "Obarví černobílý film: neuronová síť ví, jakou barvu má kůže, obloha, tráva a dřevo."
+
+msgid "Steadiness"
+msgstr "Stálost barev"
+
+msgid "Keeps only what is nearer than a distance, or shows the map of distances."
+msgstr "Ponechá jen to, co je blíž než zadaná vzdálenost, nebo ukáže mapu vzdáleností."
+
+msgid "Only what is near,Map of distances"
+msgstr "Jen to blízké,Mapa vzdáleností"
+
+msgid "Result"
+msgstr "Výsledek"
+
+msgid "Nearness"
+msgstr "Blízkost"
+
+msgid "Hide Faces"
+msgstr "Skrýt obličeje"
+
+msgid "Finds faces and covers them while they move."
+msgstr "Najde obličeje a zakrývá je, dokud se hýbou."
+
+msgid "Blur,Mosaic,Black"
+msgstr "Rozmazání,Mozaika,Černá"
+
+msgid "Cover"
+msgstr "Čím zakrýt"
+
+msgid "Everyone,Everyone but the main one,Only the main one"
+msgstr "Všechny,Všechny kromě hlavního,Jen hlavní"
+
+msgid "Whose"
+msgstr "Čí obličeje"
+
+msgid "Color in Focus"
+msgstr "Barva v zaostření"
+
+msgid "Only what is in focus keeps its color and light."
+msgstr "Barvu a světlo si ponechá jen to, co je zaostřené."
+
+msgid "What stands at the point,A distance"
+msgstr "To co stojí v bodě,Vzdálenost"
+
+msgid "Focus On"
+msgstr "Zaostřit na"
+
+msgid "Point X"
+msgstr "Bod X"
+
+msgid "Point Y"
+msgstr "Bod Y"
+
+msgid "Depth in Focus"
+msgstr "Hloubka ostrosti"
+
+msgid "Fog"
+msgstr "Mlha"
+
+msgid "Puts fog into the picture: the farther a thing is, the less of it is seen."
+msgstr "Přidá do obrazu mlhu: čím je věc dál, tím méně je vidět."
+
+msgid "Density"
+msgstr "Hustota"
+
+msgid "Clear Near the Camera"
+msgstr "Čisto u kamery"
+
+msgid "Color Node"
+msgstr "Barevný uzel"
+
+msgid "One node of the Color page: wheels, curves, a qualifier and a window. It is changed on that page."
+msgstr "Jeden uzel stránky „Barvy“: kolečka, křivky, výběr barvy a okno. Mění se na této stránce."
+
+msgid "Grade"
+msgstr "Barevná korekce"
+
+msgid "Lens Blur"
+msgstr "Rozmazání objektivem"
+
+msgid "Blurs what is nearer or farther than the focus, as an expensive lens does. The distances are found by a neural network."
+msgstr "Rozmaže vše blíž nebo dál než ohnisko, jako drahý objektiv. Vzdálenosti najde neuronová síť."
+
+msgid "Light in the Dark"
+msgstr "Světlo ve tmě"
+
+msgid "Opens the shadows of a dark film. The sky and lamps do not burn out, and noise does not grow."
+msgstr "Otevře stíny tmavého filmu. Obloha a lampy se nepřepálí a šum nevzroste."
+
+msgid "Deep Black"
+msgstr "Hluboká černá"
+
+msgid "Against Noise"
+msgstr "Proti šumu"
+
+msgid "Person and Background"
+msgstr "Osoba a pozadí"
+
+msgid "Cuts people out of the background without a green screen. The background goes away, is blurred, gets a color or is changed."
+msgstr "Vyřízne lidi z pozadí bez zeleného plátna. Pozadí zmizí, rozmaže se, dostane barvu nebo se vymění."
+
+msgid "Remove,Change,Color,Keep only the background"
+msgstr "Odstranit,Vyměnit,Barva,Jen pozadí"
+
+msgid "Blur of the Background"
+msgstr "Rozmazání pozadí"
+
+msgid "Light of the Background"
+msgstr "Jas pozadí"
+
+msgid "Background without Color"
+msgstr "Pozadí bez barvy"
+
+msgid "Hardness of the Edge"
+msgstr "Tvrdost okraje"
+
+msgid "Skin Retouch"
+msgstr "Retuš pleti"
+
+msgid "Makes the skin of faces smooth and even, and the eyes clearer. Hair, lips and brows stay sharp."
+msgstr "Udělá pleť obličejů hladkou a stejnoměrnou a oči jasnějšími. Vlasy, rty a obočí zůstanou ostré."
+
+msgid "Pores"
+msgstr "Póry"
+
+msgid "Even Tone"
+msgstr "Sjednocený tón"
+
+msgid "Eyes"
+msgstr "Oči"
+
+msgid "Equalizer and Dynamics"
+msgstr "Ekvalizér a dynamika"
+
+msgid "An equalizer of six bands, a gate, a compressor and a limiter. It is changed in the Inspector."
+msgstr "Šestipásmový ekvalizér, šumová brána, kompresor a limiter. Mění se v inspektoru."
+
+msgid "Moving Title"
+msgstr "Pohyblivý titulek"
+
+msgid "Text that comes, moves and goes. It is changed in the Inspector."
+msgstr "Text, který přijde, pohybuje se a odejde. Mění se v inspektoru."
+
+msgid "Alone"
+msgstr "Bez obrazu"
+
+msgid "Clear Voice"
+msgstr "Čistý hlas"
+
+msgid "Leaves the voice and takes away the noise around it: wind, traffic, a fan, a crowd. A neural network does it, also while the film plays."
+msgstr "Ponechá hlas a odstraní hluk okolo: vítr, dopravu, ventilátor, dav. Dělá to neuronová síť, i během přehrávání."
+
+msgid "Without Noise"
+msgstr "Bez šumu"
+
+msgid "Even Loudness"
+msgstr "Vyrovnaná hlasitost"
+
+msgid "Burn Away"
+msgstr "Vyhoření"
+
+msgid "The picture burns away and shows the next one."
+msgstr "Obraz shoří a odhalí další."
+
+msgid "Size of the Pieces"
+msgstr "Drobnost kousků"
+
+msgid "Depth Reveal"
+msgstr "Odhalení podle hloubky"
+
+msgid "The next shot comes from the farthest thing to the nearest, with a glowing edge. The distances are found by a neural network."
+msgstr "Další záběr přichází od nejvzdálenější věci k nejbližší se zářícím okrajem. Vzdálenosti najde neuronová síť."
+
+msgid "A flash of a camera."
+msgstr "Blesk fotoaparátu."
+
+msgid "Rack Focus"
+msgstr "Přeostření"
+
+msgid "The focus is drawn off one shot and onto the next, as by a lens. The distances are found by a neural network."
+msgstr "Ostrost se stáhne z jednoho záběru a přejde na další jako objektivem. Vzdálenosti najde neuronová síť."
+
+msgid "Light Leak"
+msgstr "Prosvětlení"
+
+msgid "Warm light falls into the camera and leaves the next shot behind."
+msgstr "Teplé světlo vnikne do kamery a zanechá po sobě další záběr."
+
+msgid "Right,Left"
+msgstr "Doprava,Doleva"
+
+msgid "Person Stays"
+msgstr "Osoba zůstává"
+
+msgid "The place changes around the person first; the person goes last. People are found by a neural network."
+msgstr "Nejprve se mění místo kolem osoby, osoba mizí poslední. Lidi najde neuronová síť."
+
+msgid "The colors come apart and meet again in the next shot."
+msgstr "Barvy se rozejdou a v dalším záběru se znovu spojí."
+
+msgid "Glitch"
+msgstr "Rušení"
+
+msgid "The signal breaks down and comes back with the next shot."
+msgstr "Signál se rozpadne a vrátí se s dalším záběrem."
+
+msgid "Smooth Cut"
+msgstr "Plynulý střih"
+
+msgid "Joins two shots that look alike: a neural network finds what has moved between them and leads one into the other, as if there was no cut."
+msgstr "Spojí dva podobné záběry: neuronová síť zjistí, co se mezi nimi posunulo, a převede jeden do druhého, jako by tam střih nebyl."
+
+msgid "Soft start and end"
+msgstr "Měkký začátek a konec"
+
+msgid "Large,Usual,Small"
+msgstr "Velké,Běžné,Malé"
+
+msgid "Movements"
+msgstr "Pohyby"
+
+msgid "Fly Through"
+msgstr "Průlet obrazem"
+
+msgid "The camera flies through the picture, past what is near, into the next shot. The distances are found by a neural network."
+msgstr "Kamera proletí obrazem kolem blízkých věcí do dalšího záběru. Vzdálenosti najde neuronová síť."
+
+msgid "Spin"
+msgstr "Otočení"
+
+msgid "The camera turns over into the next shot."
+msgstr "Kamera se přetočí do dalšího záběru."
+
+msgid "Whip Pan"
+msgstr "Rychlý švenk"
+
+msgid "The camera is thrown aside and lands in the next shot."
+msgstr "Kamera se prudce strhne stranou a zastaví se v dalším záběru."
+
+msgid "Right,Left,Up,Down"
+msgstr "Doprava,Doleva,Nahoru,Dolů"
+
+msgid "Zoom Through"
+msgstr "Průnik zoomem"
+
+msgid "A fast zoom from one shot into the next."
+msgstr "Rychlý zoom z jednoho záběru do dalšího."
+
+msgid "In,Out"
+msgstr "Blíž,Dál"

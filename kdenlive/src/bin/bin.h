@@ -71,8 +71,11 @@ class MyListView : public QListView
     Q_OBJECT
 public:
     explicit MyListView(QWidget *parent = nullptr);
+    /// How wide a tile should be; it gets wider until the row is full.
+    void setWanted(int width);
 
 protected:
+    void resizeEvent(QResizeEvent *event) override;
     void mousePressEvent(QMouseEvent *event) override;
     void mouseReleaseEvent(QMouseEvent *event) override;
     void mouseMoveEvent(QMouseEvent *event) override;
@@ -89,6 +92,7 @@ Q_SIGNALS:
     void performDrag(const QModelIndexList indexes);
 
 private:
+    int m_wanted = 160;
     QPoint m_startPos;
     PlaylistState::ClipState m_dragType;
     QModelIndex m_lastHoveredItem;

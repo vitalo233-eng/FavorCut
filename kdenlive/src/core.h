@@ -37,7 +37,7 @@ class KdenliveDoc;
 class LibraryWidget;
 class MainWindow;
 class MediaCapture;
-class MediaBrowser;
+class Finder;
 class MixerManager;
 class Monitor;
 class MonitorManager;
@@ -78,6 +78,8 @@ class /*KDENLIVECORE_EXPORT*/ Core : public QObject
     Q_PROPERTY(MediaCapture *audioCapture READ audioCapture CONSTANT)
 
 public:
+    /// A new film of this size and speed, "width x height x colour space x sar x dar".
+    void startFromGuessedProfile(QString descriptiveString, QString fps, bool interlaced, int vTracks, int aTracks);
     friend class KdenliveDoc;
     friend class ProjectManager;
     Core(const Core &) = delete;
@@ -142,7 +144,7 @@ public:
     /** @brief Returns a pointer to the monitor manager. */
     MonitorManager *monitorManager();
     /** @brief Returns a pointer to the media browser widget. */
-    MediaBrowser *mediaBrowser();
+    Finder *mediaBrowser();
     /** @brief Returns a pointer to the view of the project bin. */
     Bin *bin();
     /** @brief Returns a pointer to the view of the active bin (or main bin on no focus). */
@@ -416,7 +418,7 @@ private:
     GuidesList *m_guidesList{nullptr};
     TimeRemap *m_timeRemapWidget{nullptr};
     MixerManager *m_mixerWidget{nullptr};
-    MediaBrowser *m_mediaBrowser{nullptr};
+    Finder *m_mediaBrowser{nullptr};
 
     /** @brief Current project's profile path */
     QString m_currentProfile;
@@ -500,7 +502,6 @@ private Q_SLOTS:
                                   BinMessage::BinCategory messageCategory = BinMessage::BinCategory::NoMessage);
     void displayBinLogMessagePrivate(const QString &text, int type, const QString logInfo);
     void cleanRestart(bool cleanAndRestart);
-    void startFromGuessedProfile(QString descriptiveString, QString fps, bool interlaced, int vTracks, int aTracks);
     /** @brief display status info for audio device in mixer widget */
     void gotAudioDeviceMessage(const QString &message, KMessageWidget::MessageType mType);
 
